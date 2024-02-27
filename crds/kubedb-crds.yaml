@@ -49229,9 +49229,13 @@ spec:
               phase:
                 enum:
                 - Pending
+                - Unassigned
                 - Running
                 - Paused
+                - Failed
+                - Restarting
                 - Stopped
+                - Destroyed
                 - Unknown
                 type: string
             type: object
@@ -49305,6 +49309,11 @@ spec:
                     type: object
                     x-kubernetes-map-type: atomic
                   type:
+                    enum:
+                    - s3
+                    - google
+                    - azure
+                    - hdfs
                     type: string
                 required:
                 - type
@@ -49343,7 +49352,12 @@ spec:
                   namespace:
                     type: string
                   type:
+                    enum:
+                    - MySQL
+                    - PostgreSQL
                     type: string
+                required:
+                - name
                 type: object
               podTemplate:
                 properties:
@@ -73592,7 +73606,7 @@ spec:
                 type: object
               version:
                 type: string
-              zooKeeper:
+              zookeeperRef:
                 properties:
                   name:
                     type: string
@@ -73600,6 +73614,8 @@ spec:
                     type: string
                   pathsBase:
                     type: string
+                required:
+                - name
                 type: object
             required:
             - deepStorage
@@ -134301,12 +134317,6 @@ spec:
                     type: string
                 type: object
                 x-kubernetes-map-type: atomic
-              backend:
-                properties:
-                  name:
-                    type: string
-                type: object
-                x-kubernetes-map-type: atomic
               configSecret:
                 properties:
                   name:
@@ -137693,6 +137703,15 @@ spec:
                         type: array
                     type: object
                 type: object
+              postgresRef:
+                properties:
+                  name:
+                    type: string
+                  namespace:
+                    type: string
+                required:
+                - name
+                type: object
               replicas:
                 format: int32
                 type: integer
@@ -137778,7 +137797,7 @@ spec:
               version:
                 type: string
             required:
-            - backend
+            - postgresRef
             - version
             type: object
           status:
@@ -182276,15 +182295,29 @@ spec:
                 type: object
               version:
                 type: string
-              zookeeperRef:
+              zookeeperDigestReadonlySecret:
                 properties:
                   name:
                     type: string
                 type: object
                 x-kubernetes-map-type: atomic
+              zookeeperDigestSecret:
+                properties:
+                  name:
+                    type: string
+                type: object
+                x-kubernetes-map-type: atomic
+              zookeeperRef:
+                properties:
+                  name:
+                    type: string
+                  namespace:
+                    type: string
+                required:
+                - name
+                type: object
             required:
             - version
-            - zookeeperRef
             type: object
           status:
             properties:
