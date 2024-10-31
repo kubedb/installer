@@ -368797,6 +368797,13 @@ spec:
                 required:
                 - pgbouncer
                 type: object
+              databaseRef:
+                properties:
+                  name:
+                    default: ""
+                    type: string
+                type: object
+                x-kubernetes-map-type: atomic
               horizontalScaling:
                 properties:
                   replicas:
@@ -368805,13 +368812,6 @@ spec:
                 type: object
               restart:
                 type: object
-              serverRef:
-                properties:
-                  name:
-                    default: ""
-                    type: string
-                type: object
-                x-kubernetes-map-type: atomic
               timeout:
                 type: string
               tls:
@@ -369016,7 +369016,7 @@ spec:
                     type: object
                 type: object
             required:
-            - serverRef
+            - databaseRef
             - type
             type: object
           status:
@@ -372985,6 +372985,13 @@ spec:
                 type: object
               databaseName:
                 type: string
+              databaseRef:
+                properties:
+                  name:
+                    default: ""
+                    type: string
+                type: object
+                x-kubernetes-map-type: atomic
               deletionPolicy:
                 default: Delete
                 enum:
@@ -373011,21 +373018,14 @@ spec:
                 type: object
               publishAllTables:
                 type: boolean
-              serverRef:
-                properties:
-                  name:
-                    default: ""
-                    type: string
-                type: object
-                x-kubernetes-map-type: atomic
               tables:
                 items:
                   type: string
                 type: array
             required:
             - databaseName
+            - databaseRef
             - name
-            - serverRef
             type: object
           status:
             properties:
@@ -373125,6 +373125,13 @@ spec:
             properties:
               databaseName:
                 type: string
+              databaseRef:
+                properties:
+                  name:
+                    default: ""
+                    type: string
+                type: object
+                x-kubernetes-map-type: atomic
               deletionPolicy:
                 default: Delete
                 enum:
@@ -373197,18 +373204,11 @@ spec:
                     - refs
                     type: object
                 type: object
-              serverRef:
-                properties:
-                  name:
-                    default: ""
-                    type: string
-                type: object
-                x-kubernetes-map-type: atomic
             required:
             - databaseName
+            - databaseRef
             - name
             - publisher
-            - serverRef
             type: object
           status:
             properties:
