@@ -68465,7 +68465,20 @@ spec:
             properties:
               compute:
                 properties:
-                  ferretdb:
+                  nodeTopology:
+                    properties:
+                      name:
+                        type: string
+                      scaleDownDiffPercentage:
+                        default: 25
+                        format: int32
+                        type: integer
+                      scaleUpDiffPercentage:
+                        default: 15
+                        format: int32
+                        type: integer
+                    type: object
+                  primary:
                     properties:
                       containerControlledValues:
                         enum:
@@ -68509,18 +68522,49 @@ spec:
                       trigger:
                         type: string
                     type: object
-                  nodeTopology:
+                  secondary:
                     properties:
-                      name:
+                      containerControlledValues:
+                        enum:
+                        - RequestsAndLimits
+                        - RequestsOnly
                         type: string
-                      scaleDownDiffPercentage:
-                        default: 25
+                      controlledResources:
+                        items:
+                          type: string
+                        type: array
+                      inMemoryStorage:
+                        properties:
+                          scalingFactorPercentage:
+                            format: int32
+                            type: integer
+                          usageThresholdPercentage:
+                            format: int32
+                            type: integer
+                        type: object
+                      maxAllowed:
+                        additionalProperties:
+                          anyOf:
+                          - type: integer
+                          - type: string
+                          pattern: ^(\+|-)?(([0-9]+(\.[0-9]*)?)|(\.[0-9]+))(([KMGTPE]i)|[numkMGTPE]|([eE](\+|-)?(([0-9]+(\.[0-9]*)?)|(\.[0-9]+))))?$
+                          x-kubernetes-int-or-string: true
+                        type: object
+                      minAllowed:
+                        additionalProperties:
+                          anyOf:
+                          - type: integer
+                          - type: string
+                          pattern: ^(\+|-)?(([0-9]+(\.[0-9]*)?)|(\.[0-9]+))(([KMGTPE]i)|[numkMGTPE]|([eE](\+|-)?(([0-9]+(\.[0-9]*)?)|(\.[0-9]+))))?$
+                          x-kubernetes-int-or-string: true
+                        type: object
+                      podLifeTimeThreshold:
+                        type: string
+                      resourceDiffPercentage:
                         format: int32
                         type: integer
-                      scaleUpDiffPercentage:
-                        default: 15
-                        format: int32
-                        type: integer
+                      trigger:
+                        type: string
                     type: object
                 type: object
               databaseRef:
@@ -82824,7 +82868,7 @@ spec:
                     type: string
                   rotateAfter:
                     type: string
-                  secretSourceName:
+                  secretStoreName:
                     type: string
                 type: object
                 x-kubernetes-map-type: atomic
@@ -83950,7 +83994,7 @@ spec:
                     type: string
                   rotateAfter:
                     type: string
-                  secretSourceName:
+                  secretStoreName:
                     type: string
                 type: object
                 x-kubernetes-map-type: atomic
@@ -103300,7 +103344,7 @@ spec:
                     type: string
                   rotateAfter:
                     type: string
-                  secretSourceName:
+                  secretStoreName:
                     type: string
                 type: object
                 x-kubernetes-map-type: atomic
@@ -143338,7 +143382,7 @@ spec:
                     type: string
                   rotateAfter:
                     type: string
-                  secretSourceName:
+                  secretStoreName:
                     type: string
                 type: object
                 x-kubernetes-map-type: atomic
@@ -150187,7 +150231,7 @@ spec:
                     type: string
                   rotateAfter:
                     type: string
-                  secretSourceName:
+                  secretStoreName:
                     type: string
                 type: object
                 x-kubernetes-map-type: atomic
@@ -150226,7 +150270,7 @@ spec:
                         type: string
                       rotateAfter:
                         type: string
-                      secretSourceName:
+                      secretStoreName:
                         type: string
                     type: object
                     x-kubernetes-map-type: atomic
@@ -153408,7 +153452,7 @@ spec:
                     type: string
                   rotateAfter:
                     type: string
-                  secretSourceName:
+                  secretStoreName:
                     type: string
                 type: object
                 x-kubernetes-map-type: atomic
@@ -163544,7 +163588,7 @@ spec:
                     type: string
                   rotateAfter:
                     type: string
-                  secretSourceName:
+                  secretStoreName:
                     type: string
                 type: object
                 x-kubernetes-map-type: atomic
@@ -168440,7 +168484,7 @@ spec:
                     type: string
                   rotateAfter:
                     type: string
-                  secretSourceName:
+                  secretStoreName:
                     type: string
                 type: object
                 x-kubernetes-map-type: atomic
@@ -176430,7 +176474,7 @@ spec:
                     type: string
                   rotateAfter:
                     type: string
-                  secretSourceName:
+                  secretStoreName:
                     type: string
                 type: object
                 x-kubernetes-map-type: atomic
@@ -184042,7 +184086,7 @@ spec:
                     type: string
                   rotateAfter:
                     type: string
-                  secretSourceName:
+                  secretStoreName:
                     type: string
                 type: object
                 x-kubernetes-map-type: atomic
@@ -201750,7 +201794,7 @@ spec:
                     type: string
                   rotateAfter:
                     type: string
-                  secretSourceName:
+                  secretStoreName:
                     type: string
                 type: object
                 x-kubernetes-map-type: atomic
@@ -209782,7 +209826,7 @@ spec:
                     type: string
                   rotateAfter:
                     type: string
-                  secretSourceName:
+                  secretStoreName:
                     type: string
                 type: object
                 x-kubernetes-map-type: atomic
@@ -214354,7 +214398,7 @@ spec:
                         type: string
                       rotateAfter:
                         type: string
-                      secretSourceName:
+                      secretStoreName:
                         type: string
                     type: object
                     x-kubernetes-map-type: atomic
@@ -214372,7 +214416,7 @@ spec:
                         type: string
                       rotateAfter:
                         type: string
-                      secretSourceName:
+                      secretStoreName:
                         type: string
                     type: object
                     x-kubernetes-map-type: atomic
@@ -214605,7 +214649,7 @@ spec:
                     type: string
                   rotateAfter:
                     type: string
-                  secretSourceName:
+                  secretStoreName:
                     type: string
                 type: object
                 x-kubernetes-map-type: atomic
@@ -218313,7 +218357,7 @@ spec:
                     type: string
                   rotateAfter:
                     type: string
-                  secretSourceName:
+                  secretStoreName:
                     type: string
                 type: object
                 x-kubernetes-map-type: atomic
@@ -222120,7 +222164,7 @@ spec:
                     type: string
                   rotateAfter:
                     type: string
-                  secretSourceName:
+                  secretStoreName:
                     type: string
                 type: object
                 x-kubernetes-map-type: atomic
@@ -227003,7 +227047,7 @@ spec:
                     type: string
                   rotateAfter:
                     type: string
-                  secretSourceName:
+                  secretStoreName:
                     type: string
                 type: object
                 x-kubernetes-map-type: atomic
@@ -230702,7 +230746,7 @@ spec:
                     type: string
                   rotateAfter:
                     type: string
-                  secretSourceName:
+                  secretStoreName:
                     type: string
                 type: object
                 x-kubernetes-map-type: atomic
@@ -234512,7 +234556,7 @@ spec:
                     type: string
                   rotateAfter:
                     type: string
-                  secretSourceName:
+                  secretStoreName:
                     type: string
                 type: object
                 x-kubernetes-map-type: atomic
@@ -239318,7 +239362,7 @@ spec:
                     type: string
                   rotateAfter:
                     type: string
-                  secretSourceName:
+                  secretStoreName:
                     type: string
                 type: object
                 x-kubernetes-map-type: atomic
@@ -243047,7 +243091,7 @@ spec:
                     type: string
                   rotateAfter:
                     type: string
-                  secretSourceName:
+                  secretStoreName:
                     type: string
                 type: object
                 x-kubernetes-map-type: atomic
@@ -244150,7 +244194,7 @@ spec:
                     type: string
                   rotateAfter:
                     type: string
-                  secretSourceName:
+                  secretStoreName:
                     type: string
                 type: object
                 x-kubernetes-map-type: atomic
@@ -254233,7 +254277,7 @@ spec:
                     type: string
                   rotateAfter:
                     type: string
-                  secretSourceName:
+                  secretStoreName:
                     type: string
                 type: object
                 x-kubernetes-map-type: atomic
@@ -267574,7 +267618,7 @@ spec:
                     type: string
                   rotateAfter:
                     type: string
-                  secretSourceName:
+                  secretStoreName:
                     type: string
                 type: object
                 x-kubernetes-map-type: atomic
@@ -267637,7 +267681,7 @@ spec:
                     type: string
                   rotateAfter:
                     type: string
-                  secretSourceName:
+                  secretStoreName:
                     type: string
                 type: object
                 x-kubernetes-map-type: atomic
@@ -271339,7 +271383,7 @@ spec:
                     type: string
                   rotateAfter:
                     type: string
-                  secretSourceName:
+                  secretStoreName:
                     type: string
                 type: object
                 x-kubernetes-map-type: atomic
@@ -271409,7 +271453,7 @@ spec:
                     type: string
                   rotateAfter:
                     type: string
-                  secretSourceName:
+                  secretStoreName:
                     type: string
                 type: object
                 x-kubernetes-map-type: atomic
@@ -281731,7 +281775,7 @@ spec:
                     type: string
                   rotateAfter:
                     type: string
-                  secretSourceName:
+                  secretStoreName:
                     type: string
                 type: object
                 x-kubernetes-map-type: atomic
@@ -288550,7 +288594,7 @@ spec:
                     type: string
                   rotateAfter:
                     type: string
-                  secretSourceName:
+                  secretStoreName:
                     type: string
                 type: object
                 x-kubernetes-map-type: atomic
@@ -298577,7 +298621,7 @@ spec:
                     type: string
                   rotateAfter:
                     type: string
-                  secretSourceName:
+                  secretStoreName:
                     type: string
                 type: object
                 x-kubernetes-map-type: atomic
@@ -299703,7 +299747,7 @@ spec:
                     type: string
                   rotateAfter:
                     type: string
-                  secretSourceName:
+                  secretStoreName:
                     type: string
                 type: object
                 x-kubernetes-map-type: atomic
@@ -319048,7 +319092,7 @@ spec:
                     type: string
                   rotateAfter:
                     type: string
-                  secretSourceName:
+                  secretStoreName:
                     type: string
                 type: object
                 x-kubernetes-map-type: atomic
@@ -359052,7 +359096,7 @@ spec:
                     type: string
                   rotateAfter:
                     type: string
-                  secretSourceName:
+                  secretStoreName:
                     type: string
                 type: object
                 x-kubernetes-map-type: atomic
@@ -365242,7 +365286,7 @@ spec:
                     type: string
                   rotateAfter:
                     type: string
-                  secretSourceName:
+                  secretStoreName:
                     type: string
                 type: object
                 x-kubernetes-map-type: atomic
@@ -369464,7 +369508,7 @@ spec:
                     type: string
                   rotateAfter:
                     type: string
-                  secretSourceName:
+                  secretStoreName:
                     type: string
                 type: object
                 x-kubernetes-map-type: atomic
@@ -376311,7 +376355,7 @@ spec:
                     type: string
                   rotateAfter:
                     type: string
-                  secretSourceName:
+                  secretStoreName:
                     type: string
                 type: object
                 x-kubernetes-map-type: atomic
@@ -376350,7 +376394,7 @@ spec:
                         type: string
                       rotateAfter:
                         type: string
-                      secretSourceName:
+                      secretStoreName:
                         type: string
                     type: object
                     x-kubernetes-map-type: atomic
@@ -379532,7 +379576,7 @@ spec:
                     type: string
                   rotateAfter:
                     type: string
-                  secretSourceName:
+                  secretStoreName:
                     type: string
                 type: object
                 x-kubernetes-map-type: atomic
@@ -389564,7 +389608,7 @@ spec:
                     type: string
                   rotateAfter:
                     type: string
-                  secretSourceName:
+                  secretStoreName:
                     type: string
                 type: object
                 x-kubernetes-map-type: atomic
@@ -389598,7 +389642,7 @@ spec:
                         type: string
                       rotateAfter:
                         type: string
-                      secretSourceName:
+                      secretStoreName:
                         type: string
                     type: object
                     x-kubernetes-map-type: atomic
@@ -392780,7 +392824,7 @@ spec:
                     type: string
                   rotateAfter:
                     type: string
-                  secretSourceName:
+                  secretStoreName:
                     type: string
                 type: object
                 x-kubernetes-map-type: atomic
@@ -396836,7 +396880,7 @@ spec:
                     type: string
                   rotateAfter:
                     type: string
-                  secretSourceName:
+                  secretStoreName:
                     type: string
                 type: object
                 x-kubernetes-map-type: atomic
@@ -401727,7 +401771,7 @@ spec:
                     type: string
                   rotateAfter:
                     type: string
-                  secretSourceName:
+                  secretStoreName:
                     type: string
                 type: object
                 x-kubernetes-map-type: atomic
@@ -409769,7 +409813,7 @@ spec:
                     type: string
                   rotateAfter:
                     type: string
-                  secretSourceName:
+                  secretStoreName:
                     type: string
                 type: object
                 x-kubernetes-map-type: atomic
@@ -414226,7 +414270,7 @@ spec:
                     type: string
                   rotateAfter:
                     type: string
-                  secretSourceName:
+                  secretStoreName:
                     type: string
                 type: object
                 x-kubernetes-map-type: atomic
@@ -425767,7 +425811,7 @@ spec:
                     type: string
                   rotateAfter:
                     type: string
-                  secretSourceName:
+                  secretStoreName:
                     type: string
                 type: object
                 x-kubernetes-map-type: atomic
@@ -446035,7 +446079,7 @@ spec:
                     type: string
                   rotateAfter:
                     type: string
-                  secretSourceName:
+                  secretStoreName:
                     type: string
                 type: object
                 x-kubernetes-map-type: atomic
@@ -461658,7 +461702,7 @@ spec:
                     type: string
                   rotateAfter:
                     type: string
-                  secretSourceName:
+                  secretStoreName:
                     type: string
                 type: object
                 x-kubernetes-map-type: atomic
@@ -469742,7 +469786,7 @@ spec:
                     type: string
                   rotateAfter:
                     type: string
-                  secretSourceName:
+                  secretStoreName:
                     type: string
                 type: object
                 x-kubernetes-map-type: atomic
@@ -477003,7 +477047,7 @@ spec:
                     type: string
                   rotateAfter:
                     type: string
-                  secretSourceName:
+                  secretStoreName:
                     type: string
                 type: object
                 x-kubernetes-map-type: atomic
@@ -481575,7 +481619,7 @@ spec:
                         type: string
                       rotateAfter:
                         type: string
-                      secretSourceName:
+                      secretStoreName:
                         type: string
                     type: object
                     x-kubernetes-map-type: atomic
@@ -481593,7 +481637,7 @@ spec:
                         type: string
                       rotateAfter:
                         type: string
-                      secretSourceName:
+                      secretStoreName:
                         type: string
                     type: object
                     x-kubernetes-map-type: atomic
@@ -481862,7 +481906,7 @@ spec:
                     type: string
                   rotateAfter:
                     type: string
-                  secretSourceName:
+                  secretStoreName:
                     type: string
                 type: object
                 x-kubernetes-map-type: atomic
@@ -486099,7 +486143,7 @@ spec:
                         type: string
                       rotateAfter:
                         type: string
-                      secretSourceName:
+                      secretStoreName:
                         type: string
                     type: object
                     x-kubernetes-map-type: atomic
@@ -486117,7 +486161,7 @@ spec:
                         type: string
                       rotateAfter:
                         type: string
-                      secretSourceName:
+                      secretStoreName:
                         type: string
                     type: object
                     x-kubernetes-map-type: atomic
@@ -486352,7 +486396,7 @@ spec:
                     type: string
                   rotateAfter:
                     type: string
-                  secretSourceName:
+                  secretStoreName:
                     type: string
                 type: object
                 x-kubernetes-map-type: atomic
@@ -490026,7 +490070,7 @@ spec:
                     type: string
                   rotateAfter:
                     type: string
-                  secretSourceName:
+                  secretStoreName:
                     type: string
                 type: object
                 x-kubernetes-map-type: atomic
@@ -493308,7 +493352,7 @@ spec:
                     type: string
                   rotateAfter:
                     type: string
-                  secretSourceName:
+                  secretStoreName:
                     type: string
                 type: object
                 x-kubernetes-map-type: atomic
@@ -497110,7 +497154,7 @@ spec:
                     type: string
                   rotateAfter:
                     type: string
-                  secretSourceName:
+                  secretStoreName:
                     type: string
                 type: object
                 x-kubernetes-map-type: atomic
@@ -502102,7 +502146,7 @@ spec:
                     type: string
                   rotateAfter:
                     type: string
-                  secretSourceName:
+                  secretStoreName:
                     type: string
                 type: object
                 x-kubernetes-map-type: atomic
@@ -506652,7 +506696,7 @@ spec:
                     type: string
                   rotateAfter:
                     type: string
-                  secretSourceName:
+                  secretStoreName:
                     type: string
                 type: object
                 x-kubernetes-map-type: atomic
@@ -510317,7 +510361,7 @@ spec:
                     type: string
                   rotateAfter:
                     type: string
-                  secretSourceName:
+                  secretStoreName:
                     type: string
                 type: object
                 x-kubernetes-map-type: atomic
@@ -513578,7 +513622,7 @@ spec:
                     type: string
                   rotateAfter:
                     type: string
-                  secretSourceName:
+                  secretStoreName:
                     type: string
                 type: object
                 x-kubernetes-map-type: atomic
@@ -517383,7 +517427,7 @@ spec:
                     type: string
                   rotateAfter:
                     type: string
-                  secretSourceName:
+                  secretStoreName:
                     type: string
                 type: object
                 x-kubernetes-map-type: atomic
@@ -522225,7 +522269,7 @@ spec:
                     type: string
                   rotateAfter:
                     type: string
-                  secretSourceName:
+                  secretStoreName:
                     type: string
                 type: object
                 x-kubernetes-map-type: atomic
@@ -526698,7 +526742,7 @@ spec:
                     type: string
                   rotateAfter:
                     type: string
-                  secretSourceName:
+                  secretStoreName:
                     type: string
                 type: object
                 x-kubernetes-map-type: atomic
@@ -530393,7 +530437,7 @@ spec:
                     type: string
                   rotateAfter:
                     type: string
-                  secretSourceName:
+                  secretStoreName:
                     type: string
                 type: object
                 x-kubernetes-map-type: atomic
@@ -533684,7 +533728,7 @@ spec:
                     type: string
                   rotateAfter:
                     type: string
-                  secretSourceName:
+                  secretStoreName:
                     type: string
                 type: object
                 x-kubernetes-map-type: atomic
@@ -534787,7 +534831,7 @@ spec:
                     type: string
                   rotateAfter:
                     type: string
-                  secretSourceName:
+                  secretStoreName:
                     type: string
                 type: object
                 x-kubernetes-map-type: atomic
@@ -544868,7 +544912,7 @@ spec:
                     type: string
                   rotateAfter:
                     type: string
-                  secretSourceName:
+                  secretStoreName:
                     type: string
                 type: object
                 x-kubernetes-map-type: atomic
@@ -558207,7 +558251,7 @@ spec:
                     type: string
                   rotateAfter:
                     type: string
-                  secretSourceName:
+                  secretStoreName:
                     type: string
                 type: object
                 x-kubernetes-map-type: atomic
@@ -558270,7 +558314,7 @@ spec:
                     type: string
                   rotateAfter:
                     type: string
-                  secretSourceName:
+                  secretStoreName:
                     type: string
                 type: object
                 x-kubernetes-map-type: atomic
