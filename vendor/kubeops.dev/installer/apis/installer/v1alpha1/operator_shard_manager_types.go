@@ -47,25 +47,22 @@ type OperatorShardManagerSpec struct {
 	//+optional
 	NameOverride string `json:"nameOverride"`
 	//+optional
-	FullnameOverride string `json:"fullnameOverride"`
+	FullnameOverride string    `json:"fullnameOverride"`
+	ReplicaCount     int       `json:"replicaCount"`
+	RegistryFQDN     string    `json:"registryFQDN"`
+	Image            Container `json:"image"`
 	//+optional
-	RegistryFQDN string         `json:"registryFQDN"`
-	ReplicaCount int32          `json:"replicaCount"`
-	Image        ImageReference `json:"image"`
+	ImagePullSecrets []string           `json:"imagePullSecrets"`
+	ImagePullPolicy  string             `json:"imagePullPolicy"`
+	ServiceAccount   ServiceAccountSpec `json:"serviceAccount"`
 	//+optional
-	ImagePullSecrets []string `json:"imagePullSecrets"`
+	Annotations map[string]string `json:"annotations"`
 	//+optional
 	PodAnnotations map[string]string `json:"podAnnotations"`
-	//+optional
-	PodLabels map[string]string `json:"podLabels"`
 	// PodSecurityContext holds pod-level security attributes and common container settings.
 	// Optional: Defaults to empty.  See type description for default values of each field.
 	// +optional
 	PodSecurityContext *core.PodSecurityContext `json:"podSecurityContext"`
-	//+optional
-	SecurityContext *core.SecurityContext `json:"securityContext"`
-	//+optional
-	Resources core.ResourceRequirements `json:"resources"`
 	//+optional
 	NodeSelector map[string]string `json:"nodeSelector"`
 	// If specified, the pod's tolerations.
@@ -73,15 +70,11 @@ type OperatorShardManagerSpec struct {
 	Tolerations []core.Toleration `json:"tolerations"`
 	// If specified, the pod's scheduling constraints
 	// +optional
-	Affinity *core.Affinity `json:"affinity"`
+	Affinity   *core.Affinity `json:"affinity"`
+	Monitoring Monitoring     `json:"monitoring"`
+
 	// +optional
-	LivenessProbe *core.Probe `json:"livenessProbe"`
-	// +optional
-	ReadinessProbe *core.Probe        `json:"readinessProbe"`
-	Service        ServiceSpec        `json:"service"`
-	ServiceAccount ServiceAccountSpec `json:"serviceAccount"`
-	Volumes        []core.Volume      `json:"volumes"`
-	VolumeMounts   []core.VolumeMount `json:"volumeMounts"`
+	NetworkPolicy NetworkPolicy `json:"networkPolicy"`
 }
 
 type ImageReference struct {
