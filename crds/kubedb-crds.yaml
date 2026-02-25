@@ -79315,6 +79315,13 @@ spec:
             type: object
           spec:
             properties:
+              coordinator:
+                properties:
+                  image:
+                    type: string
+                required:
+                - image
+                type: object
               db:
                 properties:
                   image:
@@ -79323,8 +79330,6 @@ spec:
                 - image
                 type: object
               deprecated:
-                type: boolean
-              endOfLife:
                 type: boolean
               securityContext:
                 properties:
@@ -81900,6 +81905,7 @@ spec:
                 - KubeDB
                 - DocumentDB
                 - PostgreSQL
+                - Percona
                 type: string
               endOfLife:
                 type: boolean
@@ -414682,6 +414688,24 @@ spec:
                     - Standalone
                     - SystemReplication
                     type: string
+                  systemReplication:
+                    properties:
+                      operationMode:
+                        default: logreplay
+                        enum:
+                        - logreplay
+                        - delta_datashipping
+                        - logreplay_readaccess
+                        type: string
+                      replicationMode:
+                        default: sync
+                        enum:
+                        - sync
+                        - syncmem
+                        - async
+                        - fullsync
+                        type: string
+                    type: object
                 type: object
               version:
                 type: string
