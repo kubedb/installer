@@ -98089,6 +98089,16 @@ spec:
                     - restoreTask
                     type: object
                 type: object
+              tde:
+                properties:
+                  extensionName:
+                    default: pg_tde
+                    type: string
+                  supported:
+                    type: boolean
+                required:
+                - supported
+                type: object
               tls:
                 properties:
                   disableSSLSessionResumption:
@@ -137295,6 +137305,15 @@ spec:
                   - alias
                   type: object
                 type: array
+              sslMode:
+                enum:
+                - disable
+                - allow
+                - prefer
+                - require
+                - verify-ca
+                - verify-full
+                type: string
               standbyMode:
                 enum:
                 - Hot
@@ -137398,6 +137417,213 @@ spec:
                 - Synchronous
                 - Asynchronous
                 type: string
+              tls:
+                properties:
+                  dbTLS:
+                    properties:
+                      certificates:
+                        items:
+                          properties:
+                            alias:
+                              type: string
+                            dnsNames:
+                              items:
+                                type: string
+                              type: array
+                            duration:
+                              type: string
+                            emailAddresses:
+                              items:
+                                type: string
+                              type: array
+                            ipAddresses:
+                              items:
+                                type: string
+                              type: array
+                            issuerRef:
+                              properties:
+                                apiGroup:
+                                  type: string
+                                kind:
+                                  type: string
+                                name:
+                                  type: string
+                              required:
+                              - kind
+                              - name
+                              type: object
+                              x-kubernetes-map-type: atomic
+                            privateKey:
+                              properties:
+                                encoding:
+                                  enum:
+                                  - PKCS1
+                                  - PKCS8
+                                  type: string
+                              type: object
+                            renewBefore:
+                              type: string
+                            secretName:
+                              type: string
+                            subject:
+                              properties:
+                                countries:
+                                  items:
+                                    type: string
+                                  type: array
+                                localities:
+                                  items:
+                                    type: string
+                                  type: array
+                                organizationalUnits:
+                                  items:
+                                    type: string
+                                  type: array
+                                organizations:
+                                  items:
+                                    type: string
+                                  type: array
+                                postalCodes:
+                                  items:
+                                    type: string
+                                  type: array
+                                provinces:
+                                  items:
+                                    type: string
+                                  type: array
+                                serialNumber:
+                                  type: string
+                                streetAddresses:
+                                  items:
+                                    type: string
+                                  type: array
+                              type: object
+                            uris:
+                              items:
+                                type: string
+                              type: array
+                          required:
+                          - alias
+                          type: object
+                        type: array
+                      issuerRef:
+                        properties:
+                          apiGroup:
+                            type: string
+                          kind:
+                            type: string
+                          name:
+                            type: string
+                        required:
+                        - kind
+                        - name
+                        type: object
+                        x-kubernetes-map-type: atomic
+                    type: object
+                  gatewayMutualTLSEnabled:
+                    type: boolean
+                  gatewayTLS:
+                    properties:
+                      certificates:
+                        items:
+                          properties:
+                            alias:
+                              type: string
+                            dnsNames:
+                              items:
+                                type: string
+                              type: array
+                            duration:
+                              type: string
+                            emailAddresses:
+                              items:
+                                type: string
+                              type: array
+                            ipAddresses:
+                              items:
+                                type: string
+                              type: array
+                            issuerRef:
+                              properties:
+                                apiGroup:
+                                  type: string
+                                kind:
+                                  type: string
+                                name:
+                                  type: string
+                              required:
+                              - kind
+                              - name
+                              type: object
+                              x-kubernetes-map-type: atomic
+                            privateKey:
+                              properties:
+                                encoding:
+                                  enum:
+                                  - PKCS1
+                                  - PKCS8
+                                  type: string
+                              type: object
+                            renewBefore:
+                              type: string
+                            secretName:
+                              type: string
+                            subject:
+                              properties:
+                                countries:
+                                  items:
+                                    type: string
+                                  type: array
+                                localities:
+                                  items:
+                                    type: string
+                                  type: array
+                                organizationalUnits:
+                                  items:
+                                    type: string
+                                  type: array
+                                organizations:
+                                  items:
+                                    type: string
+                                  type: array
+                                postalCodes:
+                                  items:
+                                    type: string
+                                  type: array
+                                provinces:
+                                  items:
+                                    type: string
+                                  type: array
+                                serialNumber:
+                                  type: string
+                                streetAddresses:
+                                  items:
+                                    type: string
+                                  type: array
+                              type: object
+                            uris:
+                              items:
+                                type: string
+                              type: array
+                          required:
+                          - alias
+                          type: object
+                        type: array
+                      issuerRef:
+                        properties:
+                          apiGroup:
+                            type: string
+                          kind:
+                            type: string
+                          name:
+                            type: string
+                        required:
+                        - kind
+                        - name
+                        type: object
+                        x-kubernetes-map-type: atomic
+                    type: object
+                type: object
               version:
                 type: string
             required:
@@ -332872,6 +333098,80 @@ spec:
                   useWildcard:
                     type: boolean
                 type: object
+              tde:
+                properties:
+                  cipher:
+                    enum:
+                    - aes_128
+                    - aes_256
+                    type: string
+                  defaultEncryptedTables:
+                    type: boolean
+                  encryptWAL:
+                    type: boolean
+                  enforceEncryption:
+                    type: boolean
+                  keyProvider:
+                    properties:
+                      file:
+                        properties:
+                          path:
+                            type: string
+                        required:
+                        - path
+                        type: object
+                      kmip:
+                        properties:
+                          address:
+                            type: string
+                          credentialSecretRef:
+                            properties:
+                              name:
+                                default: ""
+                                type: string
+                            type: object
+                            x-kubernetes-map-type: atomic
+                          port:
+                            format: int32
+                            maximum: 65535
+                            minimum: 1
+                            type: integer
+                        required:
+                        - address
+                        - credentialSecretRef
+                        - port
+                        type: object
+                      vault:
+                        properties:
+                          address:
+                            type: string
+                          caSecretRef:
+                            properties:
+                              name:
+                                default: ""
+                                type: string
+                            type: object
+                            x-kubernetes-map-type: atomic
+                          mountPath:
+                            type: string
+                          namespace:
+                            type: string
+                          tokenSecretRef:
+                            properties:
+                              name:
+                                default: ""
+                                type: string
+                            type: object
+                            x-kubernetes-map-type: atomic
+                        required:
+                        - address
+                        - mountPath
+                        - tokenSecretRef
+                        type: object
+                    type: object
+                required:
+                - keyProvider
+                type: object
               tls:
                 properties:
                   certificates:
@@ -366242,6 +366542,23 @@ spec:
                 type: string
               configuration:
                 properties:
+                  backup:
+                    properties:
+                      gcsSecret:
+                        properties:
+                          name:
+                            default: ""
+                            type: string
+                        type: object
+                        x-kubernetes-map-type: atomic
+                      s3Secret:
+                        properties:
+                          name:
+                            default: ""
+                            type: string
+                        type: object
+                        x-kubernetes-map-type: atomic
+                    type: object
                   inline:
                     additionalProperties:
                       type: string
@@ -434878,6 +435195,15 @@ spec:
                   - alias
                   type: object
                 type: array
+              sslMode:
+                enum:
+                - disable
+                - allow
+                - prefer
+                - require
+                - verify-ca
+                - verify-full
+                type: string
               standbyMode:
                 enum:
                 - Hot
@@ -434981,6 +435307,213 @@ spec:
                 - Synchronous
                 - Asynchronous
                 type: string
+              tls:
+                properties:
+                  dbTLS:
+                    properties:
+                      certificates:
+                        items:
+                          properties:
+                            alias:
+                              type: string
+                            dnsNames:
+                              items:
+                                type: string
+                              type: array
+                            duration:
+                              type: string
+                            emailAddresses:
+                              items:
+                                type: string
+                              type: array
+                            ipAddresses:
+                              items:
+                                type: string
+                              type: array
+                            issuerRef:
+                              properties:
+                                apiGroup:
+                                  type: string
+                                kind:
+                                  type: string
+                                name:
+                                  type: string
+                              required:
+                              - kind
+                              - name
+                              type: object
+                              x-kubernetes-map-type: atomic
+                            privateKey:
+                              properties:
+                                encoding:
+                                  enum:
+                                  - PKCS1
+                                  - PKCS8
+                                  type: string
+                              type: object
+                            renewBefore:
+                              type: string
+                            secretName:
+                              type: string
+                            subject:
+                              properties:
+                                countries:
+                                  items:
+                                    type: string
+                                  type: array
+                                localities:
+                                  items:
+                                    type: string
+                                  type: array
+                                organizationalUnits:
+                                  items:
+                                    type: string
+                                  type: array
+                                organizations:
+                                  items:
+                                    type: string
+                                  type: array
+                                postalCodes:
+                                  items:
+                                    type: string
+                                  type: array
+                                provinces:
+                                  items:
+                                    type: string
+                                  type: array
+                                serialNumber:
+                                  type: string
+                                streetAddresses:
+                                  items:
+                                    type: string
+                                  type: array
+                              type: object
+                            uris:
+                              items:
+                                type: string
+                              type: array
+                          required:
+                          - alias
+                          type: object
+                        type: array
+                      issuerRef:
+                        properties:
+                          apiGroup:
+                            type: string
+                          kind:
+                            type: string
+                          name:
+                            type: string
+                        required:
+                        - kind
+                        - name
+                        type: object
+                        x-kubernetes-map-type: atomic
+                    type: object
+                  gatewayMutualTLSEnabled:
+                    type: boolean
+                  gatewayTLS:
+                    properties:
+                      certificates:
+                        items:
+                          properties:
+                            alias:
+                              type: string
+                            dnsNames:
+                              items:
+                                type: string
+                              type: array
+                            duration:
+                              type: string
+                            emailAddresses:
+                              items:
+                                type: string
+                              type: array
+                            ipAddresses:
+                              items:
+                                type: string
+                              type: array
+                            issuerRef:
+                              properties:
+                                apiGroup:
+                                  type: string
+                                kind:
+                                  type: string
+                                name:
+                                  type: string
+                              required:
+                              - kind
+                              - name
+                              type: object
+                              x-kubernetes-map-type: atomic
+                            privateKey:
+                              properties:
+                                encoding:
+                                  enum:
+                                  - PKCS1
+                                  - PKCS8
+                                  type: string
+                              type: object
+                            renewBefore:
+                              type: string
+                            secretName:
+                              type: string
+                            subject:
+                              properties:
+                                countries:
+                                  items:
+                                    type: string
+                                  type: array
+                                localities:
+                                  items:
+                                    type: string
+                                  type: array
+                                organizationalUnits:
+                                  items:
+                                    type: string
+                                  type: array
+                                organizations:
+                                  items:
+                                    type: string
+                                  type: array
+                                postalCodes:
+                                  items:
+                                    type: string
+                                  type: array
+                                provinces:
+                                  items:
+                                    type: string
+                                  type: array
+                                serialNumber:
+                                  type: string
+                                streetAddresses:
+                                  items:
+                                    type: string
+                                  type: array
+                              type: object
+                            uris:
+                              items:
+                                type: string
+                              type: array
+                          required:
+                          - alias
+                          type: object
+                        type: array
+                      issuerRef:
+                        properties:
+                          apiGroup:
+                            type: string
+                          kind:
+                            type: string
+                          name:
+                            type: string
+                        required:
+                        - kind
+                        - name
+                        type: object
+                        x-kubernetes-map-type: atomic
+                    type: object
+                type: object
               version:
                 type: string
             required:
@@ -687995,6 +688528,80 @@ spec:
                   useWildcard:
                     type: boolean
                 type: object
+              tde:
+                properties:
+                  cipher:
+                    enum:
+                    - aes_128
+                    - aes_256
+                    type: string
+                  defaultEncryptedTables:
+                    type: boolean
+                  encryptWAL:
+                    type: boolean
+                  enforceEncryption:
+                    type: boolean
+                  keyProvider:
+                    properties:
+                      file:
+                        properties:
+                          path:
+                            type: string
+                        required:
+                        - path
+                        type: object
+                      kmip:
+                        properties:
+                          address:
+                            type: string
+                          credentialSecretRef:
+                            properties:
+                              name:
+                                default: ""
+                                type: string
+                            type: object
+                            x-kubernetes-map-type: atomic
+                          port:
+                            format: int32
+                            maximum: 65535
+                            minimum: 1
+                            type: integer
+                        required:
+                        - address
+                        - credentialSecretRef
+                        - port
+                        type: object
+                      vault:
+                        properties:
+                          address:
+                            type: string
+                          caSecretRef:
+                            properties:
+                              name:
+                                default: ""
+                                type: string
+                            type: object
+                            x-kubernetes-map-type: atomic
+                          mountPath:
+                            type: string
+                          namespace:
+                            type: string
+                          tokenSecretRef:
+                            properties:
+                              name:
+                                default: ""
+                                type: string
+                            type: object
+                            x-kubernetes-map-type: atomic
+                        required:
+                        - address
+                        - mountPath
+                        - tokenSecretRef
+                        type: object
+                    type: object
+                required:
+                - keyProvider
+                type: object
               tls:
                 properties:
                   certificates:
@@ -737924,6 +738531,23 @@ spec:
                 type: string
               configuration:
                 properties:
+                  backup:
+                    properties:
+                      gcsSecret:
+                        properties:
+                          name:
+                            default: ""
+                            type: string
+                        type: object
+                        x-kubernetes-map-type: atomic
+                      s3Secret:
+                        properties:
+                          name:
+                            default: ""
+                            type: string
+                        type: object
+                        x-kubernetes-map-type: atomic
+                    type: object
                   inline:
                     additionalProperties:
                       type: string
@@ -761755,6 +762379,9 @@ spec:
                 x-kubernetes-map-type: atomic
               horizontalScaling:
                 properties:
+                  clickHouseKeeper:
+                    format: int32
+                    type: integer
                   replicas:
                     format: int32
                     type: integer
@@ -761931,6 +762558,54 @@ spec:
                 type: object
               verticalScaling:
                 properties:
+                  clickHouseKeeper:
+                    properties:
+                      nodeSelectionPolicy:
+                        type: string
+                      resources:
+                        properties:
+                          claims:
+                            items:
+                              properties:
+                                name:
+                                  type: string
+                                request:
+                                  type: string
+                              required:
+                              - name
+                              type: object
+                            type: array
+                            x-kubernetes-list-map-keys:
+                            - name
+                            x-kubernetes-list-type: map
+                          limits:
+                            additionalProperties:
+                              anyOf:
+                              - type: integer
+                              - type: string
+                              pattern: ^(\+|-)?(([0-9]+(\.[0-9]*)?)|(\.[0-9]+))(([KMGTPE]i)|[numkMGTPE]|([eE](\+|-)?(([0-9]+(\.[0-9]*)?)|(\.[0-9]+))))?$
+                              x-kubernetes-int-or-string: true
+                            type: object
+                          requests:
+                            additionalProperties:
+                              anyOf:
+                              - type: integer
+                              - type: string
+                              pattern: ^(\+|-)?(([0-9]+(\.[0-9]*)?)|(\.[0-9]+))(([KMGTPE]i)|[numkMGTPE]|([eE](\+|-)?(([0-9]+(\.[0-9]*)?)|(\.[0-9]+))))?$
+                              x-kubernetes-int-or-string: true
+                            type: object
+                        type: object
+                      topology:
+                        properties:
+                          key:
+                            type: string
+                          value:
+                            type: string
+                        required:
+                        - key
+                        - value
+                        type: object
+                    type: object
                   mode:
                     default: Restart
                     enum:
@@ -761988,6 +762663,12 @@ spec:
                 type: object
               volumeExpansion:
                 properties:
+                  clickHouseKeeper:
+                    anyOf:
+                    - type: integer
+                    - type: string
+                    pattern: ^(\+|-)?(([0-9]+(\.[0-9]*)?)|(\.[0-9]+))(([KMGTPE]i)|[numkMGTPE]|([eE](\+|-)?(([0-9]+(\.[0-9]*)?)|(\.[0-9]+))))?$
+                    x-kubernetes-int-or-string: true
                   mode:
                     enum:
                     - Offline
@@ -762705,108 +763386,234 @@ spec:
                 type: string
               tls:
                 properties:
-                  certificates:
-                    items:
-                      properties:
-                        alias:
-                          type: string
-                        dnsNames:
-                          items:
-                            type: string
-                          type: array
-                        duration:
-                          type: string
-                        emailAddresses:
-                          items:
-                            type: string
-                          type: array
-                        ipAddresses:
-                          items:
-                            type: string
-                          type: array
-                        issuerRef:
-                          properties:
-                            apiGroup:
-                              type: string
-                            kind:
-                              type: string
-                            name:
-                              type: string
-                          required:
-                          - kind
-                          - name
-                          type: object
-                          x-kubernetes-map-type: atomic
-                        privateKey:
-                          properties:
-                            encoding:
-                              enum:
-                              - PKCS1
-                              - PKCS8
-                              type: string
-                          type: object
-                        renewBefore:
-                          type: string
-                        secretName:
-                          type: string
-                        subject:
-                          properties:
-                            countries:
-                              items:
-                                type: string
-                              type: array
-                            localities:
-                              items:
-                                type: string
-                              type: array
-                            organizationalUnits:
-                              items:
-                                type: string
-                              type: array
-                            organizations:
-                              items:
-                                type: string
-                              type: array
-                            postalCodes:
-                              items:
-                                type: string
-                              type: array
-                            provinces:
-                              items:
-                                type: string
-                              type: array
-                            serialNumber:
-                              type: string
-                            streetAddresses:
-                              items:
-                                type: string
-                              type: array
-                          type: object
-                        uris:
-                          items:
-                            type: string
-                          type: array
-                      required:
-                      - alias
-                      type: object
-                    type: array
-                  issuerRef:
+                  clientAuthMode:
+                    enum:
+                    - scram
+                    - cert
+                    type: string
+                  dbTLS:
                     properties:
-                      apiGroup:
-                        type: string
-                      kind:
-                        type: string
-                      name:
-                        type: string
-                    required:
-                    - kind
-                    - name
+                      certificates:
+                        items:
+                          properties:
+                            alias:
+                              type: string
+                            dnsNames:
+                              items:
+                                type: string
+                              type: array
+                            duration:
+                              type: string
+                            emailAddresses:
+                              items:
+                                type: string
+                              type: array
+                            ipAddresses:
+                              items:
+                                type: string
+                              type: array
+                            issuerRef:
+                              properties:
+                                apiGroup:
+                                  type: string
+                                kind:
+                                  type: string
+                                name:
+                                  type: string
+                              required:
+                              - kind
+                              - name
+                              type: object
+                              x-kubernetes-map-type: atomic
+                            privateKey:
+                              properties:
+                                encoding:
+                                  enum:
+                                  - PKCS1
+                                  - PKCS8
+                                  type: string
+                              type: object
+                            renewBefore:
+                              type: string
+                            secretName:
+                              type: string
+                            subject:
+                              properties:
+                                countries:
+                                  items:
+                                    type: string
+                                  type: array
+                                localities:
+                                  items:
+                                    type: string
+                                  type: array
+                                organizationalUnits:
+                                  items:
+                                    type: string
+                                  type: array
+                                organizations:
+                                  items:
+                                    type: string
+                                  type: array
+                                postalCodes:
+                                  items:
+                                    type: string
+                                  type: array
+                                provinces:
+                                  items:
+                                    type: string
+                                  type: array
+                                serialNumber:
+                                  type: string
+                                streetAddresses:
+                                  items:
+                                    type: string
+                                  type: array
+                              type: object
+                            uris:
+                              items:
+                                type: string
+                              type: array
+                          required:
+                          - alias
+                          type: object
+                        type: array
+                      issuerRef:
+                        properties:
+                          apiGroup:
+                            type: string
+                          kind:
+                            type: string
+                          name:
+                            type: string
+                        required:
+                        - kind
+                        - name
+                        type: object
+                        x-kubernetes-map-type: atomic
+                      remove:
+                        type: boolean
+                      rotateCertificates:
+                        type: boolean
                     type: object
-                    x-kubernetes-map-type: atomic
+                  gatewayMutualTLSEnabled:
+                    type: boolean
+                  gatewayTLS:
+                    properties:
+                      certificates:
+                        items:
+                          properties:
+                            alias:
+                              type: string
+                            dnsNames:
+                              items:
+                                type: string
+                              type: array
+                            duration:
+                              type: string
+                            emailAddresses:
+                              items:
+                                type: string
+                              type: array
+                            ipAddresses:
+                              items:
+                                type: string
+                              type: array
+                            issuerRef:
+                              properties:
+                                apiGroup:
+                                  type: string
+                                kind:
+                                  type: string
+                                name:
+                                  type: string
+                              required:
+                              - kind
+                              - name
+                              type: object
+                              x-kubernetes-map-type: atomic
+                            privateKey:
+                              properties:
+                                encoding:
+                                  enum:
+                                  - PKCS1
+                                  - PKCS8
+                                  type: string
+                              type: object
+                            renewBefore:
+                              type: string
+                            secretName:
+                              type: string
+                            subject:
+                              properties:
+                                countries:
+                                  items:
+                                    type: string
+                                  type: array
+                                localities:
+                                  items:
+                                    type: string
+                                  type: array
+                                organizationalUnits:
+                                  items:
+                                    type: string
+                                  type: array
+                                organizations:
+                                  items:
+                                    type: string
+                                  type: array
+                                postalCodes:
+                                  items:
+                                    type: string
+                                  type: array
+                                provinces:
+                                  items:
+                                    type: string
+                                  type: array
+                                serialNumber:
+                                  type: string
+                                streetAddresses:
+                                  items:
+                                    type: string
+                                  type: array
+                              type: object
+                            uris:
+                              items:
+                                type: string
+                              type: array
+                          required:
+                          - alias
+                          type: object
+                        type: array
+                      issuerRef:
+                        properties:
+                          apiGroup:
+                            type: string
+                          kind:
+                            type: string
+                          name:
+                            type: string
+                        required:
+                        - kind
+                        - name
+                        type: object
+                        x-kubernetes-map-type: atomic
+                      remove:
+                        type: boolean
+                      rotateCertificates:
+                        type: boolean
+                    type: object
                   remove:
                     type: boolean
-                  rotateCertificates:
-                    type: boolean
+                  sslMode:
+                    enum:
+                    - disable
+                    - allow
+                    - prefer
+                    - require
+                    - verify-ca
+                    - verify-full
+                    type: string
                 type: object
               type:
                 enum:
@@ -765054,6 +765861,12 @@ spec:
                     type: string
                 type: object
                 x-kubernetes-map-type: atomic
+              horizontalScaling:
+                properties:
+                  replicas:
+                    format: int32
+                    type: integer
+                type: object
               maxRetries:
                 default: 1
                 format: int32
@@ -765178,6 +765991,8 @@ spec:
                 type: object
               type:
                 enum:
+                - UpdateVersion
+                - HorizontalScaling
                 - VerticalScaling
                 - VolumeExpansion
                 - Restart
@@ -765186,6 +766001,11 @@ spec:
                 - RotateAuth
                 - StorageMigration
                 type: string
+              updateVersion:
+                properties:
+                  targetVersion:
+                    type: string
+                type: object
               verticalScaling:
                 properties:
                   coordinator:
@@ -770015,6 +770835,19 @@ spec:
                     type: string
                   requireSSL:
                     type: boolean
+                  targetTopologyMode:
+                    allOf:
+                    - enum:
+                      - GroupReplication
+                      - InnoDBCluster
+                      - RemoteReplica
+                      - SemiSync
+                    - enum:
+                      - GroupReplication
+                      - InnoDBCluster
+                      - SemiSync
+                    default: GroupReplication
+                    type: string
                 required:
                 - mode
                 type: object
@@ -772586,6 +773419,12 @@ spec:
                     type: string
                 type: object
                 x-kubernetes-map-type: atomic
+              enableWALEncryption:
+                properties:
+                  keyName:
+                    pattern: ^[A-Za-z0-9_-]{1,128}$
+                    type: string
+                type: object
               forceFailOver:
                 properties:
                   candidates:
@@ -772861,6 +773700,12 @@ spec:
                 type: object
               restart:
                 type: object
+              rotatePrincipalKey:
+                properties:
+                  keyName:
+                    pattern: ^[A-Za-z0-9_-]{1,128}$
+                    type: string
+                type: object
               setRaftKeyPair:
                 properties:
                   keyPair:
@@ -773006,6 +773851,8 @@ spec:
                 - ForceFailOver
                 - SetRaftKeyPair
                 - StorageMigration
+                - RotatePrincipalKey
+                - EnableWALEncryption
                 type: string
               updateVersion:
                 properties:
@@ -776108,6 +776955,23 @@ spec:
                     additionalProperties:
                       type: string
                     type: object
+                  backup:
+                    properties:
+                      gcsSecret:
+                        properties:
+                          name:
+                            default: ""
+                            type: string
+                        type: object
+                        x-kubernetes-map-type: atomic
+                      s3Secret:
+                        properties:
+                          name:
+                            default: ""
+                            type: string
+                        type: object
+                        x-kubernetes-map-type: atomic
+                    type: object
                   configSecret:
                     properties:
                       name:
@@ -776855,6 +777719,7 @@ spec:
                 type: object
               type:
                 enum:
+                - UpdateVersion
                 - HorizontalScaling
                 - VerticalScaling
                 - VolumeExpansion
@@ -776864,6 +777729,11 @@ spec:
                 - RotateAuth
                 - StorageMigration
                 type: string
+              updateVersion:
+                properties:
+                  targetVersion:
+                    type: string
+                type: object
               verticalScaling:
                 properties:
                   mode:
