@@ -25719,6 +25719,7 @@ spec:
     storage: true
     subresources:
       status: {}
+
 ---
 apiVersion: apiextensions.k8s.io/v1
 kind: CustomResourceDefinition
@@ -96884,6 +96885,7 @@ spec:
     storage: true
     subresources:
       status: {}
+
 ---
 apiVersion: apiextensions.k8s.io/v1
 kind: CustomResourceDefinition
@@ -108148,6 +108150,7 @@ spec:
     served: true
     storage: true
     subresources: {}
+
 ---
 apiVersion: apiextensions.k8s.io/v1
 kind: CustomResourceDefinition
@@ -110859,6 +110862,7 @@ spec:
                 - DocumentDB
                 - PostgreSQL
                 - Percona
+                - AppsCode
                 type: string
               endOfLife:
                 type: boolean
@@ -110882,6 +110886,13 @@ spec:
                     type: string
                 required:
                 - image
+                type: object
+              license:
+                properties:
+                  required:
+                    type: boolean
+                required:
+                - required
                 type: object
               podSecurityPolicies:
                 properties:
@@ -219242,6 +219253,7 @@ spec:
     storage: true
     subresources:
       status: {}
+
 ---
 apiVersion: apiextensions.k8s.io/v1
 kind: CustomResourceDefinition
@@ -316778,6 +316790,53 @@ spec:
                     additionalProperties:
                       type: string
                     type: object
+                  remoteAliasKeystore:
+                    properties:
+                      keyName:
+                        minLength: 1
+                        type: string
+                      keystoreRef:
+                        properties:
+                          key:
+                            type: string
+                          name:
+                            default: ""
+                            type: string
+                          optional:
+                            type: boolean
+                        required:
+                        - key
+                        type: object
+                        x-kubernetes-map-type: atomic
+                      passwordRef:
+                        properties:
+                          key:
+                            type: string
+                          name:
+                            default: ""
+                            type: string
+                          optional:
+                            type: boolean
+                        required:
+                        - key
+                        type: object
+                        x-kubernetes-map-type: atomic
+                    required:
+                    - keyName
+                    - keystoreRef
+                    - passwordRef
+                    type: object
+                    x-kubernetes-validations:
+                    - message: keystoreRef.name must be non-empty
+                      rule: has(self.keystoreRef.name) && size(self.keystoreRef.name)
+                        > 0
+                    - message: keystoreRef.key must be non-empty
+                      rule: size(self.keystoreRef.key) > 0
+                    - message: passwordRef.name must be non-empty
+                      rule: has(self.passwordRef.name) && size(self.passwordRef.name)
+                        > 0
+                    - message: passwordRef.key must be non-empty
+                      rule: size(self.passwordRef.key) > 0
                   secretName:
                     type: string
                 type: object
@@ -347114,6 +347173,24 @@ spec:
                     default: 60s
                     type: string
                 type: object
+              license:
+                properties:
+                  secretRef:
+                    properties:
+                      key:
+                        type: string
+                      name:
+                        default: ""
+                        type: string
+                      optional:
+                        type: boolean
+                    required:
+                    - key
+                    type: object
+                    x-kubernetes-map-type: atomic
+                required:
+                - secretRef
+                type: object
               mode:
                 type: string
               monitor:
@@ -355543,6 +355620,8 @@ spec:
                     format: int32
                     type: integer
                 type: object
+              jwtRbac:
+                type: boolean
               mode:
                 enum:
                 - Standalone
@@ -528702,6 +528781,7 @@ spec:
     storage: true
     subresources:
       status: {}
+
 ---
 apiVersion: apiextensions.k8s.io/v1
 kind: CustomResourceDefinition
@@ -669187,6 +669267,53 @@ spec:
                     additionalProperties:
                       type: string
                     type: object
+                  remoteAliasKeystore:
+                    properties:
+                      keyName:
+                        minLength: 1
+                        type: string
+                      keystoreRef:
+                        properties:
+                          key:
+                            type: string
+                          name:
+                            default: ""
+                            type: string
+                          optional:
+                            type: boolean
+                        required:
+                        - key
+                        type: object
+                        x-kubernetes-map-type: atomic
+                      passwordRef:
+                        properties:
+                          key:
+                            type: string
+                          name:
+                            default: ""
+                            type: string
+                          optional:
+                            type: boolean
+                        required:
+                        - key
+                        type: object
+                        x-kubernetes-map-type: atomic
+                    required:
+                    - keyName
+                    - keystoreRef
+                    - passwordRef
+                    type: object
+                    x-kubernetes-validations:
+                    - message: keystoreRef.name must be non-empty
+                      rule: has(self.keystoreRef.name) && size(self.keystoreRef.name)
+                        > 0
+                    - message: keystoreRef.key must be non-empty
+                      rule: size(self.keystoreRef.key) > 0
+                    - message: passwordRef.name must be non-empty
+                      rule: has(self.passwordRef.name) && size(self.passwordRef.name)
+                        > 0
+                    - message: passwordRef.key must be non-empty
+                      rule: size(self.passwordRef.key) > 0
                   secretName:
                     type: string
                 type: object
@@ -707744,6 +707871,24 @@ spec:
                     default: 60s
                     type: string
                 type: object
+              license:
+                properties:
+                  secretRef:
+                    properties:
+                      key:
+                        type: string
+                      name:
+                        default: ""
+                        type: string
+                      optional:
+                        type: boolean
+                    required:
+                    - key
+                    type: object
+                    x-kubernetes-map-type: atomic
+                required:
+                - secretRef
+                type: object
               mode:
                 type: string
               monitor:
@@ -724510,6 +724655,8 @@ spec:
                     format: int32
                     type: integer
                 type: object
+              jwtRbac:
+                type: boolean
               mode:
                 enum:
                 - Standalone
@@ -789497,6 +789644,7 @@ spec:
     storage: true
     subresources:
       status: {}
+
 ---
 apiVersion: apiextensions.k8s.io/v1
 kind: CustomResourceDefinition
@@ -795009,6 +795157,53 @@ spec:
                         type: string
                     type: object
                     x-kubernetes-map-type: atomic
+                  remoteAliasKeystore:
+                    properties:
+                      keyName:
+                        minLength: 1
+                        type: string
+                      keystoreRef:
+                        properties:
+                          key:
+                            type: string
+                          name:
+                            default: ""
+                            type: string
+                          optional:
+                            type: boolean
+                        required:
+                        - key
+                        type: object
+                        x-kubernetes-map-type: atomic
+                      passwordRef:
+                        properties:
+                          key:
+                            type: string
+                          name:
+                            default: ""
+                            type: string
+                          optional:
+                            type: boolean
+                        required:
+                        - key
+                        type: object
+                        x-kubernetes-map-type: atomic
+                    required:
+                    - keyName
+                    - keystoreRef
+                    - passwordRef
+                    type: object
+                    x-kubernetes-validations:
+                    - message: keystoreRef.name must be non-empty
+                      rule: has(self.keystoreRef.name) && size(self.keystoreRef.name)
+                        > 0
+                    - message: keystoreRef.key must be non-empty
+                      rule: size(self.keystoreRef.key) > 0
+                    - message: passwordRef.name must be non-empty
+                      rule: has(self.passwordRef.name) && size(self.passwordRef.name)
+                        > 0
+                    - message: passwordRef.key must be non-empty
+                      rule: size(self.passwordRef.key) > 0
                   removeCustomConfig:
                     type: boolean
                   restart:
