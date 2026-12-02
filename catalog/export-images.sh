@@ -63,8 +63,11 @@ $CMD pull --allow-nondistributable-artifacts --insecure docker.io/percona/percon
 $CMD pull --allow-nondistributable-artifacts --insecure docker.io/percona/percona-server-mongodb:6.0.24 images/percona-percona-server-mongodb-6.0.24.tar
 $CMD pull --allow-nondistributable-artifacts --insecure docker.io/percona/percona-server-mongodb:7.0.18 images/percona-percona-server-mongodb-7.0.18.tar
 $CMD pull --allow-nondistributable-artifacts --insecure docker.io/percona/percona-server-mongodb:7.0.28 images/percona-percona-server-mongodb-7.0.28.tar
+$CMD pull --allow-nondistributable-artifacts --insecure docker.io/percona/percona-server-mongodb:7.0.48 images/percona-percona-server-mongodb-7.0.48.tar
 $CMD pull --allow-nondistributable-artifacts --insecure docker.io/percona/percona-server-mongodb:8.0.17 images/percona-percona-server-mongodb-8.0.17.tar
+$CMD pull --allow-nondistributable-artifacts --insecure docker.io/percona/percona-server-mongodb:8.0.38 images/percona-percona-server-mongodb-8.0.38.tar
 $CMD pull --allow-nondistributable-artifacts --insecure docker.io/percona/percona-server-mongodb:8.0.8 images/percona-percona-server-mongodb-8.0.8.tar
+$CMD pull --allow-nondistributable-artifacts --insecure docker.io/percona/percona-server-mongodb:8.3.17 images/percona-percona-server-mongodb-8.3.17.tar
 $CMD pull --allow-nondistributable-artifacts --insecure docker.io/postgis/postgis:11-3.3 images/postgis-postgis-11-3.3.tar
 $CMD pull --allow-nondistributable-artifacts --insecure docker.io/postgis/postgis:12-3.4 images/postgis-postgis-12-3.4.tar
 $CMD pull --allow-nondistributable-artifacts --insecure docker.io/postgis/postgis:13-3.4 images/postgis-postgis-13-3.4.tar

@@ -37,8 +37,11 @@ $CMD pull --allow-nondistributable-artifacts --insecure docker.io/percona/percon
 $CMD pull --allow-nondistributable-artifacts --insecure docker.io/percona/percona-server-mongodb:6.0.24 images/percona-percona-server-mongodb-6.0.24.tar
 $CMD pull --allow-nondistributable-artifacts --insecure docker.io/percona/percona-server-mongodb:7.0.18 images/percona-percona-server-mongodb-7.0.18.tar
 $CMD pull --allow-nondistributable-artifacts --insecure docker.io/percona/percona-server-mongodb:7.0.28 images/percona-percona-server-mongodb-7.0.28.tar
+$CMD pull --allow-nondistributable-artifacts --insecure docker.io/percona/percona-server-mongodb:7.0.48 images/percona-percona-server-mongodb-7.0.48.tar
 $CMD pull --allow-nondistributable-artifacts --insecure docker.io/percona/percona-server-mongodb:8.0.17 images/percona-percona-server-mongodb-8.0.17.tar
+$CMD pull --allow-nondistributable-artifacts --insecure docker.io/percona/percona-server-mongodb:8.0.38 images/percona-percona-server-mongodb-8.0.38.tar
 $CMD pull --allow-nondistributable-artifacts --insecure docker.io/percona/percona-server-mongodb:8.0.8 images/percona-percona-server-mongodb-8.0.8.tar
+$CMD pull --allow-nondistributable-artifacts --insecure docker.io/percona/percona-server-mongodb:8.3.17 images/percona-percona-server-mongodb-8.3.17.tar
 $CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/mongo:4.4.26 images/appscode-images-mongo-4.4.26.tar
 $CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/mongo:5.0.31 images/appscode-images-mongo-5.0.31.tar
 $CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/mongo:6.0.24 images/appscode-images-mongo-6.0.24.tar

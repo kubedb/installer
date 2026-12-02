@@ -57,8 +57,11 @@ $CMD push --allow-nondistributable-artifacts --insecure images/percona-percona-s
 $CMD push --allow-nondistributable-artifacts --insecure images/percona-percona-server-mongodb-6.0.24.tar $IMAGE_REGISTRY/percona/percona-server-mongodb:6.0.24
 $CMD push --allow-nondistributable-artifacts --insecure images/percona-percona-server-mongodb-7.0.18.tar $IMAGE_REGISTRY/percona/percona-server-mongodb:7.0.18
 $CMD push --allow-nondistributable-artifacts --insecure images/percona-percona-server-mongodb-7.0.28.tar $IMAGE_REGISTRY/percona/percona-server-mongodb:7.0.28
+$CMD push --allow-nondistributable-artifacts --insecure images/percona-percona-server-mongodb-7.0.48.tar $IMAGE_REGISTRY/percona/percona-server-mongodb:7.0.48
 $CMD push --allow-nondistributable-artifacts --insecure images/percona-percona-server-mongodb-8.0.17.tar $IMAGE_REGISTRY/percona/percona-server-mongodb:8.0.17
+$CMD push --allow-nondistributable-artifacts --insecure images/percona-percona-server-mongodb-8.0.38.tar $IMAGE_REGISTRY/percona/percona-server-mongodb:8.0.38
 $CMD push --allow-nondistributable-artifacts --insecure images/percona-percona-server-mongodb-8.0.8.tar $IMAGE_REGISTRY/percona/percona-server-mongodb:8.0.8
+$CMD push --allow-nondistributable-artifacts --insecure images/percona-percona-server-mongodb-8.3.17.tar $IMAGE_REGISTRY/percona/percona-server-mongodb:8.3.17
 $CMD push --allow-nondistributable-artifacts --insecure images/postgis-postgis-11-3.3.tar $IMAGE_REGISTRY/postgis/postgis:11-3.3
 $CMD push --allow-nondistributable-artifacts --insecure images/postgis-postgis-12-3.4.tar $IMAGE_REGISTRY/postgis/postgis:12-3.4
 $CMD push --allow-nondistributable-artifacts --insecure images/postgis-postgis-13-3.4.tar $IMAGE_REGISTRY/postgis/postgis:13-3.4

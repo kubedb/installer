@@ -66,8 +66,11 @@ $CMD cp --allow-nondistributable-artifacts --insecure docker.io/percona/percona-
 $CMD cp --allow-nondistributable-artifacts --insecure docker.io/percona/percona-server-mongodb:6.0.24 $IMAGE_REGISTRY/percona/percona-server-mongodb:6.0.24
 $CMD cp --allow-nondistributable-artifacts --insecure docker.io/percona/percona-server-mongodb:7.0.18 $IMAGE_REGISTRY/percona/percona-server-mongodb:7.0.18
 $CMD cp --allow-nondistributable-artifacts --insecure docker.io/percona/percona-server-mongodb:7.0.28 $IMAGE_REGISTRY/percona/percona-server-mongodb:7.0.28
+$CMD cp --allow-nondistributable-artifacts --insecure docker.io/percona/percona-server-mongodb:7.0.48 $IMAGE_REGISTRY/percona/percona-server-mongodb:7.0.48
 $CMD cp --allow-nondistributable-artifacts --insecure docker.io/percona/percona-server-mongodb:8.0.17 $IMAGE_REGISTRY/percona/percona-server-mongodb:8.0.17
+$CMD cp --allow-nondistributable-artifacts --insecure docker.io/percona/percona-server-mongodb:8.0.38 $IMAGE_REGISTRY/percona/percona-server-mongodb:8.0.38
 $CMD cp --allow-nondistributable-artifacts --insecure docker.io/percona/percona-server-mongodb:8.0.8 $IMAGE_REGISTRY/percona/percona-server-mongodb:8.0.8
+$CMD cp --allow-nondistributable-artifacts --insecure docker.io/percona/percona-server-mongodb:8.3.17 $IMAGE_REGISTRY/percona/percona-server-mongodb:8.3.17
 $CMD cp --allow-nondistributable-artifacts --insecure docker.io/postgis/postgis:11-3.3 $IMAGE_REGISTRY/postgis/postgis:11-3.3
 $CMD cp --allow-nondistributable-artifacts --insecure docker.io/postgis/postgis:12-3.4 $IMAGE_REGISTRY/postgis/postgis:12-3.4
 $CMD cp --allow-nondistributable-artifacts --insecure docker.io/postgis/postgis:13-3.4 $IMAGE_REGISTRY/postgis/postgis:13-3.4
