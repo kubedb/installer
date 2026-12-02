@@ -30,4 +30,4 @@ $CMD push --allow-nondistributable-artifacts --insecure images/database-enterpri
 $CMD push --allow-nondistributable-artifacts --insecure images/database-observability-exporter-2.2.1.tar $IMAGE_REGISTRY/database/observability-exporter:2.2.1
 $CMD push --allow-nondistributable-artifacts --insecure images/library-busybox-1.36.tar $IMAGE_REGISTRY/busybox:1.36
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-oracle-coordinator-v0.15.0.tar $IMAGE_REGISTRY/kubedb/oracle-coordinator:v0.15.0
-$CMD push --allow-nondistributable-artifacts --insecure images/kubedb-oracle-init-v0.2.0.tar $IMAGE_REGISTRY/kubedb/oracle-init:v0.2.0
+$CMD push --allow-nondistributable-artifacts --insecure images/kubedb-oracle-init-v0.3.0.tar $IMAGE_REGISTRY/kubedb/oracle-init:v0.3.0
