@@ -497,7 +497,7 @@ k3s ctr images import images/kubedb-mysqld-exporter-v0.18.0.tar
 k3s ctr images import images/kubedb-neo4j-backup-plugin-v0.5.0.tar
 k3s ctr images import images/kubedb-oracle-backup-plugin-v0.3.0.tar
 k3s ctr images import images/kubedb-oracle-coordinator-v0.15.0.tar
-k3s ctr images import images/kubedb-oracle-init-v0.2.0.tar
+k3s ctr images import images/kubedb-oracle-init-v0.3.0.tar
 k3s ctr images import images/kubedb-percona-xtradb-coordinator-v0.42.0.tar
 k3s ctr images import images/kubedb-percona-xtradb-init-0.2.3.tar
 k3s ctr images import images/kubedb-pg-coordinator-v0.53.0.tar
