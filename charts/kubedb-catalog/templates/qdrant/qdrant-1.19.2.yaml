@@ -8,6 +8,7 @@
 {{- end }}
 
 {{ if and $featureGates.Qdrant (not (eq $ubi "operator")) }}
+{{ if not (has "1.19.2" .Values.disableVersions.Qdrant) }}
 
 
 apiVersion: catalog.kubedb.com/v1alpha1
@@ -25,4 +26,5 @@ spec:
     allowlist:
     - '>= 1.19.0, < 1.21.0'
   version: 1.19.2
+{{ end }}
 {{ end }}
