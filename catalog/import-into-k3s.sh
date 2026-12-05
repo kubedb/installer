@@ -70,6 +70,9 @@ k3s ctr images import images/prometheuscommunity-postgres-exporter-v0.18.1.tar
 k3s ctr images import images/qdrant-qdrant-v1.15.4-unprivileged.tar
 k3s ctr images import images/qdrant-qdrant-v1.16.2-unprivileged.tar
 k3s ctr images import images/qdrant-qdrant-v1.17.0-unprivileged.tar
+k3s ctr images import images/qdrant-qdrant-v1.18.3-unprivileged.tar
+k3s ctr images import images/qdrant-qdrant-v1.19.2-unprivileged.tar
+k3s ctr images import images/qdrant-qdrant-v1.20.3-unprivileged.tar
 k3s ctr images import images/saplabs-hanaexpress-2.00.076.00.20240701.1.tar
 k3s ctr images import images/saplabs-hanaexpress-2.00.082.00.20250528.1.tar
 k3s ctr images import images/saplabs-hanaexpress-2.00.088.00.20251110.1.tar
@@ -121,6 +124,7 @@ k3s ctr images import images/appscode-images-kafka-connect-cluster-3.8.1.tar
 k3s ctr images import images/appscode-images-kafka-connect-cluster-3.9.0.tar
 k3s ctr images import images/appscode-images-kafka-connect-cluster-4.0.0.tar
 k3s ctr images import images/appscode-images-kafka-connect-cluster-4.2.0.tar
+k3s ctr images import images/appscode-images-kafka-connect-cluster-4.4.0.tar
 k3s ctr images import images/appscode-images-kafka-connector-gcs-0.13.0.tar
 k3s ctr images import images/appscode-images-kafka-connector-jdbc-2.6.1.final.tar
 k3s ctr images import images/appscode-images-kafka-connector-jdbc-2.7.4.final.tar
@@ -139,6 +143,7 @@ k3s ctr images import images/appscode-images-kafka-cruise-control-3.8.1.tar
 k3s ctr images import images/appscode-images-kafka-cruise-control-3.9.0.tar
 k3s ctr images import images/appscode-images-kafka-cruise-control-4.0.0.tar
 k3s ctr images import images/appscode-images-kafka-cruise-control-4.2.0.tar
+k3s ctr images import images/appscode-images-kafka-cruise-control-4.4.0.tar
 k3s ctr images import images/appscode-images-kafka-kraft-3.5.2.tar
 k3s ctr images import images/appscode-images-kafka-kraft-3.6.1.tar
 k3s ctr images import images/appscode-images-kafka-kraft-3.7.2.tar
@@ -146,6 +151,7 @@ k3s ctr images import images/appscode-images-kafka-kraft-3.8.1.tar
 k3s ctr images import images/appscode-images-kafka-kraft-3.9.0.tar
 k3s ctr images import images/appscode-images-kafka-4.0.0.tar
 k3s ctr images import images/appscode-images-kafka-4.2.0.tar
+k3s ctr images import images/appscode-images-kafka-4.4.0.tar
 k3s ctr images import images/appscode-images-kibana-6.8.23.tar
 k3s ctr images import images/appscode-images-kibana-7.17.15.tar
 k3s ctr images import images/appscode-images-kibana-7.17.28.tar
@@ -427,6 +433,7 @@ k3s ctr images import images/kubedb-hazelcast-init-5.5.2.tar
 k3s ctr images import images/kubedb-ignite-init-2.17.0-v2.tar
 k3s ctr images import images/kubedb-ignite-init-2.18.0-v1.tar
 k3s ctr images import images/kubedb-kafka-init-4.0-v2.tar
+k3s ctr images import images/kubedb-kafka-init-4.4.0-v1.tar
 k3s ctr images import images/kubedb-kubedb-autoscaler-v0.54.0.tar
 k3s ctr images import images/kubedb-kubedb-courier-v0.9.0.tar
 k3s ctr images import images/kubedb-kubedb-crd-manager-v0.24.0.tar
