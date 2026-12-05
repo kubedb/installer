@@ -433,6 +433,7 @@ k3s ctr images import images/kubedb-hazelcast-init-5.5.2.tar
 k3s ctr images import images/kubedb-ignite-init-2.17.0-v2.tar
 k3s ctr images import images/kubedb-ignite-init-2.18.0-v1.tar
 k3s ctr images import images/kubedb-kafka-init-4.0-v2.tar
+k3s ctr images import images/kubedb-kafka-init-4.4.0-v1.tar
 k3s ctr images import images/kubedb-kubedb-autoscaler-v0.54.0.tar
 k3s ctr images import images/kubedb-kubedb-courier-v0.9.0.tar
 k3s ctr images import images/kubedb-kubedb-crd-manager-v0.24.0.tar

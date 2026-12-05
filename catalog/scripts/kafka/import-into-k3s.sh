@@ -49,3 +49,4 @@ k3s ctr images import images/appscode-images-kafka-4.0.0.tar
 k3s ctr images import images/appscode-images-kafka-4.2.0.tar
 k3s ctr images import images/appscode-images-kafka-4.4.0.tar
 k3s ctr images import images/kubedb-kafka-init-4.0-v2.tar
+k3s ctr images import images/kubedb-kafka-init-4.4.0-v1.tar
