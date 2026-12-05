@@ -435,6 +435,7 @@ $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-hazelcast-
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-ignite-init-2.17.0-v2.tar $IMAGE_REGISTRY/kubedb/ignite-init:2.17.0-v2
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-ignite-init-2.18.0-v1.tar $IMAGE_REGISTRY/kubedb/ignite-init:2.18.0-v1
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-kafka-init-4.0-v2.tar $IMAGE_REGISTRY/kubedb/kafka-init:4.0-v2
+$CMD push --allow-nondistributable-artifacts --insecure images/kubedb-kafka-init-4.4.0-v1.tar $IMAGE_REGISTRY/kubedb/kafka-init:4.4.0-v1
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-kubedb-autoscaler-v0.54.0.tar $IMAGE_REGISTRY/kubedb/kubedb-autoscaler:v0.54.0
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-kubedb-courier-v0.9.0.tar $IMAGE_REGISTRY/kubedb/kubedb-courier:v0.9.0
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-kubedb-crd-manager-v0.24.0.tar $IMAGE_REGISTRY/kubedb/kubedb-crd-manager:v0.24.0

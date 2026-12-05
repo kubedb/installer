@@ -57,5 +57,6 @@ $CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/
 $CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/kafka:4.2.0 images/appscode-images-kafka-4.2.0.tar
 $CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/kafka:4.4.0 images/appscode-images-kafka-4.4.0.tar
 $CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/kafka-init:4.0-v2 images/kubedb-kafka-init-4.0-v2.tar
+$CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/kafka-init:4.4.0-v1 images/kubedb-kafka-init-4.4.0-v1.tar
 
 tar -czvf images.tar.gz images

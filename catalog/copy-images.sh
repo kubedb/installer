@@ -444,6 +444,7 @@ $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/hazelcast-i
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/ignite-init:2.17.0-v2 $IMAGE_REGISTRY/kubedb/ignite-init:2.17.0-v2
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/ignite-init:2.18.0-v1 $IMAGE_REGISTRY/kubedb/ignite-init:2.18.0-v1
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/kafka-init:4.0-v2 $IMAGE_REGISTRY/kubedb/kafka-init:4.0-v2
+$CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/kafka-init:4.4.0-v1 $IMAGE_REGISTRY/kubedb/kafka-init:4.4.0-v1
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/kubedb-autoscaler:v0.54.0 $IMAGE_REGISTRY/kubedb/kubedb-autoscaler:v0.54.0
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/kubedb-courier:v0.9.0 $IMAGE_REGISTRY/kubedb/kubedb-courier:v0.9.0
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/kubedb-crd-manager:v0.24.0 $IMAGE_REGISTRY/kubedb/kubedb-crd-manager:v0.24.0

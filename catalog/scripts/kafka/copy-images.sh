@@ -60,3 +60,4 @@ $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/ka
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/kafka:4.2.0 $IMAGE_REGISTRY/appscode-images/kafka:4.2.0
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/kafka:4.4.0 $IMAGE_REGISTRY/appscode-images/kafka:4.4.0
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/kafka-init:4.0-v2 $IMAGE_REGISTRY/kubedb/kafka-init:4.0-v2
+$CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/kafka-init:4.4.0-v1 $IMAGE_REGISTRY/kubedb/kafka-init:4.4.0-v1
