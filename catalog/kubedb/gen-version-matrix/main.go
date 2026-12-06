@@ -93,6 +93,9 @@ type MySQLVersionAllowlist struct {
 	Standalone []string `json:"standalone,omitempty"`
 	// List of all accepted versions for upgrade request of a GroupReplication cluster. empty indicates all accepted
 	GroupReplication []string `json:"groupReplication,omitempty"`
+	// List of all accepted versions for upgrade request of an InnoDBCluster.
+	// If both allowlist and denylist innoDBCluster are empty, groupReplication is used.
+	InnoDBCluster []string `json:"innoDBCluster,omitempty"`
 }
 
 type MySQLVersionDenylist struct {
@@ -100,6 +103,9 @@ type MySQLVersionDenylist struct {
 	Standalone []string `json:"standalone,omitempty"`
 	// List of all rejected versions for upgrade request of a GroupReplication cluster
 	GroupReplication []string `json:"groupReplication,omitempty"`
+	// List of all rejected versions for upgrade request of an InnoDBCluster.
+	// If both allowlist and denylist innoDBCluster are empty, groupReplication is used.
+	InnoDBCluster []string `json:"innoDBCluster,omitempty"`
 }
 
 func main() {
@@ -160,53 +166,48 @@ func main() {
 		vermap[kind] = versions
 
 		if kind == "MySQL" {
-			buf.WriteString("## MySQL Standalone\n")
-			vs := make([]string, len(versions)+1)
-			updateData := make([][]string, len(versions))
-			for i := range versions {
-				vs[i+1] = versions[i].Name
-
-				updateData[i] = make([]string, len(versions)+1)
-				updateData[i][0] = versions[i].Name
-				for j := range versions {
-					var uc UpdateConstraints
-					if versions[i].Spec.Constraints != nil && versions[i].Spec.Constraints.MySQLUpdateConstraints != nil {
-						uc.Allowlist = versions[i].Spec.Constraints.MySQLUpdateConstraints.Allowlist.Standalone
-						uc.Denylist = versions[i].Spec.Constraints.MySQLUpdateConstraints.Denylist.Standalone
+			type topology struct {
+				title string
+				pick  func(c *MySQLUpdateConstraints) UpdateConstraints
+			}
+			topologies := []topology{
+				{"Standalone", func(c *MySQLUpdateConstraints) UpdateConstraints {
+					return UpdateConstraints{Allowlist: c.Allowlist.Standalone, Denylist: c.Denylist.Standalone}
+				}},
+				{"GroupReplication", func(c *MySQLUpdateConstraints) UpdateConstraints {
+					return UpdateConstraints{Allowlist: c.Allowlist.GroupReplication, Denylist: c.Denylist.GroupReplication}
+				}},
+				{"InnoDBCluster", func(c *MySQLUpdateConstraints) UpdateConstraints {
+					if len(c.Allowlist.InnoDBCluster) > 0 || len(c.Denylist.InnoDBCluster) > 0 {
+						return UpdateConstraints{Allowlist: c.Allowlist.InnoDBCluster, Denylist: c.Denylist.InnoDBCluster}
 					}
-					if dec, err := canUpdate(versions[j].Spec.Version, uc); err != nil {
-						panic(err)
-					} else {
-						updateData[i][j+1] = string(dec)
+					return UpdateConstraints{Allowlist: c.Allowlist.GroupReplication, Denylist: c.Denylist.GroupReplication}
+				}},
+			}
+			for _, topo := range topologies {
+				buf.WriteString("## MySQL " + topo.title + "\n")
+				vs := make([]string, len(versions)+1)
+				updateData := make([][]string, len(versions))
+				for i := range versions {
+					vs[i+1] = versions[i].Name
+
+					updateData[i] = make([]string, len(versions)+1)
+					updateData[i][0] = versions[i].Name
+					for j := range versions {
+						var uc UpdateConstraints
+						if versions[i].Spec.Constraints != nil && versions[i].Spec.Constraints.MySQLUpdateConstraints != nil {
+							uc = topo.pick(versions[i].Spec.Constraints.MySQLUpdateConstraints)
+						}
+						if dec, err := canUpdate(versions[j].Spec.Version, uc); err != nil {
+							panic(err)
+						} else {
+							updateData[i][j+1] = string(dec)
+						}
 					}
 				}
+				buf.WriteString(PrintTable(vs, updateData))
+				buf.WriteString("\n")
 			}
-			buf.WriteString(PrintTable(vs, updateData))
-			buf.WriteString("\n")
-
-			buf.WriteString("## MySQL GroupReplication\n")
-			vs = make([]string, len(versions)+1)
-			updateData = make([][]string, len(versions))
-			for i := range versions {
-				vs[i+1] = versions[i].Name
-
-				updateData[i] = make([]string, len(versions)+1)
-				updateData[i][0] = versions[i].Name
-				for j := range versions {
-					var uc UpdateConstraints
-					if versions[i].Spec.Constraints != nil && versions[i].Spec.Constraints.MySQLUpdateConstraints != nil {
-						uc.Allowlist = versions[i].Spec.Constraints.MySQLUpdateConstraints.Allowlist.GroupReplication
-						uc.Denylist = versions[i].Spec.Constraints.MySQLUpdateConstraints.Denylist.GroupReplication
-					}
-					if dec, err := canUpdate(versions[j].Spec.Version, uc); err != nil {
-						panic(err)
-					} else {
-						updateData[i][j+1] = string(dec)
-					}
-				}
-			}
-			buf.WriteString(PrintTable(vs, updateData))
-			buf.WriteString("\n")
 		} else {
 			buf.WriteString("## " + kind + "\n")
 			vs := make([]string, len(versions)+1)
