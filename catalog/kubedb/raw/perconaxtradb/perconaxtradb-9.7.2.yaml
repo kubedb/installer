@@ -1,0 +1,29 @@
+apiVersion: catalog.kubedb.com/v1alpha1
+kind: PerconaXtraDBVersion
+metadata:
+  name: 9.7.2
+spec:
+  coordinator:
+    image: ghcr.io/kubedb/percona-xtradb-coordinator:v0.42.0
+  db:
+    image: ghcr.io/appscode-images/percona-xtradb-cluster:9.7.2
+  exporter:
+    image: docker.io/prom/mysqld-exporter:v0.18.0
+  gitSyncer:
+    image: registry.k8s.io/git-sync/git-sync:v4.4.2
+  initContainer:
+    image: ghcr.io/kubedb/percona-xtradb-init:0.2.3
+  podSecurityPolicies:
+    databasePolicyName: percona-xtradb-db
+  securityContext:
+    runAsUser: 1001
+  stash:
+    addon:
+      backupTask:
+        name: perconaxtradb-backup-8.4
+      restoreTask:
+        name: perconaxtradb-restore-8.4
+  updateConstraints:
+    allowlist:
+    - '>= 9.7.2'
+  version: 9.7.2

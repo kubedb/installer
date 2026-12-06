@@ -244,6 +244,7 @@ k3s ctr images import images/appscode-images-opensearch-3.8.0.tar
 k3s ctr images import images/appscode-images-percona-xtradb-cluster-5.7.44.tar
 k3s ctr images import images/appscode-images-percona-xtradb-cluster-8.0.40.tar
 k3s ctr images import images/appscode-images-percona-xtradb-cluster-8.4.3.tar
+k3s ctr images import images/appscode-images-percona-xtradb-cluster-9.7.2.tar
 k3s ctr images import images/appscode-images-pgpool2-4.4.5.tar
 k3s ctr images import images/appscode-images-pgpool2-4.4.8.tar
 k3s ctr images import images/appscode-images-pgpool2-4.5.0.tar
