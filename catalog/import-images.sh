@@ -510,6 +510,7 @@ $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-oracle-coo
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-oracle-init-v0.3.0.tar $IMAGE_REGISTRY/kubedb/oracle-init:v0.3.0
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-percona-xtradb-coordinator-v0.42.0.tar $IMAGE_REGISTRY/kubedb/percona-xtradb-coordinator:v0.42.0
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-percona-xtradb-init-0.2.3.tar $IMAGE_REGISTRY/kubedb/percona-xtradb-init:0.2.3
+$CMD push --allow-nondistributable-artifacts --insecure images/kubedb-percona-xtradb-init-0.2.4.tar $IMAGE_REGISTRY/kubedb/percona-xtradb-init:0.2.4
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-pg-coordinator-v0.53.0.tar $IMAGE_REGISTRY/kubedb/pg-coordinator:v0.53.0
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-pgbouncer-1.17.0.tar $IMAGE_REGISTRY/kubedb/pgbouncer:1.17.0
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-pgbouncer-1.18.0.tar $IMAGE_REGISTRY/kubedb/pgbouncer:1.18.0
