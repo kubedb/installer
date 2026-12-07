@@ -432,6 +432,7 @@ $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/cassandra-i
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/cassandra-medusa-plugin:v0.16.0 $IMAGE_REGISTRY/kubedb/cassandra-medusa-plugin:v0.16.0
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/clickhouse-backup-plugin:v0.3.0 $IMAGE_REGISTRY/kubedb/clickhouse-backup-plugin:v0.3.0
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/clickhouse-backup-plugin:v0.6.0 $IMAGE_REGISTRY/kubedb/clickhouse-backup-plugin:v0.6.0
+$CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/clickhouse-coordinator:v0.1.0 $IMAGE_REGISTRY/kubedb/clickhouse-coordinator:v0.1.0
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/clickhouse-init:24.4.1-v3 $IMAGE_REGISTRY/kubedb/clickhouse-init:24.4.1-v3
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/dashboard-restic-plugin:v0.27.0 $IMAGE_REGISTRY/kubedb/dashboard-restic-plugin:v0.27.0
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/db2-coordinator:v0.10.0 $IMAGE_REGISTRY/kubedb/db2-coordinator:v0.10.0

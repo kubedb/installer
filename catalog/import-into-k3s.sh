@@ -421,6 +421,7 @@ k3s ctr images import images/kubedb-cassandra-init-5.0.0-v2.tar
 k3s ctr images import images/kubedb-cassandra-medusa-plugin-v0.16.0.tar
 k3s ctr images import images/kubedb-clickhouse-backup-plugin-v0.3.0.tar
 k3s ctr images import images/kubedb-clickhouse-backup-plugin-v0.6.0.tar
+k3s ctr images import images/kubedb-clickhouse-coordinator-v0.1.0.tar
 k3s ctr images import images/kubedb-clickhouse-init-24.4.1-v3.tar
 k3s ctr images import images/kubedb-dashboard-restic-plugin-v0.27.0.tar
 k3s ctr images import images/kubedb-db2-coordinator-v0.10.0.tar
