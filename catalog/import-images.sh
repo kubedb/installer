@@ -436,6 +436,7 @@ $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-druid-init
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-druid-init-35.0.1.tar $IMAGE_REGISTRY/kubedb/druid-init:35.0.1
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-druid-init-36.0.0.tar $IMAGE_REGISTRY/kubedb/druid-init:36.0.0
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-druid-init-39.0.0.tar $IMAGE_REGISTRY/kubedb/druid-init:39.0.0
+$CMD push --allow-nondistributable-artifacts --insecure images/kubedb-elasticsearch-coordinator-v0.1.0.tar $IMAGE_REGISTRY/kubedb/elasticsearch-coordinator:v0.1.0
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-elasticsearch-restic-plugin-v0.32.0.tar $IMAGE_REGISTRY/kubedb/elasticsearch-restic-plugin:v0.32.0
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-etcd-restic-plugin-v0.3.0_3.5.21.tar $IMAGE_REGISTRY/kubedb/etcd-restic-plugin:v0.3.0_3.5.21
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-etcd-restic-plugin-v0.3.0_3.6.4.tar $IMAGE_REGISTRY/kubedb/etcd-restic-plugin:v0.3.0_3.6.4
@@ -571,6 +572,7 @@ $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-proxysql-2
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-proxysql-3.0.1-debian.tar $IMAGE_REGISTRY/kubedb/proxysql:3.0.1-debian
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-qdrant-csi-snapshotter-plugin-v0.1.0.tar $IMAGE_REGISTRY/kubedb/qdrant-csi-snapshotter-plugin:v0.1.0
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-qdrant-restic-plugin-v0.5.0.tar $IMAGE_REGISTRY/kubedb/qdrant-restic-plugin:v0.5.0
+$CMD push --allow-nondistributable-artifacts --insecure images/kubedb-rabbitmq-coordinator-v0.1.0.tar $IMAGE_REGISTRY/kubedb/rabbitmq-coordinator:v0.1.0
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-rabbitmq-init-v2026.1.19.tar $IMAGE_REGISTRY/kubedb/rabbitmq-init:v2026.1.19
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-redis-coordinator-v0.48.0.tar $IMAGE_REGISTRY/kubedb/redis-coordinator:v0.48.0
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-redis-init-0.12.2.tar $IMAGE_REGISTRY/kubedb/redis-init:0.12.2

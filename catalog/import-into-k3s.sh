@@ -434,6 +434,7 @@ k3s ctr images import images/kubedb-druid-init-31.0.0.tar
 k3s ctr images import images/kubedb-druid-init-35.0.1.tar
 k3s ctr images import images/kubedb-druid-init-36.0.0.tar
 k3s ctr images import images/kubedb-druid-init-39.0.0.tar
+k3s ctr images import images/kubedb-elasticsearch-coordinator-v0.1.0.tar
 k3s ctr images import images/kubedb-elasticsearch-restic-plugin-v0.32.0.tar
 k3s ctr images import images/kubedb-etcd-restic-plugin-v0.3.0_3.5.21.tar
 k3s ctr images import images/kubedb-etcd-restic-plugin-v0.3.0_3.6.4.tar
@@ -569,6 +570,7 @@ k3s ctr images import images/kubedb-proxysql-2.7.3-debian.tar
 k3s ctr images import images/kubedb-proxysql-3.0.1-debian.tar
 k3s ctr images import images/kubedb-qdrant-csi-snapshotter-plugin-v0.1.0.tar
 k3s ctr images import images/kubedb-qdrant-restic-plugin-v0.5.0.tar
+k3s ctr images import images/kubedb-rabbitmq-coordinator-v0.1.0.tar
 k3s ctr images import images/kubedb-rabbitmq-init-v2026.1.19.tar
 k3s ctr images import images/kubedb-redis-coordinator-v0.48.0.tar
 k3s ctr images import images/kubedb-redis-init-0.12.2.tar
