@@ -31,6 +31,21 @@ spec:
             LEVEL 0, identical in content but the only kind of backup the
             incremental-backup loop can chain LEVEL 1 and archived log backups
             to, which point-in-time recovery needs.
+        - default: "1"
+          name: rmanChannels
+          required: false
+          usage: >-
+            SBT channels each datafile or archived log transfer opens, each one
+            upload or download stream. The default, 1, needs one Oracle Secure
+            Backup Cloud Module license; it is licensed per channel in use at the
+            same time.
+        - default: NONE
+          name: rmanCompression
+          required: false
+          usage: >-
+            RMAN compression of datafile and archived log backups. NONE (default)
+            and BASIC need no extra license; LOW, MEDIUM and HIGH need the Oracle
+            Advanced Compression option.
       singleton: true
       volumeMounts:
         - mountPath: /kubestash-tmp
@@ -40,6 +55,28 @@ spec:
           source:
             emptyDir: {}
           usage: Holds temporary files and oracle-backup cache.
+    - name: manifest-backup
+      function: kubedbmanifest-backup
+      driver: Restic
+      executor: Job
+      singleton: true
+      parameters:
+        - name: enableCache
+          usage: Enable or disable caching. Disabling caching may impact backup performance.
+          required: false
+          default: "true"
+        - name: scratchDir
+          usage: Directory for holding temporary files and restic cache.
+          required: false
+          default: /kubestash-tmp
+      volumeTemplate:
+        - name: kubestash-tmp-volume
+          usage: Holds temporary files and restic cache.
+          source:
+            emptyDir: {}
+      volumeMounts:
+        - name: kubestash-tmp-volume
+          mountPath: /kubestash-tmp
   restoreTasks:
     - driver: OracleBackup
       executor: Job
@@ -81,6 +118,13 @@ spec:
           usage: >-
             When restoring into a different database, also restore the source
             SPFILE instead of keeping the target's operator managed one.
+        - default: "1"
+          name: rmanChannels
+          required: false
+          usage: >-
+            SBT channels the restore reads backups through, each one download
+            stream. The default, 1, needs one Oracle Secure Backup Cloud Module
+            license; it is licensed per channel in use at the same time.
       singleton: true
       volumeMounts:
         - mountPath: /kubestash-tmp
@@ -90,3 +134,25 @@ spec:
           source:
             emptyDir: {}
           usage: Holds temporary files and oracle-backup cache.
+    - name: manifest-restore
+      function: kubedbmanifest-restore
+      driver: Restic
+      executor: Job
+      singleton: true
+      parameters:
+        - name: enableCache
+          usage: Enable or disable caching. Disabling caching may impact backup performance.
+          required: false
+          default: "true"
+        - name: scratchDir
+          usage: Directory for holding temporary files and restic cache.
+          required: false
+          default: /kubestash-tmp
+      volumeTemplate:
+        - name: kubestash-tmp-volume
+          usage: Holds temporary files and restic cache.
+          source:
+            emptyDir: {}
+      volumeMounts:
+        - name: kubestash-tmp-volume
+          mountPath: /kubestash-tmp
