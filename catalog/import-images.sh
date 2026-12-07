@@ -247,6 +247,7 @@ $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-o
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-percona-xtradb-cluster-5.7.44.tar $IMAGE_REGISTRY/appscode-images/percona-xtradb-cluster:5.7.44
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-percona-xtradb-cluster-8.0.40.tar $IMAGE_REGISTRY/appscode-images/percona-xtradb-cluster:8.0.40
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-percona-xtradb-cluster-8.4.3.tar $IMAGE_REGISTRY/appscode-images/percona-xtradb-cluster:8.4.3
+$CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-percona-xtradb-cluster-9.7.2.tar $IMAGE_REGISTRY/appscode-images/percona-xtradb-cluster:9.7.2
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-pgpool2-4.4.5.tar $IMAGE_REGISTRY/appscode-images/pgpool2:4.4.5
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-pgpool2-4.4.8.tar $IMAGE_REGISTRY/appscode-images/pgpool2:4.4.8
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-pgpool2-4.5.0.tar $IMAGE_REGISTRY/appscode-images/pgpool2:4.5.0
@@ -511,6 +512,7 @@ $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-oracle-coo
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-oracle-init-v0.3.0.tar $IMAGE_REGISTRY/kubedb/oracle-init:v0.3.0
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-percona-xtradb-coordinator-v0.42.0.tar $IMAGE_REGISTRY/kubedb/percona-xtradb-coordinator:v0.42.0
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-percona-xtradb-init-0.2.3.tar $IMAGE_REGISTRY/kubedb/percona-xtradb-init:0.2.3
+$CMD push --allow-nondistributable-artifacts --insecure images/kubedb-percona-xtradb-init-0.2.4.tar $IMAGE_REGISTRY/kubedb/percona-xtradb-init:0.2.4
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-pg-coordinator-v0.53.0.tar $IMAGE_REGISTRY/kubedb/pg-coordinator:v0.53.0
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-pgbouncer-1.17.0.tar $IMAGE_REGISTRY/kubedb/pgbouncer:1.17.0
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-pgbouncer-1.18.0.tar $IMAGE_REGISTRY/kubedb/pgbouncer:1.18.0
