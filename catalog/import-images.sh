@@ -99,6 +99,7 @@ $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-d
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-druid-31.0.0.tar $IMAGE_REGISTRY/appscode-images/druid:31.0.0
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-druid-35.0.1.tar $IMAGE_REGISTRY/appscode-images/druid:35.0.1
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-druid-36.0.0.tar $IMAGE_REGISTRY/appscode-images/druid:36.0.0
+$CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-druid-39.0.0.tar $IMAGE_REGISTRY/appscode-images/druid:39.0.0
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-elastic-6.8.23.tar $IMAGE_REGISTRY/appscode-images/elastic:6.8.23
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-elastic-7.17.15.tar $IMAGE_REGISTRY/appscode-images/elastic:7.17.15
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-elastic-7.17.28.tar $IMAGE_REGISTRY/appscode-images/elastic:7.17.28
@@ -106,6 +107,7 @@ $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-e
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-elastic-8.17.6.tar $IMAGE_REGISTRY/appscode-images/elastic:8.17.6
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-elastic-8.18.2.tar $IMAGE_REGISTRY/appscode-images/elastic:8.18.2
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-elastic-8.18.8.tar $IMAGE_REGISTRY/appscode-images/elastic:8.18.8
+$CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-elastic-8.19.26.tar $IMAGE_REGISTRY/appscode-images/elastic:8.19.26
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-elastic-8.19.9.tar $IMAGE_REGISTRY/appscode-images/elastic:8.19.9
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-elastic-8.2.3.tar $IMAGE_REGISTRY/appscode-images/elastic:8.2.3
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-elastic-8.5.3.tar $IMAGE_REGISTRY/appscode-images/elastic:8.5.3
@@ -161,6 +163,7 @@ $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-k
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-kibana-8.17.6.tar $IMAGE_REGISTRY/appscode-images/kibana:8.17.6
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-kibana-8.18.2.tar $IMAGE_REGISTRY/appscode-images/kibana:8.18.2
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-kibana-8.18.8.tar $IMAGE_REGISTRY/appscode-images/kibana:8.18.8
+$CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-kibana-8.19.26.tar $IMAGE_REGISTRY/appscode-images/kibana:8.19.26
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-kibana-8.19.9.tar $IMAGE_REGISTRY/appscode-images/kibana:8.19.9
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-kibana-8.2.3.tar $IMAGE_REGISTRY/appscode-images/kibana:8.2.3
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-kibana-8.5.3.tar $IMAGE_REGISTRY/appscode-images/kibana:8.5.3
@@ -235,6 +238,7 @@ $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-o
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-opensearch-dashboards-2.19.2.tar $IMAGE_REGISTRY/appscode-images/opensearch-dashboards:2.19.2
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-opensearch-dashboards-2.5.0.tar $IMAGE_REGISTRY/appscode-images/opensearch-dashboards:2.5.0
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-opensearch-dashboards-3.1.0.tar $IMAGE_REGISTRY/appscode-images/opensearch-dashboards:3.1.0
+$CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-opensearch-dashboards-3.10.0.tar $IMAGE_REGISTRY/appscode-images/opensearch-dashboards:3.10.0
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-opensearch-dashboards-3.4.0.tar $IMAGE_REGISTRY/appscode-images/opensearch-dashboards:3.4.0
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-opensearch-dashboards-3.8.0.tar $IMAGE_REGISTRY/appscode-images/opensearch-dashboards:3.8.0
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-opensearch-1.3.13.tar $IMAGE_REGISTRY/appscode-images/opensearch:1.3.13
@@ -242,6 +246,7 @@ $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-o
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-opensearch-2.19.2.tar $IMAGE_REGISTRY/appscode-images/opensearch:2.19.2
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-opensearch-2.5.0.tar $IMAGE_REGISTRY/appscode-images/opensearch:2.5.0
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-opensearch-3.1.0.tar $IMAGE_REGISTRY/appscode-images/opensearch:3.1.0
+$CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-opensearch-3.10.1.tar $IMAGE_REGISTRY/appscode-images/opensearch:3.10.1
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-opensearch-3.4.0.tar $IMAGE_REGISTRY/appscode-images/opensearch:3.4.0
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-opensearch-3.8.0.tar $IMAGE_REGISTRY/appscode-images/opensearch:3.8.0
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-percona-xtradb-cluster-5.7.44.tar $IMAGE_REGISTRY/appscode-images/percona-xtradb-cluster:5.7.44
@@ -429,6 +434,7 @@ $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-druid-init
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-druid-init-31.0.0.tar $IMAGE_REGISTRY/kubedb/druid-init:31.0.0
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-druid-init-35.0.1.tar $IMAGE_REGISTRY/kubedb/druid-init:35.0.1
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-druid-init-36.0.0.tar $IMAGE_REGISTRY/kubedb/druid-init:36.0.0
+$CMD push --allow-nondistributable-artifacts --insecure images/kubedb-druid-init-39.0.0.tar $IMAGE_REGISTRY/kubedb/druid-init:39.0.0
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-elasticsearch-restic-plugin-v0.32.0.tar $IMAGE_REGISTRY/kubedb/elasticsearch-restic-plugin:v0.32.0
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-etcd-restic-plugin-v0.3.0_3.5.21.tar $IMAGE_REGISTRY/kubedb/etcd-restic-plugin:v0.3.0_3.5.21
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-etcd-restic-plugin-v0.3.0_3.6.4.tar $IMAGE_REGISTRY/kubedb/etcd-restic-plugin:v0.3.0_3.6.4

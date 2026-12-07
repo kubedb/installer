@@ -40,8 +40,10 @@ $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/dr
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/druid:31.0.0 $IMAGE_REGISTRY/appscode-images/druid:31.0.0
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/druid:35.0.1 $IMAGE_REGISTRY/appscode-images/druid:35.0.1
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/druid:36.0.0 $IMAGE_REGISTRY/appscode-images/druid:36.0.0
+$CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/druid:39.0.0 $IMAGE_REGISTRY/appscode-images/druid:39.0.0
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/druid-init:28.0.1 $IMAGE_REGISTRY/kubedb/druid-init:28.0.1
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/druid-init:30.0.1 $IMAGE_REGISTRY/kubedb/druid-init:30.0.1
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/druid-init:31.0.0 $IMAGE_REGISTRY/kubedb/druid-init:31.0.0
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/druid-init:35.0.1 $IMAGE_REGISTRY/kubedb/druid-init:35.0.1
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/druid-init:36.0.0 $IMAGE_REGISTRY/kubedb/druid-init:36.0.0
+$CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/druid-init:39.0.0 $IMAGE_REGISTRY/kubedb/druid-init:39.0.0
