@@ -28,4 +28,7 @@ k3s ctr images import images/appscode-images-rabbitmq-3.12.12-management-alpine.
 k3s ctr images import images/appscode-images-rabbitmq-3.13.2-management-alpine.tar
 k3s ctr images import images/appscode-images-rabbitmq-4.0.4-management-alpine.tar
 k3s ctr images import images/appscode-images-rabbitmq-4.2.4-management-alpine.tar
+k3s ctr images import images/appscode-images-rabbitmq-4.2.9-management-alpine.tar
+k3s ctr images import images/appscode-images-rabbitmq-4.3.8-management-alpine.tar
+k3s ctr images import images/appscode-images-rabbitmq-4.4.1-management-alpine.tar
 k3s ctr images import images/kubedb-rabbitmq-init-v2026.1.19.tar

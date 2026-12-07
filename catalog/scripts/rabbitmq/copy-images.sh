@@ -39,4 +39,7 @@ $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/ra
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/rabbitmq:3.13.2-management-alpine $IMAGE_REGISTRY/appscode-images/rabbitmq:3.13.2-management-alpine
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/rabbitmq:4.0.4-management-alpine $IMAGE_REGISTRY/appscode-images/rabbitmq:4.0.4-management-alpine
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/rabbitmq:4.2.4-management-alpine $IMAGE_REGISTRY/appscode-images/rabbitmq:4.2.4-management-alpine
+$CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/rabbitmq:4.2.9-management-alpine $IMAGE_REGISTRY/appscode-images/rabbitmq:4.2.9-management-alpine
+$CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/rabbitmq:4.3.8-management-alpine $IMAGE_REGISTRY/appscode-images/rabbitmq:4.3.8-management-alpine
+$CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/rabbitmq:4.4.1-management-alpine $IMAGE_REGISTRY/appscode-images/rabbitmq:4.4.1-management-alpine
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/rabbitmq-init:v2026.1.19 $IMAGE_REGISTRY/kubedb/rabbitmq-init:v2026.1.19
