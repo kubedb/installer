@@ -204,6 +204,8 @@ $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-m
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-milvus-2.6.9.tar $IMAGE_REGISTRY/appscode-images/milvus:2.6.9
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-milvus-3.0.0.tar $IMAGE_REGISTRY/appscode-images/milvus:3.0.0
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-milvus-3.0.0-gpu.tar $IMAGE_REGISTRY/appscode-images/milvus:3.0.0-gpu
+$CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-milvus-3.0.7.tar $IMAGE_REGISTRY/appscode-images/milvus:3.0.7
+$CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-milvus-3.0.7-gpu.tar $IMAGE_REGISTRY/appscode-images/milvus:3.0.7-gpu
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-mongo-4.4.26.tar $IMAGE_REGISTRY/appscode-images/mongo:4.4.26
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-mongo-5.0.31.tar $IMAGE_REGISTRY/appscode-images/mongo:5.0.31
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-mongo-6.0.24.tar $IMAGE_REGISTRY/appscode-images/mongo:6.0.24
@@ -418,6 +420,7 @@ $CMD push --allow-nondistributable-artifacts --insecure images/appscode-kubectl-
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-petset-v0.2.0.tar $IMAGE_REGISTRY/appscode/petset:v0.2.0
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-sidekick-v0.0.15.tar $IMAGE_REGISTRY/appscode/sidekick:v0.0.15
 $CMD push --allow-nondistributable-artifacts --insecure images/documentdb-documentdb-documentdb-local-pg17-0.109.0.tar $IMAGE_REGISTRY/documentdb/documentdb/documentdb-local:pg17-0.109.0
+$CMD push --allow-nondistributable-artifacts --insecure images/documentdb-documentdb-documentdb-local-pg17-1.2.0.tar $IMAGE_REGISTRY/documentdb/documentdb/documentdb-local:pg17-1.2.0
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-cassandra-init-4.1.6-v2.tar $IMAGE_REGISTRY/kubedb/cassandra-init:4.1.6-v2
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-cassandra-init-5.0.0-v2.tar $IMAGE_REGISTRY/kubedb/cassandra-init:5.0.0-v2
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-cassandra-medusa-plugin-v0.16.0.tar $IMAGE_REGISTRY/kubedb/cassandra-medusa-plugin:v0.16.0

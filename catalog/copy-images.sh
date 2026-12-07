@@ -213,6 +213,8 @@ $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/mi
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/milvus:2.6.9 $IMAGE_REGISTRY/appscode-images/milvus:2.6.9
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/milvus:3.0.0 $IMAGE_REGISTRY/appscode-images/milvus:3.0.0
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/milvus:3.0.0-gpu $IMAGE_REGISTRY/appscode-images/milvus:3.0.0-gpu
+$CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/milvus:3.0.7 $IMAGE_REGISTRY/appscode-images/milvus:3.0.7
+$CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/milvus:3.0.7-gpu $IMAGE_REGISTRY/appscode-images/milvus:3.0.7-gpu
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/mongo:4.4.26 $IMAGE_REGISTRY/appscode-images/mongo:4.4.26
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/mongo:5.0.31 $IMAGE_REGISTRY/appscode-images/mongo:5.0.31
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/mongo:6.0.24 $IMAGE_REGISTRY/appscode-images/mongo:6.0.24
@@ -427,6 +429,7 @@ $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode/kubectl-n
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode/petset:v0.2.0 $IMAGE_REGISTRY/appscode/petset:v0.2.0
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode/sidekick:v0.0.15 $IMAGE_REGISTRY/appscode/sidekick:v0.0.15
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/documentdb/documentdb/documentdb-local:pg17-0.109.0 $IMAGE_REGISTRY/documentdb/documentdb/documentdb-local:pg17-0.109.0
+$CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/documentdb/documentdb/documentdb-local:pg17-1.2.0 $IMAGE_REGISTRY/documentdb/documentdb/documentdb-local:pg17-1.2.0
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/cassandra-init:4.1.6-v2 $IMAGE_REGISTRY/kubedb/cassandra-init:4.1.6-v2
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/cassandra-init:5.0.0-v2 $IMAGE_REGISTRY/kubedb/cassandra-init:5.0.0-v2
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/cassandra-medusa-plugin:v0.16.0 $IMAGE_REGISTRY/kubedb/cassandra-medusa-plugin:v0.16.0

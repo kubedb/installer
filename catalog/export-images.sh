@@ -210,6 +210,8 @@ $CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/
 $CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/milvus:2.6.9 images/appscode-images-milvus-2.6.9.tar
 $CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/milvus:3.0.0 images/appscode-images-milvus-3.0.0.tar
 $CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/milvus:3.0.0-gpu images/appscode-images-milvus-3.0.0-gpu.tar
+$CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/milvus:3.0.7 images/appscode-images-milvus-3.0.7.tar
+$CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/milvus:3.0.7-gpu images/appscode-images-milvus-3.0.7-gpu.tar
 $CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/mongo:4.4.26 images/appscode-images-mongo-4.4.26.tar
 $CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/mongo:5.0.31 images/appscode-images-mongo-5.0.31.tar
 $CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/mongo:6.0.24 images/appscode-images-mongo-6.0.24.tar
@@ -424,6 +426,7 @@ $CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/appscode/kubectl
 $CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/appscode/petset:v0.2.0 images/appscode-petset-v0.2.0.tar
 $CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/appscode/sidekick:v0.0.15 images/appscode-sidekick-v0.0.15.tar
 $CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/documentdb/documentdb/documentdb-local:pg17-0.109.0 images/documentdb-documentdb-documentdb-local-pg17-0.109.0.tar
+$CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/documentdb/documentdb/documentdb-local:pg17-1.2.0 images/documentdb-documentdb-documentdb-local-pg17-1.2.0.tar
 $CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/cassandra-init:4.1.6-v2 images/kubedb-cassandra-init-4.1.6-v2.tar
 $CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/cassandra-init:5.0.0-v2 images/kubedb-cassandra-init-5.0.0-v2.tar
 $CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/cassandra-medusa-plugin:v0.16.0 images/kubedb-cassandra-medusa-plugin-v0.16.0.tar

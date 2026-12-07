@@ -1,0 +1,32 @@
+apiVersion: catalog.kubedb.com/v1alpha1
+kind: DocumentDBVersion
+metadata:
+  name: pg17-1.2.0
+spec:
+  archiver:
+    addon:
+      name: documentdb-addon
+      tasks:
+        fullBackup:
+          name: physical-backup
+        fullBackupRestore:
+          name: physical-backup-restore
+        manifestBackup:
+          name: manifest-backup
+        manifestRestore:
+          name: manifest-restore
+        volumeSnapshot:
+          name: volume-snapshot
+    walg:
+      image: ghcr.io/kubedb/postgres-archiver:(v0.30.0)_17.2-alpine
+  coordinator:
+    image: ghcr.io/kubedb/documentdb-coordinator:v0.5.0
+  db:
+    image: ghcr.io/documentdb/documentdb/documentdb-local:pg17-1.2.0
+  initContainer:
+    image: ghcr.io/kubedb/documentdb-init:0.1.0
+  postgresPluginVersion: "17.2"
+  postgresVersion: "17"
+  securityContext:
+    runAsUser: 1000
+  version: 1.2.0
