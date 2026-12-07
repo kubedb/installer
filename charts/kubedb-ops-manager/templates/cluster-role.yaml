@@ -281,3 +281,11 @@ rules:
     - secrets
     - secrets/mount
   verbs: [ "get","create", "list","watch", "update", "patch"]
+# DC-DR: OpsRequests of a DC-DR database read its primary-DC Lease (dc-failover/primary-dc-<name>) to find
+# the active data center (ClickHouse roll order, MySQL/MariaDB hand-off check). Read-only. Without it every
+# DC-DR OpsRequest fails with "leases is forbidden" (lab 2026-11-29: hand-made Role in dc-failover).
+- apiGroups:
+    - coordination.k8s.io
+  resources:
+    - leases
+  verbs: ["get", "list", "watch"]
