@@ -393,6 +393,7 @@ $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-s
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-singlestore-node-alma-8.7.10-95e2357384.tar $IMAGE_REGISTRY/appscode-images/singlestore-node:alma-8.7.10-95e2357384
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-singlestore-node-alma-8.7.21-f0b8de04d5.tar $IMAGE_REGISTRY/appscode-images/singlestore-node:alma-8.7.21-f0b8de04d5
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-singlestore-node-alma-8.9.3-bfa36a984a.tar $IMAGE_REGISTRY/appscode-images/singlestore-node:alma-8.9.3-bfa36a984a
+$CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-singlestore-node-alma-9.0.49-a9357f0a04.tar $IMAGE_REGISTRY/appscode-images/singlestore-node:alma-9.0.49-a9357f0a04
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-solr-8.11.4.tar $IMAGE_REGISTRY/appscode-images/solr:8.11.4
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-solr-9.4.1.tar $IMAGE_REGISTRY/appscode-images/solr:9.4.1
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-solr-9.6.1.tar $IMAGE_REGISTRY/appscode-images/solr:9.6.1
