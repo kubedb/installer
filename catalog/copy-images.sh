@@ -81,6 +81,9 @@ $CMD cp --allow-nondistributable-artifacts --insecure docker.io/prometheuscommun
 $CMD cp --allow-nondistributable-artifacts --insecure docker.io/qdrant/qdrant:v1.15.4-unprivileged $IMAGE_REGISTRY/qdrant/qdrant:v1.15.4-unprivileged
 $CMD cp --allow-nondistributable-artifacts --insecure docker.io/qdrant/qdrant:v1.16.2-unprivileged $IMAGE_REGISTRY/qdrant/qdrant:v1.16.2-unprivileged
 $CMD cp --allow-nondistributable-artifacts --insecure docker.io/qdrant/qdrant:v1.17.0-unprivileged $IMAGE_REGISTRY/qdrant/qdrant:v1.17.0-unprivileged
+$CMD cp --allow-nondistributable-artifacts --insecure docker.io/qdrant/qdrant:v1.18.3-unprivileged $IMAGE_REGISTRY/qdrant/qdrant:v1.18.3-unprivileged
+$CMD cp --allow-nondistributable-artifacts --insecure docker.io/qdrant/qdrant:v1.19.2-unprivileged $IMAGE_REGISTRY/qdrant/qdrant:v1.19.2-unprivileged
+$CMD cp --allow-nondistributable-artifacts --insecure docker.io/qdrant/qdrant:v1.20.3-unprivileged $IMAGE_REGISTRY/qdrant/qdrant:v1.20.3-unprivileged
 $CMD cp --allow-nondistributable-artifacts --insecure docker.io/saplabs/hanaexpress:2.00.076.00.20240701.1 $IMAGE_REGISTRY/saplabs/hanaexpress:2.00.076.00.20240701.1
 $CMD cp --allow-nondistributable-artifacts --insecure docker.io/saplabs/hanaexpress:2.00.082.00.20250528.1 $IMAGE_REGISTRY/saplabs/hanaexpress:2.00.082.00.20250528.1
 $CMD cp --allow-nondistributable-artifacts --insecure docker.io/saplabs/hanaexpress:2.00.088.00.20251110.1 $IMAGE_REGISTRY/saplabs/hanaexpress:2.00.088.00.20251110.1
@@ -105,6 +108,7 @@ $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/dr
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/druid:31.0.0 $IMAGE_REGISTRY/appscode-images/druid:31.0.0
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/druid:35.0.1 $IMAGE_REGISTRY/appscode-images/druid:35.0.1
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/druid:36.0.0 $IMAGE_REGISTRY/appscode-images/druid:36.0.0
+$CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/druid:39.0.0 $IMAGE_REGISTRY/appscode-images/druid:39.0.0
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/elastic:6.8.23 $IMAGE_REGISTRY/appscode-images/elastic:6.8.23
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/elastic:7.17.15 $IMAGE_REGISTRY/appscode-images/elastic:7.17.15
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/elastic:7.17.28 $IMAGE_REGISTRY/appscode-images/elastic:7.17.28
@@ -112,6 +116,7 @@ $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/el
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/elastic:8.17.6 $IMAGE_REGISTRY/appscode-images/elastic:8.17.6
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/elastic:8.18.2 $IMAGE_REGISTRY/appscode-images/elastic:8.18.2
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/elastic:8.18.8 $IMAGE_REGISTRY/appscode-images/elastic:8.18.8
+$CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/elastic:8.19.26 $IMAGE_REGISTRY/appscode-images/elastic:8.19.26
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/elastic:8.19.9 $IMAGE_REGISTRY/appscode-images/elastic:8.19.9
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/elastic:8.2.3 $IMAGE_REGISTRY/appscode-images/elastic:8.2.3
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/elastic:8.5.3 $IMAGE_REGISTRY/appscode-images/elastic:8.5.3
@@ -132,6 +137,7 @@ $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/ka
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/kafka-connect-cluster:3.9.0 $IMAGE_REGISTRY/appscode-images/kafka-connect-cluster:3.9.0
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/kafka-connect-cluster:4.0.0 $IMAGE_REGISTRY/appscode-images/kafka-connect-cluster:4.0.0
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/kafka-connect-cluster:4.2.0 $IMAGE_REGISTRY/appscode-images/kafka-connect-cluster:4.2.0
+$CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/kafka-connect-cluster:4.4.0 $IMAGE_REGISTRY/appscode-images/kafka-connect-cluster:4.4.0
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/kafka-connector-gcs:0.13.0 $IMAGE_REGISTRY/appscode-images/kafka-connector-gcs:0.13.0
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/kafka-connector-jdbc:2.6.1.final $IMAGE_REGISTRY/appscode-images/kafka-connector-jdbc:2.6.1.final
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/kafka-connector-jdbc:2.7.4.final $IMAGE_REGISTRY/appscode-images/kafka-connector-jdbc:2.7.4.final
@@ -150,6 +156,7 @@ $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/ka
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/kafka-cruise-control:3.9.0 $IMAGE_REGISTRY/appscode-images/kafka-cruise-control:3.9.0
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/kafka-cruise-control:4.0.0 $IMAGE_REGISTRY/appscode-images/kafka-cruise-control:4.0.0
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/kafka-cruise-control:4.2.0 $IMAGE_REGISTRY/appscode-images/kafka-cruise-control:4.2.0
+$CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/kafka-cruise-control:4.4.0 $IMAGE_REGISTRY/appscode-images/kafka-cruise-control:4.4.0
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/kafka-kraft:3.5.2 $IMAGE_REGISTRY/appscode-images/kafka-kraft:3.5.2
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/kafka-kraft:3.6.1 $IMAGE_REGISTRY/appscode-images/kafka-kraft:3.6.1
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/kafka-kraft:3.7.2 $IMAGE_REGISTRY/appscode-images/kafka-kraft:3.7.2
@@ -157,6 +164,7 @@ $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/ka
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/kafka-kraft:3.9.0 $IMAGE_REGISTRY/appscode-images/kafka-kraft:3.9.0
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/kafka:4.0.0 $IMAGE_REGISTRY/appscode-images/kafka:4.0.0
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/kafka:4.2.0 $IMAGE_REGISTRY/appscode-images/kafka:4.2.0
+$CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/kafka:4.4.0 $IMAGE_REGISTRY/appscode-images/kafka:4.4.0
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/kibana:6.8.23 $IMAGE_REGISTRY/appscode-images/kibana:6.8.23
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/kibana:7.17.15 $IMAGE_REGISTRY/appscode-images/kibana:7.17.15
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/kibana:7.17.28 $IMAGE_REGISTRY/appscode-images/kibana:7.17.28
@@ -164,6 +172,7 @@ $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/ki
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/kibana:8.17.6 $IMAGE_REGISTRY/appscode-images/kibana:8.17.6
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/kibana:8.18.2 $IMAGE_REGISTRY/appscode-images/kibana:8.18.2
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/kibana:8.18.8 $IMAGE_REGISTRY/appscode-images/kibana:8.18.8
+$CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/kibana:8.19.26 $IMAGE_REGISTRY/appscode-images/kibana:8.19.26
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/kibana:8.19.9 $IMAGE_REGISTRY/appscode-images/kibana:8.19.9
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/kibana:8.2.3 $IMAGE_REGISTRY/appscode-images/kibana:8.2.3
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/kibana:8.5.3 $IMAGE_REGISTRY/appscode-images/kibana:8.5.3
@@ -190,6 +199,7 @@ $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/ma
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/mariadb:11.8.5-noble $IMAGE_REGISTRY/appscode-images/mariadb:11.8.5-noble
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/mariadb:12.1.2-noble $IMAGE_REGISTRY/appscode-images/mariadb:12.1.2-noble
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/mariadb:12.3.2-noble $IMAGE_REGISTRY/appscode-images/mariadb:12.3.2-noble
+$CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/mariadb:13.1.2-resolute $IMAGE_REGISTRY/appscode-images/mariadb:13.1.2-resolute
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/memcached:1.5.22-alpine $IMAGE_REGISTRY/appscode-images/memcached:1.5.22-alpine
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/memcached:1.6.22-alpine $IMAGE_REGISTRY/appscode-images/memcached:1.6.22-alpine
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/memcached:1.6.29-alpine $IMAGE_REGISTRY/appscode-images/memcached:1.6.29-alpine
@@ -237,6 +247,7 @@ $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/op
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/opensearch-dashboards:2.19.2 $IMAGE_REGISTRY/appscode-images/opensearch-dashboards:2.19.2
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/opensearch-dashboards:2.5.0 $IMAGE_REGISTRY/appscode-images/opensearch-dashboards:2.5.0
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/opensearch-dashboards:3.1.0 $IMAGE_REGISTRY/appscode-images/opensearch-dashboards:3.1.0
+$CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/opensearch-dashboards:3.10.0 $IMAGE_REGISTRY/appscode-images/opensearch-dashboards:3.10.0
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/opensearch-dashboards:3.4.0 $IMAGE_REGISTRY/appscode-images/opensearch-dashboards:3.4.0
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/opensearch-dashboards:3.8.0 $IMAGE_REGISTRY/appscode-images/opensearch-dashboards:3.8.0
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/opensearch:1.3.13 $IMAGE_REGISTRY/appscode-images/opensearch:1.3.13
@@ -244,11 +255,13 @@ $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/op
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/opensearch:2.19.2 $IMAGE_REGISTRY/appscode-images/opensearch:2.19.2
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/opensearch:2.5.0 $IMAGE_REGISTRY/appscode-images/opensearch:2.5.0
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/opensearch:3.1.0 $IMAGE_REGISTRY/appscode-images/opensearch:3.1.0
+$CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/opensearch:3.10.1 $IMAGE_REGISTRY/appscode-images/opensearch:3.10.1
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/opensearch:3.4.0 $IMAGE_REGISTRY/appscode-images/opensearch:3.4.0
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/opensearch:3.8.0 $IMAGE_REGISTRY/appscode-images/opensearch:3.8.0
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/percona-xtradb-cluster:5.7.44 $IMAGE_REGISTRY/appscode-images/percona-xtradb-cluster:5.7.44
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/percona-xtradb-cluster:8.0.40 $IMAGE_REGISTRY/appscode-images/percona-xtradb-cluster:8.0.40
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/percona-xtradb-cluster:8.4.3 $IMAGE_REGISTRY/appscode-images/percona-xtradb-cluster:8.4.3
+$CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/percona-xtradb-cluster:9.7.2 $IMAGE_REGISTRY/appscode-images/percona-xtradb-cluster:9.7.2
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/pgpool2:4.4.5 $IMAGE_REGISTRY/appscode-images/pgpool2:4.4.5
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/pgpool2:4.4.8 $IMAGE_REGISTRY/appscode-images/pgpool2:4.4.8
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/pgpool2:4.5.0 $IMAGE_REGISTRY/appscode-images/pgpool2:4.5.0
@@ -369,6 +382,8 @@ $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/po
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/postgres:18.3-alpine-ext $IMAGE_REGISTRY/appscode-images/postgres:18.3-alpine-ext
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/postgres:18.3-bookworm $IMAGE_REGISTRY/appscode-images/postgres:18.3-bookworm
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/postgres:18.3-bookworm-ext $IMAGE_REGISTRY/appscode-images/postgres:18.3-bookworm-ext
+$CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/postgres:19.0-alpine $IMAGE_REGISTRY/appscode-images/postgres:19.0-alpine
+$CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/postgres:19.0-bookworm $IMAGE_REGISTRY/appscode-images/postgres:19.0-bookworm
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/rabbitmq:3.12.12-management-alpine $IMAGE_REGISTRY/appscode-images/rabbitmq:3.12.12-management-alpine
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/rabbitmq:3.13.2-management-alpine $IMAGE_REGISTRY/appscode-images/rabbitmq:3.13.2-management-alpine
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/rabbitmq:4.0.4-management-alpine $IMAGE_REGISTRY/appscode-images/rabbitmq:4.0.4-management-alpine
@@ -393,6 +408,7 @@ $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/si
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/singlestore-node:alma-8.7.10-95e2357384 $IMAGE_REGISTRY/appscode-images/singlestore-node:alma-8.7.10-95e2357384
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/singlestore-node:alma-8.7.21-f0b8de04d5 $IMAGE_REGISTRY/appscode-images/singlestore-node:alma-8.7.21-f0b8de04d5
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/singlestore-node:alma-8.9.3-bfa36a984a $IMAGE_REGISTRY/appscode-images/singlestore-node:alma-8.9.3-bfa36a984a
+$CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/singlestore-node:alma-9.0.49-a9357f0a04 $IMAGE_REGISTRY/appscode-images/singlestore-node:alma-9.0.49-a9357f0a04
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/solr:8.11.4 $IMAGE_REGISTRY/appscode-images/solr:8.11.4
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/solr:9.4.1 $IMAGE_REGISTRY/appscode-images/solr:9.4.1
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/solr:9.6.1 $IMAGE_REGISTRY/appscode-images/solr:9.6.1
@@ -427,6 +443,7 @@ $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/druid-init:
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/druid-init:31.0.0 $IMAGE_REGISTRY/kubedb/druid-init:31.0.0
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/druid-init:35.0.1 $IMAGE_REGISTRY/kubedb/druid-init:35.0.1
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/druid-init:36.0.0 $IMAGE_REGISTRY/kubedb/druid-init:36.0.0
+$CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/druid-init:39.0.0 $IMAGE_REGISTRY/kubedb/druid-init:39.0.0
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/elasticsearch-restic-plugin:v0.32.0 $IMAGE_REGISTRY/kubedb/elasticsearch-restic-plugin:v0.32.0
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/etcd-restic-plugin:v0.3.0_3.5.21 $IMAGE_REGISTRY/kubedb/etcd-restic-plugin:v0.3.0_3.5.21
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/etcd-restic-plugin:v0.3.0_3.6.4 $IMAGE_REGISTRY/kubedb/etcd-restic-plugin:v0.3.0_3.6.4
@@ -436,6 +453,7 @@ $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/hazelcast-i
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/ignite-init:2.17.0-v2 $IMAGE_REGISTRY/kubedb/ignite-init:2.17.0-v2
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/ignite-init:2.18.0-v1 $IMAGE_REGISTRY/kubedb/ignite-init:2.18.0-v1
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/kafka-init:4.0-v2 $IMAGE_REGISTRY/kubedb/kafka-init:4.0-v2
+$CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/kafka-init:4.4.0-v1 $IMAGE_REGISTRY/kubedb/kafka-init:4.4.0-v1
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/kubedb-autoscaler:v0.54.0 $IMAGE_REGISTRY/kubedb/kubedb-autoscaler:v0.54.0
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/kubedb-courier:v0.9.0 $IMAGE_REGISTRY/kubedb/kubedb-courier:v0.9.0
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/kubedb-crd-manager:v0.24.0 $IMAGE_REGISTRY/kubedb/kubedb-crd-manager:v0.24.0
@@ -506,9 +524,10 @@ $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/mysqld-expo
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/neo4j-backup-plugin:v0.5.0 $IMAGE_REGISTRY/kubedb/neo4j-backup-plugin:v0.5.0
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/oracle-backup-plugin:v0.3.0 $IMAGE_REGISTRY/kubedb/oracle-backup-plugin:v0.3.0
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/oracle-coordinator:v0.15.0 $IMAGE_REGISTRY/kubedb/oracle-coordinator:v0.15.0
-$CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/oracle-init:v0.2.0 $IMAGE_REGISTRY/kubedb/oracle-init:v0.2.0
+$CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/oracle-init:v0.3.0 $IMAGE_REGISTRY/kubedb/oracle-init:v0.3.0
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/percona-xtradb-coordinator:v0.42.0 $IMAGE_REGISTRY/kubedb/percona-xtradb-coordinator:v0.42.0
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/percona-xtradb-init:0.2.3 $IMAGE_REGISTRY/kubedb/percona-xtradb-init:0.2.3
+$CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/percona-xtradb-init:0.2.4 $IMAGE_REGISTRY/kubedb/percona-xtradb-init:0.2.4
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/pg-coordinator:v0.53.0 $IMAGE_REGISTRY/kubedb/pg-coordinator:v0.53.0
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/pgbouncer:1.17.0 $IMAGE_REGISTRY/kubedb/pgbouncer:1.17.0
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/pgbouncer:1.18.0 $IMAGE_REGISTRY/kubedb/pgbouncer:1.18.0
@@ -535,13 +554,18 @@ $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/postgres-ar
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/postgres-archiver:v0.30.0_18.2-alpine $IMAGE_REGISTRY/kubedb/postgres-archiver:v0.30.0_18.2-alpine
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/postgres-archiver:v0.30.0_18.2-bookworm $IMAGE_REGISTRY/kubedb/postgres-archiver:v0.30.0_18.2-bookworm
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/postgres-archiver:v0.30.0_18.6-stream9-ext $IMAGE_REGISTRY/kubedb/postgres-archiver:v0.30.0_18.6-stream9-ext
+$CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/postgres-archiver:v0.31.0_19.0-alpine $IMAGE_REGISTRY/kubedb/postgres-archiver:v0.31.0_19.0-alpine
+$CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/postgres-archiver:v0.31.0_19.0-bookworm $IMAGE_REGISTRY/kubedb/postgres-archiver:v0.31.0_19.0-bookworm
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/postgres-csi-snapshotter-plugin:v0.30.0 $IMAGE_REGISTRY/kubedb/postgres-csi-snapshotter-plugin:v0.30.0
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/postgres-init:0.21.0 $IMAGE_REGISTRY/kubedb/postgres-init:0.21.0
-$CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/postgres-restic-plugin:v0.32.0_12.17 $IMAGE_REGISTRY/kubedb/postgres-restic-plugin:v0.32.0_12.17
-$CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/postgres-restic-plugin:v0.32.0_14.10 $IMAGE_REGISTRY/kubedb/postgres-restic-plugin:v0.32.0_14.10
-$CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/postgres-restic-plugin:v0.32.0_16.4 $IMAGE_REGISTRY/kubedb/postgres-restic-plugin:v0.32.0_16.4
+$CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/postgres-init:0.22.0 $IMAGE_REGISTRY/kubedb/postgres-init:0.22.0
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/postgres-restic-plugin:v0.32.0_17.2 $IMAGE_REGISTRY/kubedb/postgres-restic-plugin:v0.32.0_17.2
-$CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/postgres-restic-plugin:v0.32.0_18.2 $IMAGE_REGISTRY/kubedb/postgres-restic-plugin:v0.32.0_18.2
+$CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/postgres-restic-plugin:v0.33.0_12.17 $IMAGE_REGISTRY/kubedb/postgres-restic-plugin:v0.33.0_12.17
+$CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/postgres-restic-plugin:v0.33.0_14.10 $IMAGE_REGISTRY/kubedb/postgres-restic-plugin:v0.33.0_14.10
+$CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/postgres-restic-plugin:v0.33.0_16.4 $IMAGE_REGISTRY/kubedb/postgres-restic-plugin:v0.33.0_16.4
+$CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/postgres-restic-plugin:v0.33.0_17.2 $IMAGE_REGISTRY/kubedb/postgres-restic-plugin:v0.33.0_17.2
+$CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/postgres-restic-plugin:v0.33.0_18.2 $IMAGE_REGISTRY/kubedb/postgres-restic-plugin:v0.33.0_18.2
+$CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/postgres-restic-plugin:v0.33.0_19.0 $IMAGE_REGISTRY/kubedb/postgres-restic-plugin:v0.33.0_19.0
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/provider-aws:v0.30.0 $IMAGE_REGISTRY/kubedb/provider-aws:v0.30.0
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/provider-azure:v0.30.0 $IMAGE_REGISTRY/kubedb/provider-azure:v0.30.0
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/provider-gcp:v0.30.0 $IMAGE_REGISTRY/kubedb/provider-gcp:v0.30.0
@@ -553,6 +577,7 @@ $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/proxysql:2.
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/proxysql:2.6.3-debian $IMAGE_REGISTRY/kubedb/proxysql:2.6.3-debian
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/proxysql:2.7.3-debian $IMAGE_REGISTRY/kubedb/proxysql:2.7.3-debian
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/proxysql:3.0.1-debian $IMAGE_REGISTRY/kubedb/proxysql:3.0.1-debian
+$CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/qdrant-csi-snapshotter-plugin:v0.1.0 $IMAGE_REGISTRY/kubedb/qdrant-csi-snapshotter-plugin:v0.1.0
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/qdrant-restic-plugin:v0.5.0 $IMAGE_REGISTRY/kubedb/qdrant-restic-plugin:v0.5.0
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/rabbitmq-init:v2026.1.19 $IMAGE_REGISTRY/kubedb/rabbitmq-init:v2026.1.19
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/redis-coordinator:v0.48.0 $IMAGE_REGISTRY/kubedb/redis-coordinator:v0.48.0

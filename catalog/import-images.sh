@@ -72,6 +72,9 @@ $CMD push --allow-nondistributable-artifacts --insecure images/prometheuscommuni
 $CMD push --allow-nondistributable-artifacts --insecure images/qdrant-qdrant-v1.15.4-unprivileged.tar $IMAGE_REGISTRY/qdrant/qdrant:v1.15.4-unprivileged
 $CMD push --allow-nondistributable-artifacts --insecure images/qdrant-qdrant-v1.16.2-unprivileged.tar $IMAGE_REGISTRY/qdrant/qdrant:v1.16.2-unprivileged
 $CMD push --allow-nondistributable-artifacts --insecure images/qdrant-qdrant-v1.17.0-unprivileged.tar $IMAGE_REGISTRY/qdrant/qdrant:v1.17.0-unprivileged
+$CMD push --allow-nondistributable-artifacts --insecure images/qdrant-qdrant-v1.18.3-unprivileged.tar $IMAGE_REGISTRY/qdrant/qdrant:v1.18.3-unprivileged
+$CMD push --allow-nondistributable-artifacts --insecure images/qdrant-qdrant-v1.19.2-unprivileged.tar $IMAGE_REGISTRY/qdrant/qdrant:v1.19.2-unprivileged
+$CMD push --allow-nondistributable-artifacts --insecure images/qdrant-qdrant-v1.20.3-unprivileged.tar $IMAGE_REGISTRY/qdrant/qdrant:v1.20.3-unprivileged
 $CMD push --allow-nondistributable-artifacts --insecure images/saplabs-hanaexpress-2.00.076.00.20240701.1.tar $IMAGE_REGISTRY/saplabs/hanaexpress:2.00.076.00.20240701.1
 $CMD push --allow-nondistributable-artifacts --insecure images/saplabs-hanaexpress-2.00.082.00.20250528.1.tar $IMAGE_REGISTRY/saplabs/hanaexpress:2.00.082.00.20250528.1
 $CMD push --allow-nondistributable-artifacts --insecure images/saplabs-hanaexpress-2.00.088.00.20251110.1.tar $IMAGE_REGISTRY/saplabs/hanaexpress:2.00.088.00.20251110.1
@@ -96,6 +99,7 @@ $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-d
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-druid-31.0.0.tar $IMAGE_REGISTRY/appscode-images/druid:31.0.0
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-druid-35.0.1.tar $IMAGE_REGISTRY/appscode-images/druid:35.0.1
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-druid-36.0.0.tar $IMAGE_REGISTRY/appscode-images/druid:36.0.0
+$CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-druid-39.0.0.tar $IMAGE_REGISTRY/appscode-images/druid:39.0.0
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-elastic-6.8.23.tar $IMAGE_REGISTRY/appscode-images/elastic:6.8.23
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-elastic-7.17.15.tar $IMAGE_REGISTRY/appscode-images/elastic:7.17.15
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-elastic-7.17.28.tar $IMAGE_REGISTRY/appscode-images/elastic:7.17.28
@@ -103,6 +107,7 @@ $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-e
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-elastic-8.17.6.tar $IMAGE_REGISTRY/appscode-images/elastic:8.17.6
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-elastic-8.18.2.tar $IMAGE_REGISTRY/appscode-images/elastic:8.18.2
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-elastic-8.18.8.tar $IMAGE_REGISTRY/appscode-images/elastic:8.18.8
+$CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-elastic-8.19.26.tar $IMAGE_REGISTRY/appscode-images/elastic:8.19.26
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-elastic-8.19.9.tar $IMAGE_REGISTRY/appscode-images/elastic:8.19.9
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-elastic-8.2.3.tar $IMAGE_REGISTRY/appscode-images/elastic:8.2.3
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-elastic-8.5.3.tar $IMAGE_REGISTRY/appscode-images/elastic:8.5.3
@@ -123,6 +128,7 @@ $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-k
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-kafka-connect-cluster-3.9.0.tar $IMAGE_REGISTRY/appscode-images/kafka-connect-cluster:3.9.0
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-kafka-connect-cluster-4.0.0.tar $IMAGE_REGISTRY/appscode-images/kafka-connect-cluster:4.0.0
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-kafka-connect-cluster-4.2.0.tar $IMAGE_REGISTRY/appscode-images/kafka-connect-cluster:4.2.0
+$CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-kafka-connect-cluster-4.4.0.tar $IMAGE_REGISTRY/appscode-images/kafka-connect-cluster:4.4.0
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-kafka-connector-gcs-0.13.0.tar $IMAGE_REGISTRY/appscode-images/kafka-connector-gcs:0.13.0
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-kafka-connector-jdbc-2.6.1.final.tar $IMAGE_REGISTRY/appscode-images/kafka-connector-jdbc:2.6.1.final
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-kafka-connector-jdbc-2.7.4.final.tar $IMAGE_REGISTRY/appscode-images/kafka-connector-jdbc:2.7.4.final
@@ -141,6 +147,7 @@ $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-k
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-kafka-cruise-control-3.9.0.tar $IMAGE_REGISTRY/appscode-images/kafka-cruise-control:3.9.0
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-kafka-cruise-control-4.0.0.tar $IMAGE_REGISTRY/appscode-images/kafka-cruise-control:4.0.0
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-kafka-cruise-control-4.2.0.tar $IMAGE_REGISTRY/appscode-images/kafka-cruise-control:4.2.0
+$CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-kafka-cruise-control-4.4.0.tar $IMAGE_REGISTRY/appscode-images/kafka-cruise-control:4.4.0
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-kafka-kraft-3.5.2.tar $IMAGE_REGISTRY/appscode-images/kafka-kraft:3.5.2
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-kafka-kraft-3.6.1.tar $IMAGE_REGISTRY/appscode-images/kafka-kraft:3.6.1
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-kafka-kraft-3.7.2.tar $IMAGE_REGISTRY/appscode-images/kafka-kraft:3.7.2
@@ -148,6 +155,7 @@ $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-k
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-kafka-kraft-3.9.0.tar $IMAGE_REGISTRY/appscode-images/kafka-kraft:3.9.0
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-kafka-4.0.0.tar $IMAGE_REGISTRY/appscode-images/kafka:4.0.0
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-kafka-4.2.0.tar $IMAGE_REGISTRY/appscode-images/kafka:4.2.0
+$CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-kafka-4.4.0.tar $IMAGE_REGISTRY/appscode-images/kafka:4.4.0
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-kibana-6.8.23.tar $IMAGE_REGISTRY/appscode-images/kibana:6.8.23
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-kibana-7.17.15.tar $IMAGE_REGISTRY/appscode-images/kibana:7.17.15
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-kibana-7.17.28.tar $IMAGE_REGISTRY/appscode-images/kibana:7.17.28
@@ -155,6 +163,7 @@ $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-k
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-kibana-8.17.6.tar $IMAGE_REGISTRY/appscode-images/kibana:8.17.6
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-kibana-8.18.2.tar $IMAGE_REGISTRY/appscode-images/kibana:8.18.2
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-kibana-8.18.8.tar $IMAGE_REGISTRY/appscode-images/kibana:8.18.8
+$CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-kibana-8.19.26.tar $IMAGE_REGISTRY/appscode-images/kibana:8.19.26
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-kibana-8.19.9.tar $IMAGE_REGISTRY/appscode-images/kibana:8.19.9
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-kibana-8.2.3.tar $IMAGE_REGISTRY/appscode-images/kibana:8.2.3
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-kibana-8.5.3.tar $IMAGE_REGISTRY/appscode-images/kibana:8.5.3
@@ -181,6 +190,7 @@ $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-m
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-mariadb-11.8.5-noble.tar $IMAGE_REGISTRY/appscode-images/mariadb:11.8.5-noble
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-mariadb-12.1.2-noble.tar $IMAGE_REGISTRY/appscode-images/mariadb:12.1.2-noble
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-mariadb-12.3.2-noble.tar $IMAGE_REGISTRY/appscode-images/mariadb:12.3.2-noble
+$CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-mariadb-13.1.2-resolute.tar $IMAGE_REGISTRY/appscode-images/mariadb:13.1.2-resolute
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-memcached-1.5.22-alpine.tar $IMAGE_REGISTRY/appscode-images/memcached:1.5.22-alpine
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-memcached-1.6.22-alpine.tar $IMAGE_REGISTRY/appscode-images/memcached:1.6.22-alpine
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-memcached-1.6.29-alpine.tar $IMAGE_REGISTRY/appscode-images/memcached:1.6.29-alpine
@@ -228,6 +238,7 @@ $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-o
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-opensearch-dashboards-2.19.2.tar $IMAGE_REGISTRY/appscode-images/opensearch-dashboards:2.19.2
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-opensearch-dashboards-2.5.0.tar $IMAGE_REGISTRY/appscode-images/opensearch-dashboards:2.5.0
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-opensearch-dashboards-3.1.0.tar $IMAGE_REGISTRY/appscode-images/opensearch-dashboards:3.1.0
+$CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-opensearch-dashboards-3.10.0.tar $IMAGE_REGISTRY/appscode-images/opensearch-dashboards:3.10.0
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-opensearch-dashboards-3.4.0.tar $IMAGE_REGISTRY/appscode-images/opensearch-dashboards:3.4.0
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-opensearch-dashboards-3.8.0.tar $IMAGE_REGISTRY/appscode-images/opensearch-dashboards:3.8.0
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-opensearch-1.3.13.tar $IMAGE_REGISTRY/appscode-images/opensearch:1.3.13
@@ -235,11 +246,13 @@ $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-o
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-opensearch-2.19.2.tar $IMAGE_REGISTRY/appscode-images/opensearch:2.19.2
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-opensearch-2.5.0.tar $IMAGE_REGISTRY/appscode-images/opensearch:2.5.0
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-opensearch-3.1.0.tar $IMAGE_REGISTRY/appscode-images/opensearch:3.1.0
+$CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-opensearch-3.10.1.tar $IMAGE_REGISTRY/appscode-images/opensearch:3.10.1
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-opensearch-3.4.0.tar $IMAGE_REGISTRY/appscode-images/opensearch:3.4.0
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-opensearch-3.8.0.tar $IMAGE_REGISTRY/appscode-images/opensearch:3.8.0
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-percona-xtradb-cluster-5.7.44.tar $IMAGE_REGISTRY/appscode-images/percona-xtradb-cluster:5.7.44
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-percona-xtradb-cluster-8.0.40.tar $IMAGE_REGISTRY/appscode-images/percona-xtradb-cluster:8.0.40
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-percona-xtradb-cluster-8.4.3.tar $IMAGE_REGISTRY/appscode-images/percona-xtradb-cluster:8.4.3
+$CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-percona-xtradb-cluster-9.7.2.tar $IMAGE_REGISTRY/appscode-images/percona-xtradb-cluster:9.7.2
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-pgpool2-4.4.5.tar $IMAGE_REGISTRY/appscode-images/pgpool2:4.4.5
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-pgpool2-4.4.8.tar $IMAGE_REGISTRY/appscode-images/pgpool2:4.4.8
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-pgpool2-4.5.0.tar $IMAGE_REGISTRY/appscode-images/pgpool2:4.5.0
@@ -360,6 +373,8 @@ $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-p
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-postgres-18.3-alpine-ext.tar $IMAGE_REGISTRY/appscode-images/postgres:18.3-alpine-ext
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-postgres-18.3-bookworm.tar $IMAGE_REGISTRY/appscode-images/postgres:18.3-bookworm
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-postgres-18.3-bookworm-ext.tar $IMAGE_REGISTRY/appscode-images/postgres:18.3-bookworm-ext
+$CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-postgres-19.0-alpine.tar $IMAGE_REGISTRY/appscode-images/postgres:19.0-alpine
+$CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-postgres-19.0-bookworm.tar $IMAGE_REGISTRY/appscode-images/postgres:19.0-bookworm
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-rabbitmq-3.12.12-management-alpine.tar $IMAGE_REGISTRY/appscode-images/rabbitmq:3.12.12-management-alpine
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-rabbitmq-3.13.2-management-alpine.tar $IMAGE_REGISTRY/appscode-images/rabbitmq:3.13.2-management-alpine
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-rabbitmq-4.0.4-management-alpine.tar $IMAGE_REGISTRY/appscode-images/rabbitmq:4.0.4-management-alpine
@@ -384,6 +399,7 @@ $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-s
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-singlestore-node-alma-8.7.10-95e2357384.tar $IMAGE_REGISTRY/appscode-images/singlestore-node:alma-8.7.10-95e2357384
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-singlestore-node-alma-8.7.21-f0b8de04d5.tar $IMAGE_REGISTRY/appscode-images/singlestore-node:alma-8.7.21-f0b8de04d5
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-singlestore-node-alma-8.9.3-bfa36a984a.tar $IMAGE_REGISTRY/appscode-images/singlestore-node:alma-8.9.3-bfa36a984a
+$CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-singlestore-node-alma-9.0.49-a9357f0a04.tar $IMAGE_REGISTRY/appscode-images/singlestore-node:alma-9.0.49-a9357f0a04
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-solr-8.11.4.tar $IMAGE_REGISTRY/appscode-images/solr:8.11.4
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-solr-9.4.1.tar $IMAGE_REGISTRY/appscode-images/solr:9.4.1
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-solr-9.6.1.tar $IMAGE_REGISTRY/appscode-images/solr:9.6.1
@@ -418,6 +434,7 @@ $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-druid-init
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-druid-init-31.0.0.tar $IMAGE_REGISTRY/kubedb/druid-init:31.0.0
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-druid-init-35.0.1.tar $IMAGE_REGISTRY/kubedb/druid-init:35.0.1
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-druid-init-36.0.0.tar $IMAGE_REGISTRY/kubedb/druid-init:36.0.0
+$CMD push --allow-nondistributable-artifacts --insecure images/kubedb-druid-init-39.0.0.tar $IMAGE_REGISTRY/kubedb/druid-init:39.0.0
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-elasticsearch-restic-plugin-v0.32.0.tar $IMAGE_REGISTRY/kubedb/elasticsearch-restic-plugin:v0.32.0
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-etcd-restic-plugin-v0.3.0_3.5.21.tar $IMAGE_REGISTRY/kubedb/etcd-restic-plugin:v0.3.0_3.5.21
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-etcd-restic-plugin-v0.3.0_3.6.4.tar $IMAGE_REGISTRY/kubedb/etcd-restic-plugin:v0.3.0_3.6.4
@@ -427,6 +444,7 @@ $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-hazelcast-
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-ignite-init-2.17.0-v2.tar $IMAGE_REGISTRY/kubedb/ignite-init:2.17.0-v2
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-ignite-init-2.18.0-v1.tar $IMAGE_REGISTRY/kubedb/ignite-init:2.18.0-v1
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-kafka-init-4.0-v2.tar $IMAGE_REGISTRY/kubedb/kafka-init:4.0-v2
+$CMD push --allow-nondistributable-artifacts --insecure images/kubedb-kafka-init-4.4.0-v1.tar $IMAGE_REGISTRY/kubedb/kafka-init:4.4.0-v1
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-kubedb-autoscaler-v0.54.0.tar $IMAGE_REGISTRY/kubedb/kubedb-autoscaler:v0.54.0
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-kubedb-courier-v0.9.0.tar $IMAGE_REGISTRY/kubedb/kubedb-courier:v0.9.0
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-kubedb-crd-manager-v0.24.0.tar $IMAGE_REGISTRY/kubedb/kubedb-crd-manager:v0.24.0
@@ -497,9 +515,10 @@ $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-mysqld-exp
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-neo4j-backup-plugin-v0.5.0.tar $IMAGE_REGISTRY/kubedb/neo4j-backup-plugin:v0.5.0
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-oracle-backup-plugin-v0.3.0.tar $IMAGE_REGISTRY/kubedb/oracle-backup-plugin:v0.3.0
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-oracle-coordinator-v0.15.0.tar $IMAGE_REGISTRY/kubedb/oracle-coordinator:v0.15.0
-$CMD push --allow-nondistributable-artifacts --insecure images/kubedb-oracle-init-v0.2.0.tar $IMAGE_REGISTRY/kubedb/oracle-init:v0.2.0
+$CMD push --allow-nondistributable-artifacts --insecure images/kubedb-oracle-init-v0.3.0.tar $IMAGE_REGISTRY/kubedb/oracle-init:v0.3.0
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-percona-xtradb-coordinator-v0.42.0.tar $IMAGE_REGISTRY/kubedb/percona-xtradb-coordinator:v0.42.0
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-percona-xtradb-init-0.2.3.tar $IMAGE_REGISTRY/kubedb/percona-xtradb-init:0.2.3
+$CMD push --allow-nondistributable-artifacts --insecure images/kubedb-percona-xtradb-init-0.2.4.tar $IMAGE_REGISTRY/kubedb/percona-xtradb-init:0.2.4
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-pg-coordinator-v0.53.0.tar $IMAGE_REGISTRY/kubedb/pg-coordinator:v0.53.0
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-pgbouncer-1.17.0.tar $IMAGE_REGISTRY/kubedb/pgbouncer:1.17.0
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-pgbouncer-1.18.0.tar $IMAGE_REGISTRY/kubedb/pgbouncer:1.18.0
@@ -526,13 +545,18 @@ $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-postgres-a
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-postgres-archiver-v0.30.0_18.2-alpine.tar $IMAGE_REGISTRY/kubedb/postgres-archiver:v0.30.0_18.2-alpine
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-postgres-archiver-v0.30.0_18.2-bookworm.tar $IMAGE_REGISTRY/kubedb/postgres-archiver:v0.30.0_18.2-bookworm
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-postgres-archiver-v0.30.0_18.6-stream9-ext.tar $IMAGE_REGISTRY/kubedb/postgres-archiver:v0.30.0_18.6-stream9-ext
+$CMD push --allow-nondistributable-artifacts --insecure images/kubedb-postgres-archiver-v0.31.0_19.0-alpine.tar $IMAGE_REGISTRY/kubedb/postgres-archiver:v0.31.0_19.0-alpine
+$CMD push --allow-nondistributable-artifacts --insecure images/kubedb-postgres-archiver-v0.31.0_19.0-bookworm.tar $IMAGE_REGISTRY/kubedb/postgres-archiver:v0.31.0_19.0-bookworm
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-postgres-csi-snapshotter-plugin-v0.30.0.tar $IMAGE_REGISTRY/kubedb/postgres-csi-snapshotter-plugin:v0.30.0
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-postgres-init-0.21.0.tar $IMAGE_REGISTRY/kubedb/postgres-init:0.21.0
-$CMD push --allow-nondistributable-artifacts --insecure images/kubedb-postgres-restic-plugin-v0.32.0_12.17.tar $IMAGE_REGISTRY/kubedb/postgres-restic-plugin:v0.32.0_12.17
-$CMD push --allow-nondistributable-artifacts --insecure images/kubedb-postgres-restic-plugin-v0.32.0_14.10.tar $IMAGE_REGISTRY/kubedb/postgres-restic-plugin:v0.32.0_14.10
-$CMD push --allow-nondistributable-artifacts --insecure images/kubedb-postgres-restic-plugin-v0.32.0_16.4.tar $IMAGE_REGISTRY/kubedb/postgres-restic-plugin:v0.32.0_16.4
+$CMD push --allow-nondistributable-artifacts --insecure images/kubedb-postgres-init-0.22.0.tar $IMAGE_REGISTRY/kubedb/postgres-init:0.22.0
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-postgres-restic-plugin-v0.32.0_17.2.tar $IMAGE_REGISTRY/kubedb/postgres-restic-plugin:v0.32.0_17.2
-$CMD push --allow-nondistributable-artifacts --insecure images/kubedb-postgres-restic-plugin-v0.32.0_18.2.tar $IMAGE_REGISTRY/kubedb/postgres-restic-plugin:v0.32.0_18.2
+$CMD push --allow-nondistributable-artifacts --insecure images/kubedb-postgres-restic-plugin-v0.33.0_12.17.tar $IMAGE_REGISTRY/kubedb/postgres-restic-plugin:v0.33.0_12.17
+$CMD push --allow-nondistributable-artifacts --insecure images/kubedb-postgres-restic-plugin-v0.33.0_14.10.tar $IMAGE_REGISTRY/kubedb/postgres-restic-plugin:v0.33.0_14.10
+$CMD push --allow-nondistributable-artifacts --insecure images/kubedb-postgres-restic-plugin-v0.33.0_16.4.tar $IMAGE_REGISTRY/kubedb/postgres-restic-plugin:v0.33.0_16.4
+$CMD push --allow-nondistributable-artifacts --insecure images/kubedb-postgres-restic-plugin-v0.33.0_17.2.tar $IMAGE_REGISTRY/kubedb/postgres-restic-plugin:v0.33.0_17.2
+$CMD push --allow-nondistributable-artifacts --insecure images/kubedb-postgres-restic-plugin-v0.33.0_18.2.tar $IMAGE_REGISTRY/kubedb/postgres-restic-plugin:v0.33.0_18.2
+$CMD push --allow-nondistributable-artifacts --insecure images/kubedb-postgres-restic-plugin-v0.33.0_19.0.tar $IMAGE_REGISTRY/kubedb/postgres-restic-plugin:v0.33.0_19.0
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-provider-aws-v0.30.0.tar $IMAGE_REGISTRY/kubedb/provider-aws:v0.30.0
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-provider-azure-v0.30.0.tar $IMAGE_REGISTRY/kubedb/provider-azure:v0.30.0
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-provider-gcp-v0.30.0.tar $IMAGE_REGISTRY/kubedb/provider-gcp:v0.30.0
@@ -544,6 +568,7 @@ $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-proxysql-2
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-proxysql-2.6.3-debian.tar $IMAGE_REGISTRY/kubedb/proxysql:2.6.3-debian
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-proxysql-2.7.3-debian.tar $IMAGE_REGISTRY/kubedb/proxysql:2.7.3-debian
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-proxysql-3.0.1-debian.tar $IMAGE_REGISTRY/kubedb/proxysql:3.0.1-debian
+$CMD push --allow-nondistributable-artifacts --insecure images/kubedb-qdrant-csi-snapshotter-plugin-v0.1.0.tar $IMAGE_REGISTRY/kubedb/qdrant-csi-snapshotter-plugin:v0.1.0
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-qdrant-restic-plugin-v0.5.0.tar $IMAGE_REGISTRY/kubedb/qdrant-restic-plugin:v0.5.0
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-rabbitmq-init-v2026.1.19.tar $IMAGE_REGISTRY/kubedb/rabbitmq-init:v2026.1.19
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-redis-coordinator-v0.48.0.tar $IMAGE_REGISTRY/kubedb/redis-coordinator:v0.48.0

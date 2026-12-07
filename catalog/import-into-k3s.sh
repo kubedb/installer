@@ -70,6 +70,9 @@ k3s ctr images import images/prometheuscommunity-postgres-exporter-v0.18.1.tar
 k3s ctr images import images/qdrant-qdrant-v1.15.4-unprivileged.tar
 k3s ctr images import images/qdrant-qdrant-v1.16.2-unprivileged.tar
 k3s ctr images import images/qdrant-qdrant-v1.17.0-unprivileged.tar
+k3s ctr images import images/qdrant-qdrant-v1.18.3-unprivileged.tar
+k3s ctr images import images/qdrant-qdrant-v1.19.2-unprivileged.tar
+k3s ctr images import images/qdrant-qdrant-v1.20.3-unprivileged.tar
 k3s ctr images import images/saplabs-hanaexpress-2.00.076.00.20240701.1.tar
 k3s ctr images import images/saplabs-hanaexpress-2.00.082.00.20250528.1.tar
 k3s ctr images import images/saplabs-hanaexpress-2.00.088.00.20251110.1.tar
@@ -94,6 +97,7 @@ k3s ctr images import images/appscode-images-druid-30.0.1.tar
 k3s ctr images import images/appscode-images-druid-31.0.0.tar
 k3s ctr images import images/appscode-images-druid-35.0.1.tar
 k3s ctr images import images/appscode-images-druid-36.0.0.tar
+k3s ctr images import images/appscode-images-druid-39.0.0.tar
 k3s ctr images import images/appscode-images-elastic-6.8.23.tar
 k3s ctr images import images/appscode-images-elastic-7.17.15.tar
 k3s ctr images import images/appscode-images-elastic-7.17.28.tar
@@ -101,6 +105,7 @@ k3s ctr images import images/appscode-images-elastic-8.17.10.tar
 k3s ctr images import images/appscode-images-elastic-8.17.6.tar
 k3s ctr images import images/appscode-images-elastic-8.18.2.tar
 k3s ctr images import images/appscode-images-elastic-8.18.8.tar
+k3s ctr images import images/appscode-images-elastic-8.19.26.tar
 k3s ctr images import images/appscode-images-elastic-8.19.9.tar
 k3s ctr images import images/appscode-images-elastic-8.2.3.tar
 k3s ctr images import images/appscode-images-elastic-8.5.3.tar
@@ -121,6 +126,7 @@ k3s ctr images import images/appscode-images-kafka-connect-cluster-3.8.1.tar
 k3s ctr images import images/appscode-images-kafka-connect-cluster-3.9.0.tar
 k3s ctr images import images/appscode-images-kafka-connect-cluster-4.0.0.tar
 k3s ctr images import images/appscode-images-kafka-connect-cluster-4.2.0.tar
+k3s ctr images import images/appscode-images-kafka-connect-cluster-4.4.0.tar
 k3s ctr images import images/appscode-images-kafka-connector-gcs-0.13.0.tar
 k3s ctr images import images/appscode-images-kafka-connector-jdbc-2.6.1.final.tar
 k3s ctr images import images/appscode-images-kafka-connector-jdbc-2.7.4.final.tar
@@ -139,6 +145,7 @@ k3s ctr images import images/appscode-images-kafka-cruise-control-3.8.1.tar
 k3s ctr images import images/appscode-images-kafka-cruise-control-3.9.0.tar
 k3s ctr images import images/appscode-images-kafka-cruise-control-4.0.0.tar
 k3s ctr images import images/appscode-images-kafka-cruise-control-4.2.0.tar
+k3s ctr images import images/appscode-images-kafka-cruise-control-4.4.0.tar
 k3s ctr images import images/appscode-images-kafka-kraft-3.5.2.tar
 k3s ctr images import images/appscode-images-kafka-kraft-3.6.1.tar
 k3s ctr images import images/appscode-images-kafka-kraft-3.7.2.tar
@@ -146,6 +153,7 @@ k3s ctr images import images/appscode-images-kafka-kraft-3.8.1.tar
 k3s ctr images import images/appscode-images-kafka-kraft-3.9.0.tar
 k3s ctr images import images/appscode-images-kafka-4.0.0.tar
 k3s ctr images import images/appscode-images-kafka-4.2.0.tar
+k3s ctr images import images/appscode-images-kafka-4.4.0.tar
 k3s ctr images import images/appscode-images-kibana-6.8.23.tar
 k3s ctr images import images/appscode-images-kibana-7.17.15.tar
 k3s ctr images import images/appscode-images-kibana-7.17.28.tar
@@ -153,6 +161,7 @@ k3s ctr images import images/appscode-images-kibana-8.17.10.tar
 k3s ctr images import images/appscode-images-kibana-8.17.6.tar
 k3s ctr images import images/appscode-images-kibana-8.18.2.tar
 k3s ctr images import images/appscode-images-kibana-8.18.8.tar
+k3s ctr images import images/appscode-images-kibana-8.19.26.tar
 k3s ctr images import images/appscode-images-kibana-8.19.9.tar
 k3s ctr images import images/appscode-images-kibana-8.2.3.tar
 k3s ctr images import images/appscode-images-kibana-8.5.3.tar
@@ -179,6 +188,7 @@ k3s ctr images import images/appscode-images-mariadb-11.6.2-noble.tar
 k3s ctr images import images/appscode-images-mariadb-11.8.5-noble.tar
 k3s ctr images import images/appscode-images-mariadb-12.1.2-noble.tar
 k3s ctr images import images/appscode-images-mariadb-12.3.2-noble.tar
+k3s ctr images import images/appscode-images-mariadb-13.1.2-resolute.tar
 k3s ctr images import images/appscode-images-memcached-1.5.22-alpine.tar
 k3s ctr images import images/appscode-images-memcached-1.6.22-alpine.tar
 k3s ctr images import images/appscode-images-memcached-1.6.29-alpine.tar
@@ -226,6 +236,7 @@ k3s ctr images import images/appscode-images-opensearch-dashboards-1.3.20.tar
 k3s ctr images import images/appscode-images-opensearch-dashboards-2.19.2.tar
 k3s ctr images import images/appscode-images-opensearch-dashboards-2.5.0.tar
 k3s ctr images import images/appscode-images-opensearch-dashboards-3.1.0.tar
+k3s ctr images import images/appscode-images-opensearch-dashboards-3.10.0.tar
 k3s ctr images import images/appscode-images-opensearch-dashboards-3.4.0.tar
 k3s ctr images import images/appscode-images-opensearch-dashboards-3.8.0.tar
 k3s ctr images import images/appscode-images-opensearch-1.3.13.tar
@@ -233,11 +244,13 @@ k3s ctr images import images/appscode-images-opensearch-1.3.20.tar
 k3s ctr images import images/appscode-images-opensearch-2.19.2.tar
 k3s ctr images import images/appscode-images-opensearch-2.5.0.tar
 k3s ctr images import images/appscode-images-opensearch-3.1.0.tar
+k3s ctr images import images/appscode-images-opensearch-3.10.1.tar
 k3s ctr images import images/appscode-images-opensearch-3.4.0.tar
 k3s ctr images import images/appscode-images-opensearch-3.8.0.tar
 k3s ctr images import images/appscode-images-percona-xtradb-cluster-5.7.44.tar
 k3s ctr images import images/appscode-images-percona-xtradb-cluster-8.0.40.tar
 k3s ctr images import images/appscode-images-percona-xtradb-cluster-8.4.3.tar
+k3s ctr images import images/appscode-images-percona-xtradb-cluster-9.7.2.tar
 k3s ctr images import images/appscode-images-pgpool2-4.4.5.tar
 k3s ctr images import images/appscode-images-pgpool2-4.4.8.tar
 k3s ctr images import images/appscode-images-pgpool2-4.5.0.tar
@@ -358,6 +371,8 @@ k3s ctr images import images/appscode-images-postgres-18.3-alpine.tar
 k3s ctr images import images/appscode-images-postgres-18.3-alpine-ext.tar
 k3s ctr images import images/appscode-images-postgres-18.3-bookworm.tar
 k3s ctr images import images/appscode-images-postgres-18.3-bookworm-ext.tar
+k3s ctr images import images/appscode-images-postgres-19.0-alpine.tar
+k3s ctr images import images/appscode-images-postgres-19.0-bookworm.tar
 k3s ctr images import images/appscode-images-rabbitmq-3.12.12-management-alpine.tar
 k3s ctr images import images/appscode-images-rabbitmq-3.13.2-management-alpine.tar
 k3s ctr images import images/appscode-images-rabbitmq-4.0.4-management-alpine.tar
@@ -382,6 +397,7 @@ k3s ctr images import images/appscode-images-singlestore-node-alma-8.5.7-bf633c1
 k3s ctr images import images/appscode-images-singlestore-node-alma-8.7.10-95e2357384.tar
 k3s ctr images import images/appscode-images-singlestore-node-alma-8.7.21-f0b8de04d5.tar
 k3s ctr images import images/appscode-images-singlestore-node-alma-8.9.3-bfa36a984a.tar
+k3s ctr images import images/appscode-images-singlestore-node-alma-9.0.49-a9357f0a04.tar
 k3s ctr images import images/appscode-images-solr-8.11.4.tar
 k3s ctr images import images/appscode-images-solr-9.4.1.tar
 k3s ctr images import images/appscode-images-solr-9.6.1.tar
@@ -416,6 +432,7 @@ k3s ctr images import images/kubedb-druid-init-30.0.1.tar
 k3s ctr images import images/kubedb-druid-init-31.0.0.tar
 k3s ctr images import images/kubedb-druid-init-35.0.1.tar
 k3s ctr images import images/kubedb-druid-init-36.0.0.tar
+k3s ctr images import images/kubedb-druid-init-39.0.0.tar
 k3s ctr images import images/kubedb-elasticsearch-restic-plugin-v0.32.0.tar
 k3s ctr images import images/kubedb-etcd-restic-plugin-v0.3.0_3.5.21.tar
 k3s ctr images import images/kubedb-etcd-restic-plugin-v0.3.0_3.6.4.tar
@@ -425,6 +442,7 @@ k3s ctr images import images/kubedb-hazelcast-init-5.5.2.tar
 k3s ctr images import images/kubedb-ignite-init-2.17.0-v2.tar
 k3s ctr images import images/kubedb-ignite-init-2.18.0-v1.tar
 k3s ctr images import images/kubedb-kafka-init-4.0-v2.tar
+k3s ctr images import images/kubedb-kafka-init-4.4.0-v1.tar
 k3s ctr images import images/kubedb-kubedb-autoscaler-v0.54.0.tar
 k3s ctr images import images/kubedb-kubedb-courier-v0.9.0.tar
 k3s ctr images import images/kubedb-kubedb-crd-manager-v0.24.0.tar
@@ -495,9 +513,10 @@ k3s ctr images import images/kubedb-mysqld-exporter-v0.18.0.tar
 k3s ctr images import images/kubedb-neo4j-backup-plugin-v0.5.0.tar
 k3s ctr images import images/kubedb-oracle-backup-plugin-v0.3.0.tar
 k3s ctr images import images/kubedb-oracle-coordinator-v0.15.0.tar
-k3s ctr images import images/kubedb-oracle-init-v0.2.0.tar
+k3s ctr images import images/kubedb-oracle-init-v0.3.0.tar
 k3s ctr images import images/kubedb-percona-xtradb-coordinator-v0.42.0.tar
 k3s ctr images import images/kubedb-percona-xtradb-init-0.2.3.tar
+k3s ctr images import images/kubedb-percona-xtradb-init-0.2.4.tar
 k3s ctr images import images/kubedb-pg-coordinator-v0.53.0.tar
 k3s ctr images import images/kubedb-pgbouncer-1.17.0.tar
 k3s ctr images import images/kubedb-pgbouncer-1.18.0.tar
@@ -524,13 +543,18 @@ k3s ctr images import images/kubedb-postgres-archiver-v0.30.0_17.9-percona.tar
 k3s ctr images import images/kubedb-postgres-archiver-v0.30.0_18.2-alpine.tar
 k3s ctr images import images/kubedb-postgres-archiver-v0.30.0_18.2-bookworm.tar
 k3s ctr images import images/kubedb-postgres-archiver-v0.30.0_18.6-stream9-ext.tar
+k3s ctr images import images/kubedb-postgres-archiver-v0.31.0_19.0-alpine.tar
+k3s ctr images import images/kubedb-postgres-archiver-v0.31.0_19.0-bookworm.tar
 k3s ctr images import images/kubedb-postgres-csi-snapshotter-plugin-v0.30.0.tar
 k3s ctr images import images/kubedb-postgres-init-0.21.0.tar
-k3s ctr images import images/kubedb-postgres-restic-plugin-v0.32.0_12.17.tar
-k3s ctr images import images/kubedb-postgres-restic-plugin-v0.32.0_14.10.tar
-k3s ctr images import images/kubedb-postgres-restic-plugin-v0.32.0_16.4.tar
+k3s ctr images import images/kubedb-postgres-init-0.22.0.tar
 k3s ctr images import images/kubedb-postgres-restic-plugin-v0.32.0_17.2.tar
-k3s ctr images import images/kubedb-postgres-restic-plugin-v0.32.0_18.2.tar
+k3s ctr images import images/kubedb-postgres-restic-plugin-v0.33.0_12.17.tar
+k3s ctr images import images/kubedb-postgres-restic-plugin-v0.33.0_14.10.tar
+k3s ctr images import images/kubedb-postgres-restic-plugin-v0.33.0_16.4.tar
+k3s ctr images import images/kubedb-postgres-restic-plugin-v0.33.0_17.2.tar
+k3s ctr images import images/kubedb-postgres-restic-plugin-v0.33.0_18.2.tar
+k3s ctr images import images/kubedb-postgres-restic-plugin-v0.33.0_19.0.tar
 k3s ctr images import images/kubedb-provider-aws-v0.30.0.tar
 k3s ctr images import images/kubedb-provider-azure-v0.30.0.tar
 k3s ctr images import images/kubedb-provider-gcp-v0.30.0.tar
@@ -542,6 +566,7 @@ k3s ctr images import images/kubedb-proxysql-2.4.4-debian.tar
 k3s ctr images import images/kubedb-proxysql-2.6.3-debian.tar
 k3s ctr images import images/kubedb-proxysql-2.7.3-debian.tar
 k3s ctr images import images/kubedb-proxysql-3.0.1-debian.tar
+k3s ctr images import images/kubedb-qdrant-csi-snapshotter-plugin-v0.1.0.tar
 k3s ctr images import images/kubedb-qdrant-restic-plugin-v0.5.0.tar
 k3s ctr images import images/kubedb-rabbitmq-init-v2026.1.19.tar
 k3s ctr images import images/kubedb-redis-coordinator-v0.48.0.tar
