@@ -438,6 +438,7 @@ $CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/db2-coord
 $CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/documentdb-coordinator:v0.5.0 images/kubedb-documentdb-coordinator-v0.5.0.tar
 $CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/documentdb-csi-snapshotter-plugin:v0.3.0 images/kubedb-documentdb-csi-snapshotter-plugin-v0.3.0.tar
 $CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/documentdb-init:0.1.0 images/kubedb-documentdb-init-0.1.0.tar
+$CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/documentdb-init:0.2.0 images/kubedb-documentdb-init-0.2.0.tar
 $CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/druid-init:28.0.1 images/kubedb-druid-init-28.0.1.tar
 $CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/druid-init:30.0.1 images/kubedb-druid-init-30.0.1.tar
 $CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/druid-init:31.0.0 images/kubedb-druid-init-31.0.0.tar

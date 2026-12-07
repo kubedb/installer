@@ -30,3 +30,4 @@ $CMD push --allow-nondistributable-artifacts --insecure images/documentdb-docume
 $CMD push --allow-nondistributable-artifacts --insecure images/documentdb-documentdb-documentdb-local-pg17-1.2.0.tar $IMAGE_REGISTRY/documentdb/documentdb/documentdb-local:pg17-1.2.0
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-documentdb-coordinator-v0.5.0.tar $IMAGE_REGISTRY/kubedb/documentdb-coordinator:v0.5.0
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-documentdb-init-0.1.0.tar $IMAGE_REGISTRY/kubedb/documentdb-init:0.1.0
+$CMD push --allow-nondistributable-artifacts --insecure images/kubedb-documentdb-init-0.2.0.tar $IMAGE_REGISTRY/kubedb/documentdb-init:0.2.0

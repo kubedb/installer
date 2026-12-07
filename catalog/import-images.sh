@@ -432,6 +432,7 @@ $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-db2-coordi
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-documentdb-coordinator-v0.5.0.tar $IMAGE_REGISTRY/kubedb/documentdb-coordinator:v0.5.0
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-documentdb-csi-snapshotter-plugin-v0.3.0.tar $IMAGE_REGISTRY/kubedb/documentdb-csi-snapshotter-plugin:v0.3.0
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-documentdb-init-0.1.0.tar $IMAGE_REGISTRY/kubedb/documentdb-init:0.1.0
+$CMD push --allow-nondistributable-artifacts --insecure images/kubedb-documentdb-init-0.2.0.tar $IMAGE_REGISTRY/kubedb/documentdb-init:0.2.0
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-druid-init-28.0.1.tar $IMAGE_REGISTRY/kubedb/druid-init:28.0.1
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-druid-init-30.0.1.tar $IMAGE_REGISTRY/kubedb/druid-init:30.0.1
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-druid-init-31.0.0.tar $IMAGE_REGISTRY/kubedb/druid-init:31.0.0

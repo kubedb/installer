@@ -430,6 +430,7 @@ k3s ctr images import images/kubedb-db2-coordinator-v0.10.0.tar
 k3s ctr images import images/kubedb-documentdb-coordinator-v0.5.0.tar
 k3s ctr images import images/kubedb-documentdb-csi-snapshotter-plugin-v0.3.0.tar
 k3s ctr images import images/kubedb-documentdb-init-0.1.0.tar
+k3s ctr images import images/kubedb-documentdb-init-0.2.0.tar
 k3s ctr images import images/kubedb-druid-init-28.0.1.tar
 k3s ctr images import images/kubedb-druid-init-30.0.1.tar
 k3s ctr images import images/kubedb-druid-init-31.0.0.tar
