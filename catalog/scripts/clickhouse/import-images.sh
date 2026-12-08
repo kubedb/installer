@@ -36,4 +36,5 @@ $CMD push --allow-nondistributable-artifacts --insecure images/clickhouse-clickh
 $CMD push --allow-nondistributable-artifacts --insecure images/clickhouse-clickhouse-server-25.5.11.tar $IMAGE_REGISTRY/clickhouse/clickhouse-server:25.5.11
 $CMD push --allow-nondistributable-artifacts --insecure images/clickhouse-clickhouse-server-25.7.1.tar $IMAGE_REGISTRY/clickhouse/clickhouse-server:25.7.1
 $CMD push --allow-nondistributable-artifacts --insecure images/clickhouse-clickhouse-server-26.2.6.tar $IMAGE_REGISTRY/clickhouse/clickhouse-server:26.2.6
+$CMD push --allow-nondistributable-artifacts --insecure images/kubedb-clickhouse-coordinator-v0.1.0.tar $IMAGE_REGISTRY/kubedb/clickhouse-coordinator:v0.1.0
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-clickhouse-init-24.4.1-v3.tar $IMAGE_REGISTRY/kubedb/clickhouse-init:24.4.1-v3
