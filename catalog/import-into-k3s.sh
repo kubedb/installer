@@ -572,6 +572,7 @@ k3s ctr images import images/kubedb-qdrant-csi-snapshotter-plugin-v0.1.0.tar
 k3s ctr images import images/kubedb-qdrant-restic-plugin-v0.5.0.tar
 k3s ctr images import images/kubedb-rabbitmq-coordinator-v0.1.0.tar
 k3s ctr images import images/kubedb-rabbitmq-init-v2026.1.19.tar
+k3s ctr images import images/kubedb-redis-archiver-v0.1.0.tar
 k3s ctr images import images/kubedb-redis-coordinator-v0.48.0.tar
 k3s ctr images import images/kubedb-redis-init-0.12.2.tar
 k3s ctr images import images/kubedb-redis-restic-plugin-v0.32.0.tar
