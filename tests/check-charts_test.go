@@ -29,9 +29,6 @@ var ignoreMissingList = []string{
 	"container-registry.oracle.com/database/enterprise:21.3.0.0",
 	"container-registry.oracle.com/database/observability-exporter:2.2.1",
 	"ghcr.io/kubedb/db2-coordinator:*-ubi",
-	// Not released in v2026.10.12: the plugin's code (kubedb/documentdb-csi-snapshotter-plugin#1)
-	// is not merged yet, so no image is published for this release.
-	"ghcr.io/kubedb/documentdb-csi-snapshotter-plugin:*",
 }
 
 var archSkipList = []string{
