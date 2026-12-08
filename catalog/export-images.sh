@@ -41,11 +41,13 @@ $CMD pull --allow-nondistributable-artifacts --insecure docker.io/clickhouse/cli
 $CMD pull --allow-nondistributable-artifacts --insecure docker.io/clickhouse/clickhouse-keeper:25.5.11 images/clickhouse-clickhouse-keeper-25.5.11.tar
 $CMD pull --allow-nondistributable-artifacts --insecure docker.io/clickhouse/clickhouse-keeper:25.7.1 images/clickhouse-clickhouse-keeper-25.7.1.tar
 $CMD pull --allow-nondistributable-artifacts --insecure docker.io/clickhouse/clickhouse-keeper:26.2.6 images/clickhouse-clickhouse-keeper-26.2.6.tar
+$CMD pull --allow-nondistributable-artifacts --insecure docker.io/clickhouse/clickhouse-keeper:26.8.57 images/clickhouse-clickhouse-keeper-26.8.57.tar
 $CMD pull --allow-nondistributable-artifacts --insecure docker.io/clickhouse/clickhouse-server:24.4.1 images/clickhouse-clickhouse-server-24.4.1.tar
 $CMD pull --allow-nondistributable-artifacts --insecure docker.io/clickhouse/clickhouse-server:25.12.3 images/clickhouse-clickhouse-server-25.12.3.tar
 $CMD pull --allow-nondistributable-artifacts --insecure docker.io/clickhouse/clickhouse-server:25.5.11 images/clickhouse-clickhouse-server-25.5.11.tar
 $CMD pull --allow-nondistributable-artifacts --insecure docker.io/clickhouse/clickhouse-server:25.7.1 images/clickhouse-clickhouse-server-25.7.1.tar
 $CMD pull --allow-nondistributable-artifacts --insecure docker.io/clickhouse/clickhouse-server:26.2.6 images/clickhouse-clickhouse-server-26.2.6.tar
+$CMD pull --allow-nondistributable-artifacts --insecure docker.io/clickhouse/clickhouse-server:26.8.57 images/clickhouse-clickhouse-server-26.8.57.tar
 $CMD pull --allow-nondistributable-artifacts --insecure docker.io/floragunncom/sg-elasticsearch:7.9.3-oss-47.1.0 images/floragunncom-sg-elasticsearch-7.9.3-oss-47.1.0.tar
 $CMD pull --allow-nondistributable-artifacts --insecure docker.io/hazelcast/hazelcast-enterprise:5.5.2 images/hazelcast-hazelcast-enterprise-5.5.2.tar
 $CMD pull --allow-nondistributable-artifacts --insecure docker.io/hazelcast/hazelcast-enterprise:5.5.6 images/hazelcast-hazelcast-enterprise-5.5.6.tar
@@ -394,6 +396,9 @@ $CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/
 $CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/rabbitmq:3.13.2-management-alpine images/appscode-images-rabbitmq-3.13.2-management-alpine.tar
 $CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/rabbitmq:4.0.4-management-alpine images/appscode-images-rabbitmq-4.0.4-management-alpine.tar
 $CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/rabbitmq:4.2.4-management-alpine images/appscode-images-rabbitmq-4.2.4-management-alpine.tar
+$CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/rabbitmq:4.2.9-management-alpine images/appscode-images-rabbitmq-4.2.9-management-alpine.tar
+$CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/rabbitmq:4.3.8-management-alpine images/appscode-images-rabbitmq-4.3.8-management-alpine.tar
+$CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/rabbitmq:4.4.1-management-alpine images/appscode-images-rabbitmq-4.4.1-management-alpine.tar
 $CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/redis:5.0.14-bullseye images/appscode-images-redis-5.0.14-bullseye.tar
 $CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/redis:6.0.20-bookworm images/appscode-images-redis-6.0.20-bookworm.tar
 $CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/redis:6.2.14-bookworm images/appscode-images-redis-6.2.14-bookworm.tar
