@@ -14,11 +14,12 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
+
 set -x
 
 if [ -z "${IMAGE_REGISTRY}" ]; then
-    echo "IMAGE_REGISTRY is not set"
-    exit 1
+	echo "IMAGE_REGISTRY is not set"
+	exit 1
 fi
 
 TARBALL=${1:-}
@@ -472,7 +473,6 @@ k3s ctr images import images/kubedb-kubedb-migrator-mongodb-v0.9.0.tar
 k3s ctr images import images/kubedb-kubedb-migrator-mssqlserver-v0.9.0.tar
 k3s ctr images import images/kubedb-kubedb-migrator-mysql-v0.9.0.tar
 k3s ctr images import images/kubedb-kubedb-migrator-postgresql-v0.9.0.tar
-k3s ctr images import images/kubedb-kubedb-migrator-redis-v0.9.0.tar
 k3s ctr images import images/kubedb-kubedb-ops-manager-v0.56.0.tar
 k3s ctr images import images/kubedb-kubedb-provisioner-v0.69.0.tar
 k3s ctr images import images/kubedb-kubedb-schema-manager-v0.45.0.tar

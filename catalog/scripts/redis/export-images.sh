@@ -20,13 +20,13 @@ mkdir -p images
 
 OS=$(uname -o)
 if [ "${OS}" = "GNU/Linux" ]; then
-    OS=Linux
+  OS=Linux
 fi
 ARCH=$(uname -m)
 if [ "${ARCH}" = "aarch64" ]; then
-    ARCH=arm64
+  ARCH=arm64
 fi
-curl -sL "https://github.com/google/go-containerregistry/releases/latest/download/go-containerregistry_${OS}_${ARCH}.tar.gz" >/tmp/go-containerregistry.tar.gz
+curl -sL "https://github.com/google/go-containerregistry/releases/latest/download/go-containerregistry_${OS}_${ARCH}.tar.gz" > /tmp/go-containerregistry.tar.gz
 tar -zxvf /tmp/go-containerregistry.tar.gz -C /tmp/
 mv /tmp/crane images
 
@@ -50,7 +50,6 @@ $CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/
 $CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/valkey:7.2.9 images/appscode-images-valkey-7.2.9.tar
 $CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/valkey:8.0.3 images/appscode-images-valkey-8.0.3.tar
 $CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/valkey:8.1.1 images/appscode-images-valkey-8.1.1.tar
-$CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/kubedb-migrator-redis:v0.9.0 images/kubedb-kubedb-migrator-redis-v0.9.0.tar
 $CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/redis-coordinator:v0.48.0 images/kubedb-redis-coordinator-v0.48.0.tar
 $CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/redis-init:0.12.2 images/kubedb-redis-init-0.12.2.tar
 $CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/redis:4.0.11 images/kubedb-redis-4.0.11.tar

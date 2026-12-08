@@ -14,22 +14,23 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
+
 set -x
 
 if [ -z "${IMAGE_REGISTRY}" ]; then
-    echo "IMAGE_REGISTRY is not set"
-    exit 1
+	echo "IMAGE_REGISTRY is not set"
+	exit 1
 fi
 
 OS=$(uname -o)
 if [ "${OS}" = "GNU/Linux" ]; then
-    OS=Linux
+  OS=Linux
 fi
 ARCH=$(uname -m)
 if [ "${ARCH}" = "aarch64" ]; then
-    ARCH=arm64
+  ARCH=arm64
 fi
-curl -sL "https://github.com/google/go-containerregistry/releases/latest/download/go-containerregistry_${OS}_${ARCH}.tar.gz" >/tmp/go-containerregistry.tar.gz
+curl -sL "https://github.com/google/go-containerregistry/releases/latest/download/go-containerregistry_${OS}_${ARCH}.tar.gz" > /tmp/go-containerregistry.tar.gz
 tar -zxvf /tmp/go-containerregistry.tar.gz -C /tmp/
 mv /tmp/crane .
 
@@ -53,7 +54,6 @@ $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/va
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/valkey:7.2.9 $IMAGE_REGISTRY/appscode-images/valkey:7.2.9
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/valkey:8.0.3 $IMAGE_REGISTRY/appscode-images/valkey:8.0.3
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/valkey:8.1.1 $IMAGE_REGISTRY/appscode-images/valkey:8.1.1
-$CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/kubedb-migrator-redis:v0.9.0 $IMAGE_REGISTRY/kubedb/kubedb-migrator-redis:v0.9.0
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/redis-coordinator:v0.48.0 $IMAGE_REGISTRY/kubedb/redis-coordinator:v0.48.0
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/redis-init:0.12.2 $IMAGE_REGISTRY/kubedb/redis-init:0.12.2
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/redis:4.0.11 $IMAGE_REGISTRY/kubedb/redis:4.0.11

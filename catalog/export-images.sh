@@ -20,13 +20,13 @@ mkdir -p images
 
 OS=$(uname -o)
 if [ "${OS}" = "GNU/Linux" ]; then
-    OS=Linux
+  OS=Linux
 fi
 ARCH=$(uname -m)
 if [ "${ARCH}" = "aarch64" ]; then
-    ARCH=arm64
+  ARCH=arm64
 fi
-curl -sL "https://github.com/google/go-containerregistry/releases/latest/download/go-containerregistry_${OS}_${ARCH}.tar.gz" >/tmp/go-containerregistry.tar.gz
+curl -sL "https://github.com/google/go-containerregistry/releases/latest/download/go-containerregistry_${OS}_${ARCH}.tar.gz" > /tmp/go-containerregistry.tar.gz
 tar -zxvf /tmp/go-containerregistry.tar.gz -C /tmp/
 mv /tmp/crane images
 
@@ -480,7 +480,6 @@ $CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/kubedb-mi
 $CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/kubedb-migrator-mssqlserver:v0.9.0 images/kubedb-kubedb-migrator-mssqlserver-v0.9.0.tar
 $CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/kubedb-migrator-mysql:v0.9.0 images/kubedb-kubedb-migrator-mysql-v0.9.0.tar
 $CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/kubedb-migrator-postgresql:v0.9.0 images/kubedb-kubedb-migrator-postgresql-v0.9.0.tar
-$CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/kubedb-migrator-redis:v0.9.0 images/kubedb-kubedb-migrator-redis-v0.9.0.tar
 $CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/kubedb-ops-manager:v0.56.0 images/kubedb-kubedb-ops-manager-v0.56.0.tar
 $CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/kubedb-provisioner:v0.69.0 images/kubedb-kubedb-provisioner-v0.69.0.tar
 $CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/kubedb-schema-manager:v0.45.0 images/kubedb-kubedb-schema-manager-v0.45.0.tar
