@@ -52,6 +52,7 @@ const (
 var ubiImageList = sets.NewString(
 	"ghcr.io/kubedb/db2-coordinator",
 	"ghcr.io/kubedb/documentdb-coordinator",
+	"ghcr.io/kubedb/elasticsearch-coordinator",
 	"ghcr.io/kubedb/hanadb-coordinator",
 	// "ghcr.io/kubedb/mariadb-archiver",
 	"ghcr.io/kubedb/mariadb-coordinator",
@@ -68,6 +69,7 @@ var ubiImageList = sets.NewString(
 	"ghcr.io/kubedb/percona-xtradb-coordinator",
 	"ghcr.io/kubedb/pg-coordinator",
 	// "ghcr.io/kubedb/postgres-archiver",
+	"ghcr.io/kubedb/rabbitmq-coordinator",
 	"ghcr.io/kubedb/redis-coordinator",
 	"ghcr.io/kubedb/replication-mode-detector",
 	"ghcr.io/kubedb/singlestore-coordinator",

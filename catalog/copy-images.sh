@@ -445,6 +445,7 @@ $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/druid-init:
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/druid-init:35.0.1 $IMAGE_REGISTRY/kubedb/druid-init:35.0.1
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/druid-init:36.0.0 $IMAGE_REGISTRY/kubedb/druid-init:36.0.0
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/druid-init:39.0.0 $IMAGE_REGISTRY/kubedb/druid-init:39.0.0
+$CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/elasticsearch-coordinator:v0.1.0 $IMAGE_REGISTRY/kubedb/elasticsearch-coordinator:v0.1.0
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/elasticsearch-restic-plugin:v0.32.0 $IMAGE_REGISTRY/kubedb/elasticsearch-restic-plugin:v0.32.0
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/etcd-restic-plugin:v0.3.0_3.5.21 $IMAGE_REGISTRY/kubedb/etcd-restic-plugin:v0.3.0_3.5.21
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/etcd-restic-plugin:v0.3.0_3.6.4 $IMAGE_REGISTRY/kubedb/etcd-restic-plugin:v0.3.0_3.6.4
@@ -580,6 +581,7 @@ $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/proxysql:2.
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/proxysql:3.0.1-debian $IMAGE_REGISTRY/kubedb/proxysql:3.0.1-debian
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/qdrant-csi-snapshotter-plugin:v0.1.0 $IMAGE_REGISTRY/kubedb/qdrant-csi-snapshotter-plugin:v0.1.0
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/qdrant-restic-plugin:v0.5.0 $IMAGE_REGISTRY/kubedb/qdrant-restic-plugin:v0.5.0
+$CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/rabbitmq-coordinator:v0.1.0 $IMAGE_REGISTRY/kubedb/rabbitmq-coordinator:v0.1.0
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/rabbitmq-init:v2026.1.19 $IMAGE_REGISTRY/kubedb/rabbitmq-init:v2026.1.19
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/redis-coordinator:v0.48.0 $IMAGE_REGISTRY/kubedb/redis-coordinator:v0.48.0
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/redis-init:0.12.2 $IMAGE_REGISTRY/kubedb/redis-init:0.12.2

@@ -30,4 +30,5 @@ $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-r
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-rabbitmq-3.13.2-management-alpine.tar $IMAGE_REGISTRY/appscode-images/rabbitmq:3.13.2-management-alpine
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-rabbitmq-4.0.4-management-alpine.tar $IMAGE_REGISTRY/appscode-images/rabbitmq:4.0.4-management-alpine
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-rabbitmq-4.2.4-management-alpine.tar $IMAGE_REGISTRY/appscode-images/rabbitmq:4.2.4-management-alpine
+$CMD push --allow-nondistributable-artifacts --insecure images/kubedb-rabbitmq-coordinator-v0.1.0.tar $IMAGE_REGISTRY/kubedb/rabbitmq-coordinator:v0.1.0
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-rabbitmq-init-v2026.1.19.tar $IMAGE_REGISTRY/kubedb/rabbitmq-init:v2026.1.19

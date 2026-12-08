@@ -19,6 +19,8 @@ metadata:
     {{- include "kubedb-catalog.labels" . | nindent 4 }}
 spec:
   authPlugin: X-Pack
+  coordinator:
+    image: '{{ include "image.ghcr" (merge (dict "_repo" "kubedb/elasticsearch-coordinator") $) }}:v0.1.0{{ include "catalog.ubi" $ }}'
   dashboard:
     image: '{{ include "image.ghcr" (merge (dict "_repo" "appscode-images/kibana") $) }}:9.0.8'
   dashboardInitContainer:

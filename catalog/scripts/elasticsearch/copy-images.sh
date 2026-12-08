@@ -87,3 +87,4 @@ $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/op
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/opensearch:3.10.1 $IMAGE_REGISTRY/appscode-images/opensearch:3.10.1
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/opensearch:3.4.0 $IMAGE_REGISTRY/appscode-images/opensearch:3.4.0
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/opensearch:3.8.0 $IMAGE_REGISTRY/appscode-images/opensearch:3.8.0
+$CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/elasticsearch-coordinator:v0.1.0 $IMAGE_REGISTRY/kubedb/elasticsearch-coordinator:v0.1.0

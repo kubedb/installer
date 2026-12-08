@@ -78,3 +78,4 @@ $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-o
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-opensearch-3.10.1.tar $IMAGE_REGISTRY/appscode-images/opensearch:3.10.1
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-opensearch-3.4.0.tar $IMAGE_REGISTRY/appscode-images/opensearch:3.4.0
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-opensearch-3.8.0.tar $IMAGE_REGISTRY/appscode-images/opensearch:3.8.0
+$CMD push --allow-nondistributable-artifacts --insecure images/kubedb-elasticsearch-coordinator-v0.1.0.tar $IMAGE_REGISTRY/kubedb/elasticsearch-coordinator:v0.1.0
