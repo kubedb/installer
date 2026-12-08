@@ -84,5 +84,6 @@ $CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/
 $CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/opensearch:3.10.1 images/appscode-images-opensearch-3.10.1.tar
 $CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/opensearch:3.4.0 images/appscode-images-opensearch-3.4.0.tar
 $CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/opensearch:3.8.0 images/appscode-images-opensearch-3.8.0.tar
+$CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/elasticsearch-coordinator:v0.1.0 images/kubedb-elasticsearch-coordinator-v0.1.0.tar
 
 tar -czvf images.tar.gz images

@@ -76,3 +76,4 @@ k3s ctr images import images/appscode-images-opensearch-3.1.0.tar
 k3s ctr images import images/appscode-images-opensearch-3.10.1.tar
 k3s ctr images import images/appscode-images-opensearch-3.4.0.tar
 k3s ctr images import images/appscode-images-opensearch-3.8.0.tar
+k3s ctr images import images/kubedb-elasticsearch-coordinator-v0.1.0.tar
