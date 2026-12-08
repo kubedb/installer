@@ -87,7 +87,6 @@ $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-provider-g
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-qdrant-csi-snapshotter-plugin-v0.1.0.tar $IMAGE_REGISTRY/kubedb/qdrant-csi-snapshotter-plugin:v0.1.0
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-qdrant-restic-plugin-v0.5.0.tar $IMAGE_REGISTRY/kubedb/qdrant-restic-plugin:v0.5.0
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-redis-archiver-v0.1.0.tar $IMAGE_REGISTRY/kubedb/redis-archiver:v0.1.0
-$CMD push --allow-nondistributable-artifacts --insecure images/kubedb-redis-restic-plugin-v0.31.0.tar $IMAGE_REGISTRY/kubedb/redis-restic-plugin:v0.31.0
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-redis-restic-plugin-v0.32.0.tar $IMAGE_REGISTRY/kubedb/redis-restic-plugin:v0.32.0
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-singlestore-restic-plugin-v0.27.0_alma-8.1.32-e3d3cde6da.tar $IMAGE_REGISTRY/kubedb/singlestore-restic-plugin:v0.27.0_alma-8.1.32-e3d3cde6da
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-singlestore-restic-plugin-v0.27.0_alma-8.5.7-bf633c1a54.tar $IMAGE_REGISTRY/kubedb/singlestore-restic-plugin:v0.27.0_alma-8.5.7-bf633c1a54

@@ -594,7 +594,6 @@ $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-rabbitmq-i
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-redis-archiver-v0.1.0.tar $IMAGE_REGISTRY/kubedb/redis-archiver:v0.1.0
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-redis-coordinator-v0.48.0.tar $IMAGE_REGISTRY/kubedb/redis-coordinator:v0.48.0
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-redis-init-0.12.2.tar $IMAGE_REGISTRY/kubedb/redis-init:0.12.2
-$CMD push --allow-nondistributable-artifacts --insecure images/kubedb-redis-restic-plugin-v0.31.0.tar $IMAGE_REGISTRY/kubedb/redis-restic-plugin:v0.31.0
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-redis-restic-plugin-v0.32.0.tar $IMAGE_REGISTRY/kubedb/redis-restic-plugin:v0.32.0
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-redis-4.0.11.tar $IMAGE_REGISTRY/kubedb/redis:4.0.11
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-redis_exporter-1.66.0.tar $IMAGE_REGISTRY/kubedb/redis_exporter:1.66.0
