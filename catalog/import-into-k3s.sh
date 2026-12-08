@@ -205,6 +205,8 @@ k3s ctr images import images/appscode-images-milvus-2.6.7.tar
 k3s ctr images import images/appscode-images-milvus-2.6.9.tar
 k3s ctr images import images/appscode-images-milvus-3.0.0.tar
 k3s ctr images import images/appscode-images-milvus-3.0.0-gpu.tar
+k3s ctr images import images/appscode-images-milvus-3.0.7.tar
+k3s ctr images import images/appscode-images-milvus-3.0.7-gpu.tar
 k3s ctr images import images/appscode-images-mongo-4.4.26.tar
 k3s ctr images import images/appscode-images-mongo-5.0.31.tar
 k3s ctr images import images/appscode-images-mongo-6.0.24.tar
@@ -423,6 +425,7 @@ k3s ctr images import images/appscode-kubectl-nonroot-1.34.tar
 k3s ctr images import images/appscode-petset-v0.2.0.tar
 k3s ctr images import images/appscode-sidekick-v0.0.15.tar
 k3s ctr images import images/documentdb-documentdb-documentdb-local-pg17-0.109.0.tar
+k3s ctr images import images/documentdb-documentdb-documentdb-local-pg17-1.2.0.tar
 k3s ctr images import images/kubedb-cassandra-init-4.1.6-v2.tar
 k3s ctr images import images/kubedb-cassandra-init-5.0.0-v2.tar
 k3s ctr images import images/kubedb-cassandra-medusa-plugin-v0.16.0.tar
@@ -435,6 +438,7 @@ k3s ctr images import images/kubedb-db2-coordinator-v0.10.0.tar
 k3s ctr images import images/kubedb-documentdb-coordinator-v0.5.0.tar
 k3s ctr images import images/kubedb-documentdb-csi-snapshotter-plugin-v0.3.0.tar
 k3s ctr images import images/kubedb-documentdb-init-0.1.0.tar
+k3s ctr images import images/kubedb-documentdb-init-0.2.0.tar
 k3s ctr images import images/kubedb-druid-init-28.0.1.tar
 k3s ctr images import images/kubedb-druid-init-30.0.1.tar
 k3s ctr images import images/kubedb-druid-init-31.0.0.tar
