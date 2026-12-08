@@ -14,12 +14,11 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
-
 set -x
 
 if [ -z "${IMAGE_REGISTRY}" ]; then
-	echo "IMAGE_REGISTRY is not set"
-	exit 1
+    echo "IMAGE_REGISTRY is not set"
+    exit 1
 fi
 
 TARBALL=${1:-}
