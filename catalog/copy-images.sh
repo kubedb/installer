@@ -603,6 +603,7 @@ $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/rabbitmq-in
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/redis-archiver:v0.1.0 $IMAGE_REGISTRY/kubedb/redis-archiver:v0.1.0
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/redis-coordinator:v0.48.0 $IMAGE_REGISTRY/kubedb/redis-coordinator:v0.48.0
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/redis-init:0.12.2 $IMAGE_REGISTRY/kubedb/redis-init:0.12.2
+$CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/redis-restic-plugin:v0.31.0 $IMAGE_REGISTRY/kubedb/redis-restic-plugin:v0.31.0
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/redis-restic-plugin:v0.32.0 $IMAGE_REGISTRY/kubedb/redis-restic-plugin:v0.32.0
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/redis:4.0.11 $IMAGE_REGISTRY/kubedb/redis:4.0.11
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/redis_exporter:1.66.0 $IMAGE_REGISTRY/kubedb/redis_exporter:1.66.0
