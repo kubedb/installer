@@ -490,7 +490,7 @@ $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-mariadb-ar
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-mariadb-archiver-v0.29.0_11.2.2-jammy.tar $IMAGE_REGISTRY/kubedb/mariadb-archiver:v0.29.0_11.2.2-jammy
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-mariadb-coordinator-v0.49.0.tar $IMAGE_REGISTRY/kubedb/mariadb-coordinator:v0.49.0
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-mariadb-csi-snapshotter-plugin-v0.29.0.tar $IMAGE_REGISTRY/kubedb/mariadb-csi-snapshotter-plugin:v0.29.0
-$CMD push --allow-nondistributable-artifacts --insecure images/kubedb-mariadb-init-0.9.0.tar $IMAGE_REGISTRY/kubedb/mariadb-init:0.9.0
+$CMD push --allow-nondistributable-artifacts --insecure images/kubedb-mariadb-init-0.10.0.tar $IMAGE_REGISTRY/kubedb/mariadb-init:0.10.0
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-mariadb-restic-plugin-v0.27.0_10.11.6-jammy.tar $IMAGE_REGISTRY/kubedb/mariadb-restic-plugin:v0.27.0_10.11.6-jammy
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-mariadb-restic-plugin-v0.27.0_10.4.32-focal.tar $IMAGE_REGISTRY/kubedb/mariadb-restic-plugin:v0.27.0_10.4.32-focal
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-mariadb-restic-plugin-v0.27.0_10.6.16-focal.tar $IMAGE_REGISTRY/kubedb/mariadb-restic-plugin:v0.27.0_10.6.16-focal
@@ -521,7 +521,7 @@ $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-mysql-arch
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-mysql-archiver-v0.30.0_9.1.0.tar $IMAGE_REGISTRY/kubedb/mysql-archiver:v0.30.0_9.1.0
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-mysql-coordinator-v0.47.0.tar $IMAGE_REGISTRY/kubedb/mysql-coordinator:v0.47.0
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-mysql-csi-snapshotter-plugin-v0.30.0.tar $IMAGE_REGISTRY/kubedb/mysql-csi-snapshotter-plugin:v0.30.0
-$CMD push --allow-nondistributable-artifacts --insecure images/kubedb-mysql-init-0.3.0.tar $IMAGE_REGISTRY/kubedb/mysql-init:0.3.0
+$CMD push --allow-nondistributable-artifacts --insecure images/kubedb-mysql-init-0.4.0.tar $IMAGE_REGISTRY/kubedb/mysql-init:0.4.0
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-mysql-init-5.7-v9.tar $IMAGE_REGISTRY/kubedb/mysql-init:5.7-v9
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-mysql-restic-plugin-v0.32.0_5.7.25.tar $IMAGE_REGISTRY/kubedb/mysql-restic-plugin:v0.32.0_5.7.25
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-mysql-restic-plugin-v0.32.0_8.0.21.tar $IMAGE_REGISTRY/kubedb/mysql-restic-plugin:v0.32.0_8.0.21

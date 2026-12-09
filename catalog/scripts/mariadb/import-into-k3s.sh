@@ -54,4 +54,4 @@ k3s ctr images import images/kubedb-mariadb-archiver-v0.29.0_11.0.4-jammy.tar
 k3s ctr images import images/kubedb-mariadb-archiver-v0.29.0_11.1.3-jammy.tar
 k3s ctr images import images/kubedb-mariadb-archiver-v0.29.0_11.2.2-jammy.tar
 k3s ctr images import images/kubedb-mariadb-coordinator-v0.49.0.tar
-k3s ctr images import images/kubedb-mariadb-init-0.9.0.tar
+k3s ctr images import images/kubedb-mariadb-init-0.10.0.tar
