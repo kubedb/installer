@@ -496,7 +496,7 @@ $CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/mariadb-a
 $CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/mariadb-archiver:v0.29.0_11.2.2-jammy images/kubedb-mariadb-archiver-v0.29.0_11.2.2-jammy.tar
 $CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/mariadb-coordinator:v0.49.0 images/kubedb-mariadb-coordinator-v0.49.0.tar
 $CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/mariadb-csi-snapshotter-plugin:v0.29.0 images/kubedb-mariadb-csi-snapshotter-plugin-v0.29.0.tar
-$CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/mariadb-init:0.9.0 images/kubedb-mariadb-init-0.9.0.tar
+$CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/mariadb-init:0.10.0 images/kubedb-mariadb-init-0.10.0.tar
 $CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/mariadb-restic-plugin:v0.27.0_10.11.6-jammy images/kubedb-mariadb-restic-plugin-v0.27.0_10.11.6-jammy.tar
 $CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/mariadb-restic-plugin:v0.27.0_10.4.32-focal images/kubedb-mariadb-restic-plugin-v0.27.0_10.4.32-focal.tar
 $CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/mariadb-restic-plugin:v0.27.0_10.6.16-focal images/kubedb-mariadb-restic-plugin-v0.27.0_10.6.16-focal.tar
@@ -527,7 +527,7 @@ $CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/mysql-arc
 $CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/mysql-archiver:v0.30.0_9.1.0 images/kubedb-mysql-archiver-v0.30.0_9.1.0.tar
 $CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/mysql-coordinator:v0.47.0 images/kubedb-mysql-coordinator-v0.47.0.tar
 $CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/mysql-csi-snapshotter-plugin:v0.30.0 images/kubedb-mysql-csi-snapshotter-plugin-v0.30.0.tar
-$CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/mysql-init:0.3.0 images/kubedb-mysql-init-0.3.0.tar
+$CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/mysql-init:0.4.0 images/kubedb-mysql-init-0.4.0.tar
 $CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/mysql-init:5.7-v9 images/kubedb-mysql-init-5.7-v9.tar
 $CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/mysql-restic-plugin:v0.32.0_5.7.25 images/kubedb-mysql-restic-plugin-v0.32.0_5.7.25.tar
 $CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/mysql-restic-plugin:v0.32.0_8.0.21 images/kubedb-mysql-restic-plugin-v0.32.0_8.0.21.tar

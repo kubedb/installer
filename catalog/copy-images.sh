@@ -499,7 +499,7 @@ $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/mariadb-arc
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/mariadb-archiver:v0.29.0_11.2.2-jammy $IMAGE_REGISTRY/kubedb/mariadb-archiver:v0.29.0_11.2.2-jammy
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/mariadb-coordinator:v0.49.0 $IMAGE_REGISTRY/kubedb/mariadb-coordinator:v0.49.0
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/mariadb-csi-snapshotter-plugin:v0.29.0 $IMAGE_REGISTRY/kubedb/mariadb-csi-snapshotter-plugin:v0.29.0
-$CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/mariadb-init:0.9.0 $IMAGE_REGISTRY/kubedb/mariadb-init:0.9.0
+$CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/mariadb-init:0.10.0 $IMAGE_REGISTRY/kubedb/mariadb-init:0.10.0
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/mariadb-restic-plugin:v0.27.0_10.11.6-jammy $IMAGE_REGISTRY/kubedb/mariadb-restic-plugin:v0.27.0_10.11.6-jammy
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/mariadb-restic-plugin:v0.27.0_10.4.32-focal $IMAGE_REGISTRY/kubedb/mariadb-restic-plugin:v0.27.0_10.4.32-focal
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/mariadb-restic-plugin:v0.27.0_10.6.16-focal $IMAGE_REGISTRY/kubedb/mariadb-restic-plugin:v0.27.0_10.6.16-focal
@@ -530,7 +530,7 @@ $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/mysql-archi
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/mysql-archiver:v0.30.0_9.1.0 $IMAGE_REGISTRY/kubedb/mysql-archiver:v0.30.0_9.1.0
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/mysql-coordinator:v0.47.0 $IMAGE_REGISTRY/kubedb/mysql-coordinator:v0.47.0
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/mysql-csi-snapshotter-plugin:v0.30.0 $IMAGE_REGISTRY/kubedb/mysql-csi-snapshotter-plugin:v0.30.0
-$CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/mysql-init:0.3.0 $IMAGE_REGISTRY/kubedb/mysql-init:0.3.0
+$CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/mysql-init:0.4.0 $IMAGE_REGISTRY/kubedb/mysql-init:0.4.0
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/mysql-init:5.7-v9 $IMAGE_REGISTRY/kubedb/mysql-init:5.7-v9
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/mysql-restic-plugin:v0.32.0_5.7.25 $IMAGE_REGISTRY/kubedb/mysql-restic-plugin:v0.32.0_5.7.25
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/mysql-restic-plugin:v0.32.0_8.0.21 $IMAGE_REGISTRY/kubedb/mysql-restic-plugin:v0.32.0_8.0.21
