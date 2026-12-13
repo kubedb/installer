@@ -45,6 +45,10 @@ spec:
       name: rmanCompression
       required: false
       usage: RMAN compression of datafile and archived log backups. NONE (default) and BASIC need no extra license; LOW, MEDIUM and HIGH need the Oracle Advanced Compression option.
+    - default: "90"
+      name: controlFileRecordKeepDays
+      required: false
+      usage: 'CONTROL_FILE_RECORD_KEEP_TIME in days (1-365), set exactly on every database pod before each backup, lowering a larger value too: how long the control file keeps the record of a backup, through which retention deletes its pieces. Set it longer than Snapshots are retained: the pieces of a pruned Snapshot whose records are gone stay in the bucket.'
     singleton: true
     volumeMounts:
     - mountPath: /kubestash-tmp
