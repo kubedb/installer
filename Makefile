@@ -267,22 +267,31 @@ BIN_DIR ?= $(CURDIR)/bin/$(OS)_$(ARCH)
 
 .PHONY: install-image-packer
 install-image-packer:
-	@mkdir -p $(BIN_DIR)
-	curl -fsSL -o $(BIN_DIR)/image-packer.tar.gz https://github.com/kmodules/image-packer/releases/latest/download/image-packer-$(OS)-$(ARCH).tar.gz
-	tar -xzf $(BIN_DIR)/image-packer.tar.gz -C $(BIN_DIR)
-	chmod +x $(BIN_DIR)/image-packer-$(OS)-$(ARCH)
-	mv $(BIN_DIR)/image-packer-$(OS)-$(ARCH) $(BIN_DIR)/image-packer
-	rm -f $(BIN_DIR)/image-packer.tar.gz
+	@if command -v image-packer >/dev/null 2>&1; then \
+		echo "image-packer already installed at $$(command -v image-packer); skipping download"; \
+	else \
+		set -e; \
+		mkdir -p $(BIN_DIR); \
+		curl -fsSL -o $(BIN_DIR)/image-packer.tar.gz https://github.com/kmodules/image-packer/releases/latest/download/image-packer-$(OS)-$(ARCH).tar.gz; \
+		tar -xzf $(BIN_DIR)/image-packer.tar.gz -C $(BIN_DIR); \
+		chmod +x $(BIN_DIR)/image-packer-$(OS)-$(ARCH); \
+		mv $(BIN_DIR)/image-packer-$(OS)-$(ARCH) $(BIN_DIR)/image-packer; \
+		rm -f $(BIN_DIR)/image-packer.tar.gz; \
+	fi
 
 .PHONY: install-chart-packer
 install-chart-packer:
-	@mkdir -p $(BIN_DIR)
-	@echo "DEBUG: uid=$$(id -u) gid=$$(id -g) user=$$(id -un)"; ls -ld $(BIN_DIR) $(BIN_DIR)/* 2>&1 || true; df -h $(BIN_DIR) 2>&1 || true; df -i $(BIN_DIR) 2>&1 || true; ulimit -f
-	curl -fsSL -o $(BIN_DIR)/chart-packer.tar.gz https://github.com/kmodules/chart-packer/releases/latest/download/chart-packer-$(OS)-$(ARCH).tar.gz
-	tar -xzf $(BIN_DIR)/chart-packer.tar.gz -C $(BIN_DIR)
-	chmod +x $(BIN_DIR)/chart-packer-$(OS)-$(ARCH)
-	mv $(BIN_DIR)/chart-packer-$(OS)-$(ARCH) $(BIN_DIR)/chart-packer
-	rm -f $(BIN_DIR)/chart-packer.tar.gz
+	@if command -v chart-packer >/dev/null 2>&1; then \
+		echo "chart-packer already installed at $$(command -v chart-packer); skipping download"; \
+	else \
+		set -e; \
+		mkdir -p $(BIN_DIR); \
+		curl -fsSL -o $(BIN_DIR)/chart-packer.tar.gz https://github.com/kmodules/chart-packer/releases/latest/download/chart-packer-$(OS)-$(ARCH).tar.gz; \
+		tar -xzf $(BIN_DIR)/chart-packer.tar.gz -C $(BIN_DIR); \
+		chmod +x $(BIN_DIR)/chart-packer-$(OS)-$(ARCH); \
+		mv $(BIN_DIR)/chart-packer-$(OS)-$(ARCH) $(BIN_DIR)/chart-packer; \
+		rm -f $(BIN_DIR)/chart-packer.tar.gz; \
+	fi
 
 .PHONY: update-chart-dependencies
 update-chart-dependencies:
