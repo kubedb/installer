@@ -277,6 +277,7 @@ install-image-packer:
 .PHONY: install-chart-packer
 install-chart-packer:
 	@mkdir -p $(BIN_DIR)
+	@echo "DEBUG: uid=$$(id -u) gid=$$(id -g) user=$$(id -un)"; ls -ld $(BIN_DIR) $(BIN_DIR)/* 2>&1 || true; df -h $(BIN_DIR) 2>&1 || true; df -i $(BIN_DIR) 2>&1 || true; ulimit -f
 	curl -fsSL -o $(BIN_DIR)/chart-packer.tar.gz https://github.com/kmodules/chart-packer/releases/latest/download/chart-packer-$(OS)-$(ARCH).tar.gz
 	tar -xzf $(BIN_DIR)/chart-packer.tar.gz -C $(BIN_DIR)
 	chmod +x $(BIN_DIR)/chart-packer-$(OS)-$(ARCH)
