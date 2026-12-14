@@ -27,5 +27,5 @@ tar -zxvf $TARBALL
 k3s ctr images import images/database-enterprise-21.3.0.0.tar
 k3s ctr images import images/database-observability-exporter-2.2.1.tar
 k3s ctr images import images/library-busybox-1.36.tar
-k3s ctr images import images/kubedb-oracle-coordinator-v0.15.0.tar
+k3s ctr images import images/kubedb-oracle-coordinator-v0.16.0.tar
 k3s ctr images import images/kubedb-oracle-init-v0.3.0.tar

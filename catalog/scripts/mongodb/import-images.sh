@@ -47,7 +47,7 @@ $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-m
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-mongo-8.0.38.tar $IMAGE_REGISTRY/appscode-images/mongo:8.0.38
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-mongo-8.3.17.tar $IMAGE_REGISTRY/appscode-images/mongo:8.3.17
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-mongo-9.0.8.tar $IMAGE_REGISTRY/appscode-images/mongo:9.0.8
-$CMD push --allow-nondistributable-artifacts --insecure images/kubedb-kubedb-migrator-mongodb-v0.9.0.tar $IMAGE_REGISTRY/kubedb/kubedb-migrator-mongodb:v0.9.0
+$CMD push --allow-nondistributable-artifacts --insecure images/kubedb-kubedb-migrator-mongodb-v0.10.0.tar $IMAGE_REGISTRY/kubedb/kubedb-migrator-mongodb:v0.10.0
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-mongodb-init-4.2-v9.tar $IMAGE_REGISTRY/kubedb/mongodb-init:4.2-v9
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-mongodb-init-6.0-v12.tar $IMAGE_REGISTRY/kubedb/mongodb-init:6.0-v12
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-mongodb_exporter-v0.47.2.tar $IMAGE_REGISTRY/kubedb/mongodb_exporter:v0.47.2
