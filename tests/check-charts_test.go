@@ -29,8 +29,6 @@ var ignoreMissingList = []string{
 	"container-registry.oracle.com/database/enterprise:21.3.0.0",
 	"container-registry.oracle.com/database/observability-exporter:2.2.1",
 	"ghcr.io/kubedb/db2-coordinator:*-ubi",
-	"docker.io/saplabs/hanaexpress:2.00.076.00.20240701.1",
-	"docker.io/saplabs/hanaexpress:2.00.082.00.20250528.1",
 }
 
 var archSkipList = []string{
@@ -107,8 +105,6 @@ var archSkipList = []string{
 	"docker.io/postgis/postgis:14-3.4",
 	"docker.io/postgis/postgis:15-3.4",
 	"docker.io/postgis/postgis:16-3.4",
-	"docker.io/saplabs/hanaexpress:2.00.076.00.20240701.1",
-	"docker.io/saplabs/hanaexpress:2.00.082.00.20250528.1",
 	"docker.io/saplabs/hanaexpress:2.00.088.00.20251110.1",
 	"docker.io/singlestore/cluster-in-a-box:alma-8.1.32-e3d3cde6da-4.0.16-1.17.6",
 	"docker.io/singlestore/cluster-in-a-box:alma-8.5.22-fe61f40cd1-4.1.0-1.17.11",
