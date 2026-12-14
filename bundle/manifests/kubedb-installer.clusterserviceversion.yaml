@@ -59,8 +59,8 @@ metadata:
       ]
     capabilities: Auto Pilot
     categories: Database
-    containerImage: ghcr.io/kubedb/kubedb-installer:v2026.11.15
-    createdAt: "2026-11-12T23:24:38Z"
+    containerImage: ghcr.io/kubedb/kubedb-installer:v2026.12.15
+    createdAt: "2026-12-14T13:11:44Z"
     description: Database-as-a-Service (DBaaS) Anywhere with Any Storage
     features.operators.openshift.io/disconnected: "true"
     features.operators.openshift.io/fips-compliant: "false"
@@ -74,7 +74,7 @@ metadata:
     operators.operatorframework.io/project_layout: helm.sdk.operatorframework.io/v1
     repository: https://github.com/kubedb/installer
     support: https://support.appscode.com
-  name: kubedb-installer.v2026.11.15
+  name: kubedb-installer.v2026.12.15
   namespace: placeholder
 spec:
   apiservicedefinitions: {}
@@ -872,6 +872,24 @@ spec:
           - courier.kubedb.com
           resources:
           - postgresmigrations
+          verbs:
+          - '*'
+        - apiGroups:
+          - courier.kubedb.com
+          resources:
+          - redismigrations/finalizers
+          verbs:
+          - '*'
+        - apiGroups:
+          - courier.kubedb.com
+          resources:
+          - redismigrations/status
+          verbs:
+          - '*'
+        - apiGroups:
+          - courier.kubedb.com
+          resources:
+          - redismigrations
           verbs:
           - '*'
         - apiGroups:
@@ -2259,7 +2277,7 @@ spec:
                 - --leader-elect
                 - --leader-election-id=kubedb-installer
                 - --health-probe-bind-address=:8081
-                image: ghcr.io/kubedb/kubedb-installer:v2026.11.15
+                image: ghcr.io/kubedb/kubedb-installer:v2026.12.15
                 livenessProbe:
                   httpGet:
                     path: /healthz
@@ -2351,4 +2369,4 @@ spec:
   provider:
     name: AppsCode Inc.
     url: https://appscode.com
-  version: 2026.11.15
+  version: 2026.12.15

@@ -44,4 +44,4 @@ $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/mi
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/milvus:3.0.0-gpu $IMAGE_REGISTRY/appscode-images/milvus:3.0.0-gpu
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/milvus:3.0.7 $IMAGE_REGISTRY/appscode-images/milvus:3.0.7
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/milvus:3.0.7-gpu $IMAGE_REGISTRY/appscode-images/milvus:3.0.7-gpu
-$CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/milvus-archiver:v0.3.0 $IMAGE_REGISTRY/kubedb/milvus-archiver:v0.3.0
+$CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/milvus-archiver:v0.4.0 $IMAGE_REGISTRY/kubedb/milvus-archiver:v0.4.0

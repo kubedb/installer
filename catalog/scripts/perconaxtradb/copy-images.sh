@@ -39,6 +39,6 @@ $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/pe
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/percona-xtradb-cluster:8.0.40 $IMAGE_REGISTRY/appscode-images/percona-xtradb-cluster:8.0.40
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/percona-xtradb-cluster:8.4.3 $IMAGE_REGISTRY/appscode-images/percona-xtradb-cluster:8.4.3
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/percona-xtradb-cluster:9.7.2 $IMAGE_REGISTRY/appscode-images/percona-xtradb-cluster:9.7.2
-$CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/percona-xtradb-coordinator:v0.42.0 $IMAGE_REGISTRY/kubedb/percona-xtradb-coordinator:v0.42.0
+$CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/percona-xtradb-coordinator:v0.43.0 $IMAGE_REGISTRY/kubedb/percona-xtradb-coordinator:v0.43.0
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/percona-xtradb-init:0.2.3 $IMAGE_REGISTRY/kubedb/percona-xtradb-init:0.2.3
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/percona-xtradb-init:0.2.4 $IMAGE_REGISTRY/kubedb/percona-xtradb-init:0.2.4
