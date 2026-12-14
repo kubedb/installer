@@ -86,8 +86,6 @@ $CMD pull --allow-nondistributable-artifacts --insecure docker.io/qdrant/qdrant:
 $CMD pull --allow-nondistributable-artifacts --insecure docker.io/qdrant/qdrant:v1.18.3-unprivileged images/qdrant-qdrant-v1.18.3-unprivileged.tar
 $CMD pull --allow-nondistributable-artifacts --insecure docker.io/qdrant/qdrant:v1.19.2-unprivileged images/qdrant-qdrant-v1.19.2-unprivileged.tar
 $CMD pull --allow-nondistributable-artifacts --insecure docker.io/qdrant/qdrant:v1.20.3-unprivileged images/qdrant-qdrant-v1.20.3-unprivileged.tar
-$CMD pull --allow-nondistributable-artifacts --insecure docker.io/saplabs/hanaexpress:2.00.076.00.20240701.1 images/saplabs-hanaexpress-2.00.076.00.20240701.1.tar
-$CMD pull --allow-nondistributable-artifacts --insecure docker.io/saplabs/hanaexpress:2.00.082.00.20250528.1 images/saplabs-hanaexpress-2.00.082.00.20250528.1.tar
 $CMD pull --allow-nondistributable-artifacts --insecure docker.io/saplabs/hanaexpress:2.00.088.00.20251110.1 images/saplabs-hanaexpress-2.00.088.00.20251110.1.tar
 $CMD pull --allow-nondistributable-artifacts --insecure docker.io/singlestore/cluster-in-a-box:alma-8.1.32-e3d3cde6da-4.0.16-1.17.6 images/singlestore-cluster-in-a-box-alma-8.1.32-e3d3cde6da-4.0.16-1.17.6.tar
 $CMD pull --allow-nondistributable-artifacts --insecure docker.io/singlestore/cluster-in-a-box:alma-8.5.22-fe61f40cd1-4.1.0-1.17.11 images/singlestore-cluster-in-a-box-alma-8.5.22-fe61f40cd1-4.1.0-1.17.11.tar
