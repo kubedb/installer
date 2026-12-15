@@ -501,7 +501,6 @@ $CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/mariadb-r
 $CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/mariadb-restic-plugin:v0.28.0_11.1.3-jammy images/kubedb-mariadb-restic-plugin-v0.28.0_11.1.3-jammy.tar
 $CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/milvus-archiver:v0.4.0 images/kubedb-milvus-archiver-v0.4.0.tar
 $CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/milvus-backup-plugin:v0.3.0 images/kubedb-milvus-backup-plugin-v0.3.0.tar
-$CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/milvus-backup-plugin:v0.4.0 images/kubedb-milvus-backup-plugin-v0.4.0.tar
 $CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/milvus-coordinator:v0.1.0 images/kubedb-milvus-coordinator-v0.1.0.tar
 $CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/milvus-csi-snapshotter-plugin:v0.4.0 images/kubedb-milvus-csi-snapshotter-plugin-v0.4.0.tar
 $CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/mongodb-csi-snapshotter-plugin:v0.31.0 images/kubedb-mongodb-csi-snapshotter-plugin-v0.31.0.tar

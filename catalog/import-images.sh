@@ -495,7 +495,6 @@ $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-mariadb-re
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-mariadb-restic-plugin-v0.28.0_11.1.3-jammy.tar $IMAGE_REGISTRY/kubedb/mariadb-restic-plugin:v0.28.0_11.1.3-jammy
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-milvus-archiver-v0.4.0.tar $IMAGE_REGISTRY/kubedb/milvus-archiver:v0.4.0
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-milvus-backup-plugin-v0.3.0.tar $IMAGE_REGISTRY/kubedb/milvus-backup-plugin:v0.3.0
-$CMD push --allow-nondistributable-artifacts --insecure images/kubedb-milvus-backup-plugin-v0.4.0.tar $IMAGE_REGISTRY/kubedb/milvus-backup-plugin:v0.4.0
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-milvus-coordinator-v0.1.0.tar $IMAGE_REGISTRY/kubedb/milvus-coordinator:v0.1.0
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-milvus-csi-snapshotter-plugin-v0.4.0.tar $IMAGE_REGISTRY/kubedb/milvus-csi-snapshotter-plugin:v0.4.0
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-mongodb-csi-snapshotter-plugin-v0.31.0.tar $IMAGE_REGISTRY/kubedb/mongodb-csi-snapshotter-plugin:v0.31.0
