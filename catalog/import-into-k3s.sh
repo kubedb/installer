@@ -493,6 +493,7 @@ k3s ctr images import images/kubedb-mariadb-restic-plugin-v0.28.0_10.6.16-focal.
 k3s ctr images import images/kubedb-mariadb-restic-plugin-v0.28.0_11.1.3-jammy.tar
 k3s ctr images import images/kubedb-milvus-archiver-v0.4.0.tar
 k3s ctr images import images/kubedb-milvus-backup-plugin-v0.3.0.tar
+k3s ctr images import images/kubedb-milvus-coordinator-v0.1.0.tar
 k3s ctr images import images/kubedb-milvus-csi-snapshotter-plugin-v0.4.0.tar
 k3s ctr images import images/kubedb-mongodb-csi-snapshotter-plugin-v0.31.0.tar
 k3s ctr images import images/kubedb-mongodb-init-4.2-v9.tar

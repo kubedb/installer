@@ -504,6 +504,7 @@ $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/mariadb-res
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/mariadb-restic-plugin:v0.28.0_11.1.3-jammy $IMAGE_REGISTRY/kubedb/mariadb-restic-plugin:v0.28.0_11.1.3-jammy
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/milvus-archiver:v0.4.0 $IMAGE_REGISTRY/kubedb/milvus-archiver:v0.4.0
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/milvus-backup-plugin:v0.3.0 $IMAGE_REGISTRY/kubedb/milvus-backup-plugin:v0.3.0
+$CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/milvus-coordinator:v0.1.0 $IMAGE_REGISTRY/kubedb/milvus-coordinator:v0.1.0
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/milvus-csi-snapshotter-plugin:v0.4.0 $IMAGE_REGISTRY/kubedb/milvus-csi-snapshotter-plugin:v0.4.0
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/mongodb-csi-snapshotter-plugin:v0.31.0 $IMAGE_REGISTRY/kubedb/mongodb-csi-snapshotter-plugin:v0.31.0
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/mongodb-init:4.2-v9 $IMAGE_REGISTRY/kubedb/mongodb-init:4.2-v9

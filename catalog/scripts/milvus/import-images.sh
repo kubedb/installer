@@ -36,3 +36,4 @@ $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-m
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-milvus-3.0.7.tar $IMAGE_REGISTRY/appscode-images/milvus:3.0.7
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-milvus-3.0.7-gpu.tar $IMAGE_REGISTRY/appscode-images/milvus:3.0.7-gpu
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-milvus-archiver-v0.4.0.tar $IMAGE_REGISTRY/kubedb/milvus-archiver:v0.4.0
+$CMD push --allow-nondistributable-artifacts --insecure images/kubedb-milvus-coordinator-v0.1.0.tar $IMAGE_REGISTRY/kubedb/milvus-coordinator:v0.1.0
