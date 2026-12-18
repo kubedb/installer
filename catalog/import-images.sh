@@ -540,6 +540,7 @@ $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-pgbouncer-
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-pgbouncer-1.18.0.tar $IMAGE_REGISTRY/kubedb/pgbouncer:1.18.0
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-pgbouncer-1.23.1.tar $IMAGE_REGISTRY/kubedb/pgbouncer:1.23.1
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-pgbouncer-1.24.0.tar $IMAGE_REGISTRY/kubedb/pgbouncer:1.24.0
+$CMD push --allow-nondistributable-artifacts --insecure images/kubedb-pgbouncer-1.26.2.tar $IMAGE_REGISTRY/kubedb/pgbouncer:1.26.2
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-pgbouncer_exporter-v0.1.1.tar $IMAGE_REGISTRY/kubedb/pgbouncer_exporter:v0.1.1
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-postgres-archiver-v0.31.0_11.22-alpine.tar $IMAGE_REGISTRY/kubedb/postgres-archiver:v0.31.0_11.22-alpine
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-postgres-archiver-v0.31.0_11.22-bookworm.tar $IMAGE_REGISTRY/kubedb/postgres-archiver:v0.31.0_11.22-bookworm
