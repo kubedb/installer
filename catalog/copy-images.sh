@@ -557,7 +557,7 @@ $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/pgbouncer:1
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/pgbouncer:1.23.1 $IMAGE_REGISTRY/kubedb/pgbouncer:1.23.1
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/pgbouncer:1.24.0 $IMAGE_REGISTRY/kubedb/pgbouncer:1.24.0
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/pgbouncer:1.26.2 $IMAGE_REGISTRY/kubedb/pgbouncer:1.26.2
-$CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/pgbouncer_exporter:v0.1.1 $IMAGE_REGISTRY/kubedb/pgbouncer_exporter:v0.1.1
+$CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/pgbouncer_exporter:v0.1.2 $IMAGE_REGISTRY/kubedb/pgbouncer_exporter:v0.1.2
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/postgres-archiver:v0.31.0_11.22-alpine $IMAGE_REGISTRY/kubedb/postgres-archiver:v0.31.0_11.22-alpine
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/postgres-archiver:v0.31.0_11.22-bookworm $IMAGE_REGISTRY/kubedb/postgres-archiver:v0.31.0_11.22-bookworm
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/postgres-archiver:v0.31.0_12.17-alpine $IMAGE_REGISTRY/kubedb/postgres-archiver:v0.31.0_12.17-alpine
