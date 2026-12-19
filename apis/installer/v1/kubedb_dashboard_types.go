@@ -81,7 +81,8 @@ type KubedbDashboardSpec struct {
 	// +optional
 	License string `json:"license"`
 	// +optional
-	LicenseSecretName string `json:"licenseSecretName"`
+	LicenseSecretName string           `json:"licenseSecretName"`
+	LicenseRoles      LicenseRolesSpec `json:"licenseRoles"`
 	// +optional
 	Distro shared.DistroSpec `json:"distro"`
 }
