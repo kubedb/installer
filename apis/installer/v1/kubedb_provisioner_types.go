@@ -136,6 +136,11 @@ type DcDRSpec struct {
 	// operator binary's default applies.
 	// +optional
 	CoordBurst *int32 `json:"coordBurst,omitempty"`
+	// Namespace on each spoke where the dr-controlplane agent writes the active-DC marker
+	// ConfigMap. Must match the agents' --marker-namespace. Unset, the operator binary's
+	// default (dc-failover) applies.
+	// +optional
+	MarkerNamespace string `json:"markerNamespace,omitempty"`
 }
 
 // +k8s:deepcopy-gen:interfaces=k8s.io/apimachinery/pkg/runtime.Object
