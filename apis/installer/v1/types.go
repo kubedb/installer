@@ -36,6 +36,10 @@ type Container struct {
 	SecurityContext *core.SecurityContext `json:"securityContext"`
 }
 
+type LicenseRolesSpec struct {
+	Create bool `json:"create"`
+}
+
 type ServiceAccountSpec struct {
 	Create bool `json:"create"`
 	//+optional
