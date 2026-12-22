@@ -8,20 +8,20 @@
 {{- end }}
 
 {{ if and $featureGates.Redis (not (eq $ubi "operator")) }}
-{{ if not (has "valkey-8.0.3" .Values.disableVersions.Redis) }}
-
+{{ if not (has "valkey-7.2.9" .Values.disableVersions.Redis) }}
+{{ if or (not .Values.skipDeprecated) (has "valkey-7.2.9" .Values.enableVersions.Redis) }}
 
 apiVersion: catalog.kubedb.com/v1alpha1
 kind: RedisVersion
 metadata:
-  name: 'valkey-8.0.3'
+  name: 'valkey-7.2.9'
   labels:
     {{- include "kubedb-catalog.labels" . | nindent 4 }}
 spec:
   coordinator:
     image: '{{ include "image.ghcr" (merge (dict "_repo" "kubedb/redis-coordinator") $) }}:v0.49.0{{ include "catalog.ubi" $ }}'
   db:
-    image: '{{ include "image.ghcr" (merge (dict "_repo" "appscode-images/valkey") $) }}:8.0.3'
+    image: '{{ include "image.ghcr" (merge (dict "_repo" "appscode-images/valkey") $) }}:7.2.9'
   distribution: Valkey
   exporter:
     image: '{{ include "image.ghcr" (merge (dict "_repo" "kubedb/redis_exporter") $) }}:1.66.0'
@@ -33,10 +33,12 @@ spec:
     runAsUser: 1000
   updateConstraints:
     allowlist:
-    - 8.0.3
-    - 8.0.14
-  version: 8.0.3
+    - 7.2.9
+    - 7.2.17
+  version: 7.2.9
   podSecurityPolicies:
     databasePolicyName: {{ ternary "redis-db" `""` (and .Values.psp.enabled (.Capabilities.APIVersions.Has "policy/v1beta1/PodSecurityPolicy")) }}
+  deprecated: {{ not (has "valkey-7.2.9" .Values.enableVersions.Redis) }}
+{{ end }}
 {{ end }}
 {{ end }}
