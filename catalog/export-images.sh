@@ -439,6 +439,7 @@ $CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/clickhous
 $CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/clickhouse-init:24.4.1-v3 images/kubedb-clickhouse-init-24.4.1-v3.tar
 $CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/dashboard-restic-plugin:v0.28.0 images/kubedb-dashboard-restic-plugin-v0.28.0.tar
 $CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/db2-coordinator:v0.11.0 images/kubedb-db2-coordinator-v0.11.0.tar
+$CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/db2-init:v2026.12.24 images/kubedb-db2-init-v2026.12.24.tar
 $CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/documentdb-coordinator:v0.6.0 images/kubedb-documentdb-coordinator-v0.6.0.tar
 $CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/documentdb-csi-snapshotter-plugin:v0.4.0 images/kubedb-documentdb-csi-snapshotter-plugin-v0.4.0.tar
 $CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/documentdb-init:0.1.0 images/kubedb-documentdb-init-0.1.0.tar
