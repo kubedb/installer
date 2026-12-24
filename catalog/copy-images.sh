@@ -442,6 +442,7 @@ $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/clickhouse-
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/clickhouse-init:24.4.1-v3 $IMAGE_REGISTRY/kubedb/clickhouse-init:24.4.1-v3
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/dashboard-restic-plugin:v0.28.0 $IMAGE_REGISTRY/kubedb/dashboard-restic-plugin:v0.28.0
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/db2-coordinator:v0.11.0 $IMAGE_REGISTRY/kubedb/db2-coordinator:v0.11.0
+$CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/db2-init:v2026.12.24 $IMAGE_REGISTRY/kubedb/db2-init:v2026.12.24
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/documentdb-coordinator:v0.6.0 $IMAGE_REGISTRY/kubedb/documentdb-coordinator:v0.6.0
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/documentdb-csi-snapshotter-plugin:v0.4.0 $IMAGE_REGISTRY/kubedb/documentdb-csi-snapshotter-plugin:v0.4.0
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/kubedb/documentdb-init:0.1.0 $IMAGE_REGISTRY/kubedb/documentdb-init:0.1.0

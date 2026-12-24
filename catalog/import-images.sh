@@ -433,6 +433,7 @@ $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-clickhouse
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-clickhouse-init-24.4.1-v3.tar $IMAGE_REGISTRY/kubedb/clickhouse-init:24.4.1-v3
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-dashboard-restic-plugin-v0.28.0.tar $IMAGE_REGISTRY/kubedb/dashboard-restic-plugin:v0.28.0
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-db2-coordinator-v0.11.0.tar $IMAGE_REGISTRY/kubedb/db2-coordinator:v0.11.0
+$CMD push --allow-nondistributable-artifacts --insecure images/kubedb-db2-init-v2026.12.24.tar $IMAGE_REGISTRY/kubedb/db2-init:v2026.12.24
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-documentdb-coordinator-v0.6.0.tar $IMAGE_REGISTRY/kubedb/documentdb-coordinator:v0.6.0
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-documentdb-csi-snapshotter-plugin-v0.4.0.tar $IMAGE_REGISTRY/kubedb/documentdb-csi-snapshotter-plugin:v0.4.0
 $CMD push --allow-nondistributable-artifacts --insecure images/kubedb-documentdb-init-0.1.0.tar $IMAGE_REGISTRY/kubedb/documentdb-init:0.1.0
