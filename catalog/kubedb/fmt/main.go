@@ -84,6 +84,7 @@ var imagePathList = [][]string{
 	{"statusReporter", "image"},
 	{"initContainer", "image"},
 	{"observer", "image"},
+	{"seed", "image"},
 }
 
 type StashAddon struct {
