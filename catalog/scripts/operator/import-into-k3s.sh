@@ -27,7 +27,7 @@ tar -zxvf $TARBALL
 k3s ctr images import images/tianon-toybox-0.8.11.tar
 k3s ctr images import images/appscode-kubectl-nonroot-1.34.tar
 k3s ctr images import images/appscode-petset-v0.2.0.tar
-k3s ctr images import images/appscode-sidekick-v0.0.15.tar
+k3s ctr images import images/appscode-sidekick-v0.0.17.tar
 k3s ctr images import images/kubedb-cassandra-medusa-plugin-v0.17.0.tar
 k3s ctr images import images/kubedb-clickhouse-backup-plugin-v0.3.0.tar
 k3s ctr images import images/kubedb-clickhouse-backup-plugin-v0.7.0.tar
