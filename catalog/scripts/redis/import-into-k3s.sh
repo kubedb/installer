@@ -29,6 +29,7 @@ k3s ctr images import images/appscode-images-redis-6.0.20-bookworm.tar
 k3s ctr images import images/appscode-images-redis-6.2.24-bookworm.tar
 k3s ctr images import images/appscode-images-redis-7.0.15-bookworm.tar
 k3s ctr images import images/appscode-images-redis-7.2.17-bookworm.tar
+k3s ctr images import images/appscode-images-redis-7.2.4-bookworm.tar
 k3s ctr images import images/appscode-images-redis-7.4.12-bookworm.tar
 k3s ctr images import images/appscode-images-redis-8.0.4-bookworm.tar
 k3s ctr images import images/appscode-images-redis-8.2.13-bookworm.tar

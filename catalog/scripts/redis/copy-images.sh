@@ -40,6 +40,7 @@ $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/re
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/redis:6.2.24-bookworm $IMAGE_REGISTRY/appscode-images/redis:6.2.24-bookworm
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/redis:7.0.15-bookworm $IMAGE_REGISTRY/appscode-images/redis:7.0.15-bookworm
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/redis:7.2.17-bookworm $IMAGE_REGISTRY/appscode-images/redis:7.2.17-bookworm
+$CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/redis:7.2.4-bookworm $IMAGE_REGISTRY/appscode-images/redis:7.2.4-bookworm
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/redis:7.4.12-bookworm $IMAGE_REGISTRY/appscode-images/redis:7.4.12-bookworm
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/redis:8.0.4-bookworm $IMAGE_REGISTRY/appscode-images/redis:8.0.4-bookworm
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/redis:8.2.13-bookworm $IMAGE_REGISTRY/appscode-images/redis:8.2.13-bookworm
