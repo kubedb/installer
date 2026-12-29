@@ -39,10 +39,11 @@ cd "$(dirname "${BASH_SOURCE[0]}")/../.."
 WORKDIR=$(mktemp -d)
 export KUBECONFIG=$WORKDIR/kubeconfig
 
-# only the JSON log lines, without anything that looks like key material
+# only the JSON and klog lines, without anything that looks like key material.
+# client-go reports denied list and watch calls in klog lines.
 operator_logs() {
     kubectl logs -n $OPERATOR_NS deployment/kubedb-installer-manager -c manager |
-        { grep '^{' || true; } | sed -E 's#[A-Za-z0-9+/=]{64,}#<redacted>#g'
+        { grep -E '^([{]|[IWEF][0-9]{4} )' || true; } | sed -E 's#[A-Za-z0-9+/=]{64,}#<redacted>#g'
 }
 
 cleanup() {
@@ -101,9 +102,9 @@ wait_components() {
 }
 
 check_forbidden() {
-    if operator_logs | grep -m5 forbidden; then
-        fail "forbidden errors in the operator log"
-    fi
+    # not a pipeline into grep -m: with pipefail a SIGPIPE would hide the match
+    found=$(operator_logs | { grep forbidden || true; })
+    [ -z "$found" ] || fail "forbidden errors in the operator log: $(head -n5 <<<"$found")"
 }
 
 kind get kubeconfig --name "$KIND_CLUSTER" >"$KUBECONFIG"
