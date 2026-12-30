@@ -396,6 +396,7 @@ $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-r
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-redis-6.2.24-bookworm.tar $IMAGE_REGISTRY/appscode-images/redis:6.2.24-bookworm
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-redis-7.0.15-bookworm.tar $IMAGE_REGISTRY/appscode-images/redis:7.0.15-bookworm
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-redis-7.2.17-bookworm.tar $IMAGE_REGISTRY/appscode-images/redis:7.2.17-bookworm
+$CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-redis-7.2.4-bookworm.tar $IMAGE_REGISTRY/appscode-images/redis:7.2.4-bookworm
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-redis-7.4.12-bookworm.tar $IMAGE_REGISTRY/appscode-images/redis:7.4.12-bookworm
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-redis-8.0.4-bookworm.tar $IMAGE_REGISTRY/appscode-images/redis:8.0.4-bookworm
 $CMD push --allow-nondistributable-artifacts --insecure images/appscode-images-redis-8.2.13-bookworm.tar $IMAGE_REGISTRY/appscode-images/redis:8.2.13-bookworm
