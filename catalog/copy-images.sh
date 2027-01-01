@@ -408,7 +408,9 @@ $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/re
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/redis:7.2.4-bookworm $IMAGE_REGISTRY/appscode-images/redis:7.2.4-bookworm
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/redis:7.4.12-bookworm $IMAGE_REGISTRY/appscode-images/redis:7.4.12-bookworm
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/redis:8.0.4-bookworm $IMAGE_REGISTRY/appscode-images/redis:8.0.4-bookworm
+$CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/redis:8.10.5-trixie $IMAGE_REGISTRY/appscode-images/redis:8.10.5-trixie
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/redis:8.2.13-bookworm $IMAGE_REGISTRY/appscode-images/redis:8.2.13-bookworm
+$CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/redis:8.6.10-trixie $IMAGE_REGISTRY/appscode-images/redis:8.6.10-trixie
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/singlestore-node:alma-8.1.32-e3d3cde6da $IMAGE_REGISTRY/appscode-images/singlestore-node:alma-8.1.32-e3d3cde6da
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/singlestore-node:alma-8.5.30-4f46ab16a5 $IMAGE_REGISTRY/appscode-images/singlestore-node:alma-8.5.30-4f46ab16a5
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/singlestore-node:alma-8.5.7-bf633c1a54 $IMAGE_REGISTRY/appscode-images/singlestore-node:alma-8.5.7-bf633c1a54

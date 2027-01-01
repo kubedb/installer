@@ -43,7 +43,9 @@ $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/re
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/redis:7.2.4-bookworm $IMAGE_REGISTRY/appscode-images/redis:7.2.4-bookworm
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/redis:7.4.12-bookworm $IMAGE_REGISTRY/appscode-images/redis:7.4.12-bookworm
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/redis:8.0.4-bookworm $IMAGE_REGISTRY/appscode-images/redis:8.0.4-bookworm
+$CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/redis:8.10.5-trixie $IMAGE_REGISTRY/appscode-images/redis:8.10.5-trixie
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/redis:8.2.13-bookworm $IMAGE_REGISTRY/appscode-images/redis:8.2.13-bookworm
+$CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/redis:8.6.10-trixie $IMAGE_REGISTRY/appscode-images/redis:8.6.10-trixie
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/valkey:7.2.17 $IMAGE_REGISTRY/appscode-images/valkey:7.2.17
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/valkey:8.0.14 $IMAGE_REGISTRY/appscode-images/valkey:8.0.14
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/valkey:8.1.13 $IMAGE_REGISTRY/appscode-images/valkey:8.1.13

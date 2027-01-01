@@ -40,7 +40,9 @@ $CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/
 $CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/redis:7.2.4-bookworm images/appscode-images-redis-7.2.4-bookworm.tar
 $CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/redis:7.4.12-bookworm images/appscode-images-redis-7.4.12-bookworm.tar
 $CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/redis:8.0.4-bookworm images/appscode-images-redis-8.0.4-bookworm.tar
+$CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/redis:8.10.5-trixie images/appscode-images-redis-8.10.5-trixie.tar
 $CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/redis:8.2.13-bookworm images/appscode-images-redis-8.2.13-bookworm.tar
+$CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/redis:8.6.10-trixie images/appscode-images-redis-8.6.10-trixie.tar
 $CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/valkey:7.2.17 images/appscode-images-valkey-7.2.17.tar
 $CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/valkey:8.0.14 images/appscode-images-valkey-8.0.14.tar
 $CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/appscode-images/valkey:8.1.13 images/appscode-images-valkey-8.1.13.tar
